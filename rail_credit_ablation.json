@@ -1,0 +1,7001 @@
+{
+  "flow": {
+    "raw_rows": [
+      9220,
+      9221
+    ],
+    "exact_matches": 8854,
+    "included_runs": 31,
+    "segments": 186,
+    "included_blocks": 7455
+  },
+  "threshold": 0.5,
+  "swap": false,
+  "deadline": 120,
+  "batches": [
+    {
+      "offset": 240000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 239
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 61,
+              "eligible": 229,
+              "attempts": 238
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 58,
+              "eligible": 229,
+              "attempts": 239
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 61,
+              "eligible": 229,
+              "attempts": 238
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 79,
+              "met_closed": 49,
+              "eligible": 179,
+              "attempts": 201
+            },
+            "uniform": {
+              "met_opened": 85,
+              "met_closed": 58,
+              "eligible": 179,
+              "attempts": 201
+            },
+            "earliest": {
+              "met_opened": 78,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 201
+            },
+            "on_time_full": {
+              "met_opened": 76,
+              "met_closed": 48,
+              "eligible": 179,
+              "attempts": 204
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 125,
+              "met_closed": 68,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 73,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 123,
+              "met_closed": 67,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 73,
+              "eligible": 251,
+              "attempts": 260
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 127,
+              "met_closed": 73,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "uniform": {
+              "met_opened": 127,
+              "met_closed": 72,
+              "eligible": 263,
+              "attempts": 268
+            },
+            "earliest": {
+              "met_opened": 127,
+              "met_closed": 73,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "on_time_full": {
+              "met_opened": 130,
+              "met_closed": 74,
+              "eligible": 263,
+              "attempts": 268
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 129,
+              "met_closed": 72,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "uniform": {
+              "met_opened": 133,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "earliest": {
+              "met_opened": 129,
+              "met_closed": 72,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 64,
+              "eligible": 250,
+              "attempts": 269
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 128,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "uniform": {
+              "met_opened": 127,
+              "met_closed": 79,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 128,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "on_time_full": {
+              "met_opened": 130,
+              "met_closed": 78,
+              "eligible": 250,
+              "attempts": 261
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 69,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "earliest": {
+              "met_opened": 113,
+              "met_closed": 71,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 254,
+              "attempts": 269
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 92,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 92,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "earliest": {
+              "met_opened": 92,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 104,
+              "met_closed": 55,
+              "eligible": 223,
+              "attempts": 241
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 87,
+              "met_closed": 50,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "uniform": {
+              "met_opened": 91,
+              "met_closed": 52,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 92,
+              "met_closed": 52,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "on_time_full": {
+              "met_opened": 96,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 223
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 65,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 66,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 65,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 70,
+              "eligible": 233,
+              "attempts": 247
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 55,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 54,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "earliest": {
+              "met_opened": 101,
+              "met_closed": 55,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "on_time_full": {
+              "met_opened": 97,
+              "met_closed": 54,
+              "eligible": 211,
+              "attempts": 232
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 125,
+              "met_closed": 77,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 78,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "earliest": {
+              "met_opened": 125,
+              "met_closed": 77,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 75,
+              "eligible": 241,
+              "attempts": 243
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 83,
+              "met_closed": 41,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "uniform": {
+              "met_opened": 84,
+              "met_closed": 41,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "earliest": {
+              "met_opened": 83,
+              "met_closed": 41,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 88,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 240
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 126,
+              "met_closed": 76,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 126,
+              "met_closed": 79,
+              "eligible": 254,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 126,
+              "met_closed": 76,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 130,
+              "met_closed": 77,
+              "eligible": 254,
+              "attempts": 264
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 111,
+              "met_closed": 63,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 68,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 62,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 67,
+              "eligible": 253,
+              "attempts": 261
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 44,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "uniform": {
+              "met_opened": 89,
+              "met_closed": 46,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "earliest": {
+              "met_opened": 88,
+              "met_closed": 44,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "on_time_full": {
+              "met_opened": 87,
+              "met_closed": 46,
+              "eligible": 195,
+              "attempts": 211
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 62,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 61,
+              "eligible": 248,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 62,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "on_time_full": {
+              "met_opened": 124,
+              "met_closed": 68,
+              "eligible": 248,
+              "attempts": 265
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 49,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 50,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 49,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "on_time_full": {
+              "met_opened": 97,
+              "met_closed": 51,
+              "eligible": 210,
+              "attempts": 226
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 147,
+              "met_closed": 75,
+              "eligible": 273,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 147,
+              "met_closed": 77,
+              "eligible": 273,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 147,
+              "met_closed": 75,
+              "eligible": 273,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 151,
+              "met_closed": 82,
+              "eligible": 273,
+              "attempts": 265
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 112,
+              "met_closed": 65,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "uniform": {
+              "met_opened": 112,
+              "met_closed": 67,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 65,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 69,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 72,
+              "eligible": 266,
+              "attempts": 270
+            },
+            "uniform": {
+              "met_opened": 126,
+              "met_closed": 72,
+              "eligible": 266,
+              "attempts": 270
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 72,
+              "eligible": 266,
+              "attempts": 270
+            },
+            "on_time_full": {
+              "met_opened": 130,
+              "met_closed": 76,
+              "eligible": 266,
+              "attempts": 271
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 65,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "uniform": {
+              "met_opened": 105,
+              "met_closed": 67,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 65,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "on_time_full": {
+              "met_opened": 104,
+              "met_closed": 63,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 113,
+              "met_closed": 56,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 56,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "earliest": {
+              "met_opened": 113,
+              "met_closed": 56,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 63,
+              "eligible": 246,
+              "attempts": 250
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 59,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 59,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 59,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 66,
+              "eligible": 208,
+              "attempts": 214
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 58,
+              "eligible": 247,
+              "attempts": 253
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 57,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 58,
+              "eligible": 247,
+              "attempts": 253
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 59,
+              "eligible": 247,
+              "attempts": 257
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 60,
+              "eligible": 259,
+              "attempts": 254
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 62,
+              "eligible": 259,
+              "attempts": 254
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 60,
+              "eligible": 259,
+              "attempts": 254
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 259,
+              "attempts": 257
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 65,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "uniform": {
+              "met_opened": 106,
+              "met_closed": 71,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 65,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 69,
+              "eligible": 243,
+              "attempts": 252
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 54,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "uniform": {
+              "met_opened": 104,
+              "met_closed": 55,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 54,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 61,
+              "eligible": 193,
+              "attempts": 211
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 63,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 66,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 249
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 87,
+              "met_closed": 51,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "uniform": {
+              "met_opened": 88,
+              "met_closed": 52,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "earliest": {
+              "met_opened": 87,
+              "met_closed": 51,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "on_time_full": {
+              "met_opened": 89,
+              "met_closed": 54,
+              "eligible": 182,
+              "attempts": 200
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 123,
+              "met_closed": 70,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "uniform": {
+              "met_opened": 122,
+              "met_closed": 69,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "earliest": {
+              "met_opened": 123,
+              "met_closed": 70,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "on_time_full": {
+              "met_opened": 126,
+              "met_closed": 75,
+              "eligible": 255,
+              "attempts": 255
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 250000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 57,
+              "eligible": 229,
+              "attempts": 237
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 66,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 102,
+              "met_closed": 56,
+              "eligible": 229,
+              "attempts": 237
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 57,
+              "eligible": 229,
+              "attempts": 236
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 93,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "uniform": {
+              "met_opened": 93,
+              "met_closed": 49,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 93,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "on_time_full": {
+              "met_opened": 77,
+              "met_closed": 44,
+              "eligible": 179,
+              "attempts": 201
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 66,
+              "eligible": 251,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 120,
+              "met_closed": 77,
+              "eligible": 251,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 69,
+              "eligible": 251,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 73,
+              "eligible": 251,
+              "attempts": 262
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 133,
+              "met_closed": 78,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "uniform": {
+              "met_opened": 137,
+              "met_closed": 82,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "earliest": {
+              "met_opened": 133,
+              "met_closed": 78,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "on_time_full": {
+              "met_opened": 136,
+              "met_closed": 84,
+              "eligible": 263,
+              "attempts": 269
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 132,
+              "met_closed": 66,
+              "eligible": 250,
+              "attempts": 269
+            },
+            "uniform": {
+              "met_opened": 134,
+              "met_closed": 69,
+              "eligible": 250,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 132,
+              "met_closed": 66,
+              "eligible": 250,
+              "attempts": 269
+            },
+            "on_time_full": {
+              "met_opened": 124,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 270
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 131,
+              "met_closed": 76,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 133,
+              "met_closed": 83,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 131,
+              "met_closed": 76,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 128,
+              "met_closed": 84,
+              "eligible": 250,
+              "attempts": 261
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 68,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 118,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 118,
+              "met_closed": 71,
+              "eligible": 254,
+              "attempts": 269
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 233
+            },
+            "uniform": {
+              "met_opened": 94,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 234
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 233
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 52,
+              "eligible": 223,
+              "attempts": 241
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "uniform": {
+              "met_opened": 97,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "on_time_full": {
+              "met_opened": 91,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 226
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 113,
+              "met_closed": 55,
+              "eligible": 233,
+              "attempts": 243
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 60,
+              "eligible": 233,
+              "attempts": 242
+            },
+            "earliest": {
+              "met_opened": 113,
+              "met_closed": 55,
+              "eligible": 233,
+              "attempts": 243
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 57,
+              "eligible": 233,
+              "attempts": 247
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 95,
+              "met_closed": 51,
+              "eligible": 211,
+              "attempts": 232
+            },
+            "uniform": {
+              "met_opened": 95,
+              "met_closed": 54,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "earliest": {
+              "met_opened": 95,
+              "met_closed": 51,
+              "eligible": 211,
+              "attempts": 232
+            },
+            "on_time_full": {
+              "met_opened": 96,
+              "met_closed": 53,
+              "eligible": 211,
+              "attempts": 234
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 57,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 53,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 57,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "on_time_full": {
+              "met_opened": 123,
+              "met_closed": 55,
+              "eligible": 241,
+              "attempts": 247
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 102,
+              "met_closed": 57,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "earliest": {
+              "met_opened": 97,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 104,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 240
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 128,
+              "met_closed": 74,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 129,
+              "met_closed": 77,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 128,
+              "met_closed": 74,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 264
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 111,
+              "met_closed": 59,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 114,
+              "met_closed": 64,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 58,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 63,
+              "eligible": 253,
+              "attempts": 260
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 91,
+              "met_closed": 53,
+              "eligible": 195,
+              "attempts": 209
+            },
+            "uniform": {
+              "met_opened": 90,
+              "met_closed": 50,
+              "eligible": 195,
+              "attempts": 209
+            },
+            "earliest": {
+              "met_opened": 91,
+              "met_closed": 53,
+              "eligible": 195,
+              "attempts": 209
+            },
+            "on_time_full": {
+              "met_opened": 90,
+              "met_closed": 51,
+              "eligible": 195,
+              "attempts": 211
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 57,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 120,
+              "met_closed": 58,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 57,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 67,
+              "eligible": 248,
+              "attempts": 265
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 51,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 51,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 50,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "on_time_full": {
+              "met_opened": 102,
+              "met_closed": 54,
+              "eligible": 210,
+              "attempts": 225
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 135,
+              "met_closed": 81,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 131,
+              "met_closed": 84,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 135,
+              "met_closed": 81,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 131,
+              "met_closed": 83,
+              "eligible": 273,
+              "attempts": 264
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 64,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 65,
+              "eligible": 215,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 116,
+              "met_closed": 64,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 66,
+              "eligible": 215,
+              "attempts": 225
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 64,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 66,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 120,
+              "met_closed": 64,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "on_time_full": {
+              "met_opened": 122,
+              "met_closed": 68,
+              "eligible": 266,
+              "attempts": 270
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 58,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 57,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 58,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "on_time_full": {
+              "met_opened": 105,
+              "met_closed": 60,
+              "eligible": 203,
+              "attempts": 217
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 58,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 58,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 58,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 64,
+              "eligible": 246,
+              "attempts": 249
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 60,
+              "eligible": 208,
+              "attempts": 214
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 247,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 95,
+              "met_closed": 55,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 247,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 97,
+              "met_closed": 58,
+              "eligible": 247,
+              "attempts": 259
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 118,
+              "met_closed": 70,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 71,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "earliest": {
+              "met_opened": 118,
+              "met_closed": 70,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 74,
+              "eligible": 259,
+              "attempts": 257
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 104,
+              "met_closed": 63,
+              "eligible": 243,
+              "attempts": 253
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 67,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 104,
+              "met_closed": 63,
+              "eligible": 243,
+              "attempts": 253
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 66,
+              "eligible": 243,
+              "attempts": 253
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 55,
+              "eligible": 193,
+              "attempts": 208
+            },
+            "uniform": {
+              "met_opened": 107,
+              "met_closed": 58,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 55,
+              "eligible": 193,
+              "attempts": 208
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 193,
+              "attempts": 212
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 71,
+              "eligible": 255,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 128,
+              "met_closed": 76,
+              "eligible": 255,
+              "attempts": 251
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 71,
+              "eligible": 255,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 126,
+              "met_closed": 78,
+              "eligible": 255,
+              "attempts": 250
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 43,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "uniform": {
+              "met_opened": 89,
+              "met_closed": 45,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "earliest": {
+              "met_opened": 87,
+              "met_closed": 43,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "on_time_full": {
+              "met_opened": 94,
+              "met_closed": 49,
+              "eligible": 182,
+              "attempts": 200
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 74,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 73,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 74,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 72,
+              "eligible": 255,
+              "attempts": 257
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 260000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 52,
+              "eligible": 229,
+              "attempts": 238
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 52,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 53,
+              "eligible": 229,
+              "attempts": 238
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 239
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 90,
+              "met_closed": 49,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "uniform": {
+              "met_opened": 93,
+              "met_closed": 53,
+              "eligible": 179,
+              "attempts": 198
+            },
+            "earliest": {
+              "met_opened": 88,
+              "met_closed": 48,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "on_time_full": {
+              "met_opened": 83,
+              "met_closed": 53,
+              "eligible": 179,
+              "attempts": 202
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 123,
+              "met_closed": 69,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "uniform": {
+              "met_opened": 126,
+              "met_closed": 71,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 69,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 67,
+              "eligible": 251,
+              "attempts": 261
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 65,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "on_time_full": {
+              "met_opened": 118,
+              "met_closed": 72,
+              "eligible": 263,
+              "attempts": 270
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "uniform": {
+              "met_opened": 124,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 65,
+              "eligible": 250,
+              "attempts": 270
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 69,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "uniform": {
+              "met_opened": 129,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 69,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 76,
+              "eligible": 250,
+              "attempts": 262
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 113,
+              "met_closed": 68,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 73,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 69,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 75,
+              "eligible": 254,
+              "attempts": 267
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 56,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 58,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 56,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 240
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "uniform": {
+              "met_opened": 97,
+              "met_closed": 56,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "earliest": {
+              "met_opened": 94,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "on_time_full": {
+              "met_opened": 100,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 224
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 45,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 47,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 45,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 54,
+              "eligible": 233,
+              "attempts": 247
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 87,
+              "met_closed": 47,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "uniform": {
+              "met_opened": 83,
+              "met_closed": 45,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "earliest": {
+              "met_opened": 87,
+              "met_closed": 47,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "on_time_full": {
+              "met_opened": 86,
+              "met_closed": 45,
+              "eligible": 211,
+              "attempts": 230
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 241,
+              "attempts": 243
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 241,
+              "attempts": 243
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 241,
+              "attempts": 243
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 60,
+              "eligible": 241,
+              "attempts": 246
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 57,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "uniform": {
+              "met_opened": 114,
+              "met_closed": 55,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 55,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 62,
+              "eligible": 223,
+              "attempts": 238
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 62,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 106,
+              "met_closed": 62,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 62,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 64,
+              "eligible": 254,
+              "attempts": 264
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 72,
+              "eligible": 253,
+              "attempts": 254
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 72,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 72,
+              "eligible": 253,
+              "attempts": 254
+            },
+            "on_time_full": {
+              "met_opened": 130,
+              "met_closed": 81,
+              "eligible": 253,
+              "attempts": 260
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 102,
+              "met_closed": 52,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 57,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "earliest": {
+              "met_opened": 102,
+              "met_closed": 52,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "on_time_full": {
+              "met_opened": 106,
+              "met_closed": 63,
+              "eligible": 195,
+              "attempts": 213
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 123,
+              "met_closed": 76,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 120,
+              "met_closed": 77,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "earliest": {
+              "met_opened": 123,
+              "met_closed": 76,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 72,
+              "eligible": 248,
+              "attempts": 263
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 64,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 66,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 64,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 64,
+              "eligible": 210,
+              "attempts": 225
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 137,
+              "met_closed": 71,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "uniform": {
+              "met_opened": 135,
+              "met_closed": 73,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 137,
+              "met_closed": 71,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "on_time_full": {
+              "met_opened": 139,
+              "met_closed": 74,
+              "eligible": 273,
+              "attempts": 266
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 66,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 66,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 66,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 67,
+              "eligible": 215,
+              "attempts": 225
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 67,
+              "eligible": 266,
+              "attempts": 270
+            },
+            "uniform": {
+              "met_opened": 122,
+              "met_closed": 67,
+              "eligible": 266,
+              "attempts": 270
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 67,
+              "eligible": 266,
+              "attempts": 270
+            },
+            "on_time_full": {
+              "met_opened": 123,
+              "met_closed": 68,
+              "eligible": 266,
+              "attempts": 273
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 92,
+              "met_closed": 51,
+              "eligible": 203,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 89,
+              "met_closed": 48,
+              "eligible": 203,
+              "attempts": 215
+            },
+            "earliest": {
+              "met_opened": 92,
+              "met_closed": 51,
+              "eligible": 203,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 97,
+              "met_closed": 56,
+              "eligible": 203,
+              "attempts": 216
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 50,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 52,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 50,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 57,
+              "eligible": 246,
+              "attempts": 250
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 54,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 107,
+              "met_closed": 54,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 56,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 63,
+              "eligible": 208,
+              "attempts": 214
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 54,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 58,
+              "eligible": 247,
+              "attempts": 255
+            },
+            "earliest": {
+              "met_opened": 94,
+              "met_closed": 54,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 105,
+              "met_closed": 61,
+              "eligible": 247,
+              "attempts": 256
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 106,
+              "met_closed": 60,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "uniform": {
+              "met_opened": 107,
+              "met_closed": 61,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 106,
+              "met_closed": 60,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 71,
+              "eligible": 259,
+              "attempts": 257
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 70,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 73,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 70,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 122,
+              "met_closed": 77,
+              "eligible": 243,
+              "attempts": 253
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 61,
+              "eligible": 193,
+              "attempts": 208
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 62,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 61,
+              "eligible": 193,
+              "attempts": 208
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 64,
+              "eligible": 193,
+              "attempts": 210
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 113,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 112,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 250
+            },
+            "earliest": {
+              "met_opened": 113,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 251
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 52,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "uniform": {
+              "met_opened": 89,
+              "met_closed": 53,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "earliest": {
+              "met_opened": 88,
+              "met_closed": 52,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "on_time_full": {
+              "met_opened": 93,
+              "met_closed": 54,
+              "eligible": 182,
+              "attempts": 199
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 112,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 114,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 66,
+              "eligible": 255,
+              "attempts": 257
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 270000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 234
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 71,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 234
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 67,
+              "eligible": 229,
+              "attempts": 236
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 93,
+              "met_closed": 52,
+              "eligible": 179,
+              "attempts": 201
+            },
+            "uniform": {
+              "met_opened": 96,
+              "met_closed": 59,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 93,
+              "met_closed": 52,
+              "eligible": 179,
+              "attempts": 201
+            },
+            "on_time_full": {
+              "met_opened": 91,
+              "met_closed": 53,
+              "eligible": 179,
+              "attempts": 203
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 72,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 71,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 72,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 73,
+              "eligible": 251,
+              "attempts": 263
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 129,
+              "met_closed": 80,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "uniform": {
+              "met_opened": 126,
+              "met_closed": 77,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "earliest": {
+              "met_opened": 129,
+              "met_closed": 80,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "on_time_full": {
+              "met_opened": 124,
+              "met_closed": 79,
+              "eligible": 263,
+              "attempts": 270
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 133,
+              "met_closed": 76,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 131,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 133,
+              "met_closed": 76,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 126,
+              "met_closed": 76,
+              "eligible": 250,
+              "attempts": 267
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 135,
+              "met_closed": 76,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 135,
+              "met_closed": 72,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "earliest": {
+              "met_opened": 135,
+              "met_closed": 76,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 134,
+              "met_closed": 83,
+              "eligible": 250,
+              "attempts": 259
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 76,
+              "eligible": 254,
+              "attempts": 268
+            },
+            "uniform": {
+              "met_opened": 121,
+              "met_closed": 79,
+              "eligible": 254,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 76,
+              "eligible": 254,
+              "attempts": 268
+            },
+            "on_time_full": {
+              "met_opened": 122,
+              "met_closed": 77,
+              "eligible": 254,
+              "attempts": 267
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 90,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 90,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 90,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 102,
+              "met_closed": 56,
+              "eligible": 223,
+              "attempts": 242
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 91,
+              "met_closed": 44,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "uniform": {
+              "met_opened": 91,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 91,
+              "met_closed": 44,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "on_time_full": {
+              "met_opened": 97,
+              "met_closed": 57,
+              "eligible": 223,
+              "attempts": 226
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 62,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 61,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 62,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 60,
+              "eligible": 233,
+              "attempts": 247
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 104,
+              "met_closed": 46,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "uniform": {
+              "met_opened": 104,
+              "met_closed": 42,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "earliest": {
+              "met_opened": 104,
+              "met_closed": 46,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 50,
+              "eligible": 211,
+              "attempts": 231
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 63,
+              "eligible": 241,
+              "attempts": 243
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 62,
+              "eligible": 241,
+              "attempts": 245
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 61,
+              "eligible": 241,
+              "attempts": 243
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 76,
+              "eligible": 241,
+              "attempts": 245
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 58,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "earliest": {
+              "met_opened": 101,
+              "met_closed": 58,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 55,
+              "eligible": 223,
+              "attempts": 239
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 111,
+              "met_closed": 68,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 111,
+              "met_closed": 68,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 106,
+              "met_closed": 64,
+              "eligible": 254,
+              "attempts": 263
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 55,
+              "eligible": 253,
+              "attempts": 255
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 64,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 54,
+              "eligible": 253,
+              "attempts": 255
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 66,
+              "eligible": 253,
+              "attempts": 259
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 55,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 56,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 55,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "on_time_full": {
+              "met_opened": 95,
+              "met_closed": 53,
+              "eligible": 195,
+              "attempts": 209
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 74,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 70,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 74,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 126,
+              "met_closed": 78,
+              "eligible": 248,
+              "attempts": 266
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 57,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 63,
+              "eligible": 210,
+              "attempts": 226
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 139,
+              "met_closed": 82,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "uniform": {
+              "met_opened": 140,
+              "met_closed": 83,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 139,
+              "met_closed": 82,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "on_time_full": {
+              "met_opened": 140,
+              "met_closed": 81,
+              "eligible": 273,
+              "attempts": 265
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 55,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 53,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 55,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 51,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 138,
+              "met_closed": 71,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "uniform": {
+              "met_opened": 139,
+              "met_closed": 74,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 138,
+              "met_closed": 71,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "on_time_full": {
+              "met_opened": 139,
+              "met_closed": 79,
+              "eligible": 266,
+              "attempts": 270
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 54,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "uniform": {
+              "met_opened": 96,
+              "met_closed": 53,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 54,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 54,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 60,
+              "eligible": 246,
+              "attempts": 246
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 57,
+              "eligible": 246,
+              "attempts": 246
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 60,
+              "eligible": 246,
+              "attempts": 246
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 59,
+              "eligible": 246,
+              "attempts": 247
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 112,
+              "met_closed": 60,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 62,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 60,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 105,
+              "met_closed": 56,
+              "eligible": 208,
+              "attempts": 214
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 96,
+              "met_closed": 58,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 105,
+              "met_closed": 62,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 96,
+              "met_closed": 58,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 65,
+              "eligible": 247,
+              "attempts": 258
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 122,
+              "met_closed": 72,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 66,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "earliest": {
+              "met_opened": 122,
+              "met_closed": 72,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 71,
+              "eligible": 259,
+              "attempts": 255
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 73,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 109,
+              "met_closed": 71,
+              "eligible": 243,
+              "attempts": 251
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 73,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 77,
+              "eligible": 243,
+              "attempts": 253
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 85,
+              "met_closed": 47,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "uniform": {
+              "met_opened": 87,
+              "met_closed": 50,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "earliest": {
+              "met_opened": 85,
+              "met_closed": 47,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 50,
+              "eligible": 193,
+              "attempts": 211
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 63,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 116,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 69,
+              "eligible": 255,
+              "attempts": 252
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 55,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "uniform": {
+              "met_opened": 96,
+              "met_closed": 56,
+              "eligible": 182,
+              "attempts": 196
+            },
+            "earliest": {
+              "met_opened": 97,
+              "met_closed": 55,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "on_time_full": {
+              "met_opened": 95,
+              "met_closed": 56,
+              "eligible": 182,
+              "attempts": 199
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 70,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "earliest": {
+              "met_opened": 116,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 68,
+              "eligible": 255,
+              "attempts": 254
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 280000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 60,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 64,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 60,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 69,
+              "eligible": 229,
+              "attempts": 237
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 89,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 199
+            },
+            "uniform": {
+              "met_opened": 83,
+              "met_closed": 49,
+              "eligible": 179,
+              "attempts": 201
+            },
+            "earliest": {
+              "met_opened": 89,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 199
+            },
+            "on_time_full": {
+              "met_opened": 90,
+              "met_closed": 54,
+              "eligible": 179,
+              "attempts": 202
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 133,
+              "met_closed": 81,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 130,
+              "met_closed": 83,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 133,
+              "met_closed": 81,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 78,
+              "eligible": 251,
+              "attempts": 260
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 65,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "uniform": {
+              "met_opened": 126,
+              "met_closed": 70,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 65,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "on_time_full": {
+              "met_opened": 129,
+              "met_closed": 71,
+              "eligible": 263,
+              "attempts": 270
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "uniform": {
+              "met_opened": 122,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 70,
+              "eligible": 250,
+              "attempts": 268
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 133,
+              "met_closed": 88,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 134,
+              "met_closed": 89,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 133,
+              "met_closed": 88,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 133,
+              "met_closed": 87,
+              "eligible": 250,
+              "attempts": 259
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 102,
+              "met_closed": 65,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 65,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "earliest": {
+              "met_opened": 102,
+              "met_closed": 65,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 267
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "on_time_full": {
+              "met_opened": 107,
+              "met_closed": 49,
+              "eligible": 223,
+              "attempts": 242
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "uniform": {
+              "met_opened": 89,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "earliest": {
+              "met_opened": 88,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "on_time_full": {
+              "met_opened": 90,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 225
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 102,
+              "met_closed": 58,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "uniform": {
+              "met_opened": 104,
+              "met_closed": 59,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "earliest": {
+              "met_opened": 102,
+              "met_closed": 58,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 56,
+              "eligible": 233,
+              "attempts": 249
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 85,
+              "met_closed": 48,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "uniform": {
+              "met_opened": 86,
+              "met_closed": 46,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "earliest": {
+              "met_opened": 85,
+              "met_closed": 48,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "on_time_full": {
+              "met_opened": 79,
+              "met_closed": 45,
+              "eligible": 211,
+              "attempts": 231
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 106,
+              "met_closed": 61,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "uniform": {
+              "met_opened": 106,
+              "met_closed": 61,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "earliest": {
+              "met_opened": 106,
+              "met_closed": 61,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 61,
+              "eligible": 241,
+              "attempts": 246
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 104,
+              "met_closed": 50,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 49,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 104,
+              "met_closed": 50,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 239
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 70,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 71,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 70,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 70,
+              "eligible": 254,
+              "attempts": 264
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 112,
+              "met_closed": 54,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 114,
+              "met_closed": 59,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 111,
+              "met_closed": 53,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 59,
+              "eligible": 253,
+              "attempts": 261
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 92,
+              "met_closed": 40,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "uniform": {
+              "met_opened": 93,
+              "met_closed": 38,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "earliest": {
+              "met_opened": 92,
+              "met_closed": 40,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "on_time_full": {
+              "met_opened": 94,
+              "met_closed": 50,
+              "eligible": 195,
+              "attempts": 211
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 130,
+              "met_closed": 74,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "uniform": {
+              "met_opened": 126,
+              "met_closed": 74,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 130,
+              "met_closed": 74,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "on_time_full": {
+              "met_opened": 132,
+              "met_closed": 81,
+              "eligible": 248,
+              "attempts": 266
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "on_time_full": {
+              "met_opened": 100,
+              "met_closed": 54,
+              "eligible": 210,
+              "attempts": 226
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 128,
+              "met_closed": 68,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 128,
+              "met_closed": 68,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 128,
+              "met_closed": 68,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 124,
+              "met_closed": 66,
+              "eligible": 273,
+              "attempts": 265
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 71,
+              "eligible": 215,
+              "attempts": 225
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 122,
+              "met_closed": 68,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "uniform": {
+              "met_opened": 122,
+              "met_closed": 64,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 122,
+              "met_closed": 68,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "on_time_full": {
+              "met_opened": 126,
+              "met_closed": 69,
+              "eligible": 266,
+              "attempts": 271
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 62,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "uniform": {
+              "met_opened": 102,
+              "met_closed": 62,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 62,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "on_time_full": {
+              "met_opened": 100,
+              "met_closed": 65,
+              "eligible": 203,
+              "attempts": 217
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 57,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 54,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 57,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 104,
+              "met_closed": 57,
+              "eligible": 246,
+              "attempts": 249
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 63,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 63,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 58,
+              "eligible": 208,
+              "attempts": 214
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 49,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 102,
+              "met_closed": 52,
+              "eligible": 247,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 49,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 62,
+              "eligible": 247,
+              "attempts": 259
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 78,
+              "eligible": 259,
+              "attempts": 255
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 79,
+              "eligible": 259,
+              "attempts": 255
+            },
+            "earliest": {
+              "met_opened": 116,
+              "met_closed": 78,
+              "eligible": 259,
+              "attempts": 255
+            },
+            "on_time_full": {
+              "met_opened": 122,
+              "met_closed": 78,
+              "eligible": 259,
+              "attempts": 258
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 71,
+              "eligible": 243,
+              "attempts": 255
+            },
+            "uniform": {
+              "met_opened": 105,
+              "met_closed": 71,
+              "eligible": 243,
+              "attempts": 255
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 71,
+              "eligible": 243,
+              "attempts": 255
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 75,
+              "eligible": 243,
+              "attempts": 255
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 63,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 63,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 63,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 59,
+              "eligible": 193,
+              "attempts": 209
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 252
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 90,
+              "met_closed": 55,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "uniform": {
+              "met_opened": 88,
+              "met_closed": 54,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 89,
+              "met_closed": 55,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "on_time_full": {
+              "met_opened": 85,
+              "met_closed": 52,
+              "eligible": 182,
+              "attempts": 201
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 118,
+              "met_closed": 68,
+              "eligible": 255,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 66,
+              "eligible": 255,
+              "attempts": 259
+            },
+            "earliest": {
+              "met_opened": 118,
+              "met_closed": 68,
+              "eligible": 255,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 259
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 290000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 237
+            },
+            "uniform": {
+              "met_opened": 105,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 237
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 237
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 60,
+              "eligible": 229,
+              "attempts": 238
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 196
+            },
+            "uniform": {
+              "met_opened": 90,
+              "met_closed": 52,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "earliest": {
+              "met_opened": 88,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 196
+            },
+            "on_time_full": {
+              "met_opened": 85,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 203
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 54,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 107,
+              "met_closed": 61,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 54,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 104,
+              "met_closed": 58,
+              "eligible": 251,
+              "attempts": 261
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 129,
+              "met_closed": 70,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "earliest": {
+              "met_opened": 129,
+              "met_closed": 70,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 73,
+              "eligible": 263,
+              "attempts": 272
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 266
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "earliest": {
+              "met_opened": 120,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 266
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 266
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 127,
+              "met_closed": 66,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 124,
+              "met_closed": 68,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 127,
+              "met_closed": 66,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 72,
+              "eligible": 250,
+              "attempts": 262
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 69,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 76,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 69,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "on_time_full": {
+              "met_opened": 118,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 267
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 50,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 50,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 241
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 92,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "uniform": {
+              "met_opened": 92,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 92,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "on_time_full": {
+              "met_opened": 92,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 222
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 123,
+              "met_closed": 63,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 68,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "earliest": {
+              "met_opened": 123,
+              "met_closed": 63,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "on_time_full": {
+              "met_opened": 118,
+              "met_closed": 62,
+              "eligible": 233,
+              "attempts": 249
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 96,
+              "met_closed": 54,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 56,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "earliest": {
+              "met_opened": 96,
+              "met_closed": 54,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "on_time_full": {
+              "met_opened": 93,
+              "met_closed": 57,
+              "eligible": 211,
+              "attempts": 234
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 69,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "uniform": {
+              "met_opened": 114,
+              "met_closed": 69,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "earliest": {
+              "met_opened": 116,
+              "met_closed": 69,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 71,
+              "eligible": 241,
+              "attempts": 246
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "uniform": {
+              "met_opened": 104,
+              "met_closed": 60,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "earliest": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 60,
+              "eligible": 223,
+              "attempts": 237
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 66,
+              "eligible": 254,
+              "attempts": 265
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 65,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 124,
+              "met_closed": 68,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 65,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 69,
+              "eligible": 253,
+              "attempts": 259
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 57,
+              "eligible": 195,
+              "attempts": 209
+            },
+            "uniform": {
+              "met_opened": 96,
+              "met_closed": 58,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "earliest": {
+              "met_opened": 94,
+              "met_closed": 57,
+              "eligible": 195,
+              "attempts": 209
+            },
+            "on_time_full": {
+              "met_opened": 102,
+              "met_closed": 61,
+              "eligible": 195,
+              "attempts": 212
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 123,
+              "met_closed": 74,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "uniform": {
+              "met_opened": 127,
+              "met_closed": 77,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "earliest": {
+              "met_opened": 123,
+              "met_closed": 74,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "on_time_full": {
+              "met_opened": 128,
+              "met_closed": 82,
+              "eligible": 248,
+              "attempts": 267
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 57,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 59,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 57,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 54,
+              "eligible": 210,
+              "attempts": 227
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 134,
+              "met_closed": 81,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 133,
+              "met_closed": 79,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 134,
+              "met_closed": 81,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 77,
+              "eligible": 273,
+              "attempts": 265
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 58,
+              "eligible": 215,
+              "attempts": 222
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 58,
+              "eligible": 215,
+              "attempts": 222
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 58,
+              "eligible": 215,
+              "attempts": 222
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 55,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 123,
+              "met_closed": 68,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 70,
+              "eligible": 266,
+              "attempts": 270
+            },
+            "earliest": {
+              "met_opened": 123,
+              "met_closed": 68,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "on_time_full": {
+              "met_opened": 129,
+              "met_closed": 81,
+              "eligible": 266,
+              "attempts": 273
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 66,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "uniform": {
+              "met_opened": 97,
+              "met_closed": 66,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 66,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 60,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 46,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "uniform": {
+              "met_opened": 97,
+              "met_closed": 44,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "earliest": {
+              "met_opened": 101,
+              "met_closed": 46,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "on_time_full": {
+              "met_opened": 105,
+              "met_closed": 61,
+              "eligible": 246,
+              "attempts": 250
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 65,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "uniform": {
+              "met_opened": 109,
+              "met_closed": 68,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 65,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "on_time_full": {
+              "met_opened": 105,
+              "met_closed": 67,
+              "eligible": 208,
+              "attempts": 215
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 62,
+              "eligible": 247,
+              "attempts": 254
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 65,
+              "eligible": 247,
+              "attempts": 253
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 59,
+              "eligible": 247,
+              "attempts": 253
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 62,
+              "eligible": 247,
+              "attempts": 256
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 76,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 76,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 76,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "on_time_full": {
+              "met_opened": 126,
+              "met_closed": 76,
+              "eligible": 259,
+              "attempts": 257
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 123,
+              "met_closed": 73,
+              "eligible": 243,
+              "attempts": 251
+            },
+            "uniform": {
+              "met_opened": 122,
+              "met_closed": 75,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 123,
+              "met_closed": 73,
+              "eligible": 243,
+              "attempts": 251
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 79,
+              "eligible": 243,
+              "attempts": 253
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 93,
+              "met_closed": 56,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "uniform": {
+              "met_opened": 95,
+              "met_closed": 58,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "earliest": {
+              "met_opened": 93,
+              "met_closed": 56,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "on_time_full": {
+              "met_opened": 94,
+              "met_closed": 54,
+              "eligible": 193,
+              "attempts": 211
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 68,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 120,
+              "met_closed": 68,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 249
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 86,
+              "met_closed": 46,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "uniform": {
+              "met_opened": 82,
+              "met_closed": 44,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 86,
+              "met_closed": 46,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "on_time_full": {
+              "met_opened": 82,
+              "met_closed": 46,
+              "eligible": 182,
+              "attempts": 202
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 76,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 79,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 76,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 75,
+              "eligible": 255,
+              "attempts": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 300000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 61,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 61,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 61,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 56,
+              "eligible": 229,
+              "attempts": 234
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 81,
+              "met_closed": 47,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "uniform": {
+              "met_opened": 79,
+              "met_closed": 48,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 81,
+              "met_closed": 47,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "on_time_full": {
+              "met_opened": 78,
+              "met_closed": 52,
+              "eligible": 179,
+              "attempts": 200
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 69,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 122,
+              "met_closed": 69,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 118,
+              "met_closed": 68,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 64,
+              "eligible": 251,
+              "attempts": 261
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 137,
+              "met_closed": 86,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "uniform": {
+              "met_opened": 135,
+              "met_closed": 85,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 137,
+              "met_closed": 86,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "on_time_full": {
+              "met_opened": 138,
+              "met_closed": 85,
+              "eligible": 263,
+              "attempts": 269
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 129,
+              "met_closed": 70,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "uniform": {
+              "met_opened": 131,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 266
+            },
+            "earliest": {
+              "met_opened": 129,
+              "met_closed": 70,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "on_time_full": {
+              "met_opened": 130,
+              "met_closed": 68,
+              "eligible": 250,
+              "attempts": 269
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 127,
+              "met_closed": 74,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 129,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 259
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 127,
+              "met_closed": 77,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "uniform": {
+              "met_opened": 126,
+              "met_closed": 76,
+              "eligible": 254,
+              "attempts": 268
+            },
+            "earliest": {
+              "met_opened": 125,
+              "met_closed": 73,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 75,
+              "eligible": 254,
+              "attempts": 270
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 58,
+              "eligible": 223,
+              "attempts": 241
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 95,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "uniform": {
+              "met_opened": 95,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "earliest": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 226
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 53,
+              "eligible": 233,
+              "attempts": 246
+            },
+            "uniform": {
+              "met_opened": 105,
+              "met_closed": 58,
+              "eligible": 233,
+              "attempts": 247
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 53,
+              "eligible": 233,
+              "attempts": 246
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 54,
+              "eligible": 233,
+              "attempts": 248
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 95,
+              "met_closed": 52,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "uniform": {
+              "met_opened": 95,
+              "met_closed": 52,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "earliest": {
+              "met_opened": 95,
+              "met_closed": 52,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "on_time_full": {
+              "met_opened": 87,
+              "met_closed": 47,
+              "eligible": 211,
+              "attempts": 231
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 122,
+              "met_closed": 78,
+              "eligible": 241,
+              "attempts": 247
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 70,
+              "eligible": 241,
+              "attempts": 247
+            },
+            "earliest": {
+              "met_opened": 122,
+              "met_closed": 78,
+              "eligible": 241,
+              "attempts": 247
+            },
+            "on_time_full": {
+              "met_opened": 128,
+              "met_closed": 83,
+              "eligible": 241,
+              "attempts": 246
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 44,
+              "eligible": 223,
+              "attempts": 238
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 127,
+              "met_closed": 73,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "uniform": {
+              "met_opened": 129,
+              "met_closed": 78,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "earliest": {
+              "met_opened": 127,
+              "met_closed": 73,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "on_time_full": {
+              "met_opened": 118,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 265
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 61,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 65,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 61,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 106,
+              "met_closed": 62,
+              "eligible": 253,
+              "attempts": 260
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 55,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "uniform": {
+              "met_opened": 112,
+              "met_closed": 56,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 55,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "on_time_full": {
+              "met_opened": 118,
+              "met_closed": 65,
+              "eligible": 195,
+              "attempts": 212
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 70,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 71,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 70,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 68,
+              "eligible": 248,
+              "attempts": 265
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 61,
+              "eligible": 210,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 57,
+              "eligible": 210,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 63,
+              "eligible": 210,
+              "attempts": 224
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 76,
+              "eligible": 273,
+              "attempts": 265
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 75,
+              "eligible": 273,
+              "attempts": 265
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 76,
+              "eligible": 273,
+              "attempts": 265
+            },
+            "on_time_full": {
+              "met_opened": 128,
+              "met_closed": 77,
+              "eligible": 273,
+              "attempts": 266
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 54,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 97,
+              "met_closed": 54,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 97,
+              "met_closed": 54,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 59,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 122,
+              "met_closed": 74,
+              "eligible": 266,
+              "attempts": 266
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 77,
+              "eligible": 266,
+              "attempts": 267
+            },
+            "earliest": {
+              "met_opened": 122,
+              "met_closed": 74,
+              "eligible": 266,
+              "attempts": 266
+            },
+            "on_time_full": {
+              "met_opened": 128,
+              "met_closed": 78,
+              "eligible": 266,
+              "attempts": 269
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 93,
+              "met_closed": 54,
+              "eligible": 203,
+              "attempts": 215
+            },
+            "uniform": {
+              "met_opened": 95,
+              "met_closed": 58,
+              "eligible": 203,
+              "attempts": 215
+            },
+            "earliest": {
+              "met_opened": 93,
+              "met_closed": 54,
+              "eligible": 203,
+              "attempts": 215
+            },
+            "on_time_full": {
+              "met_opened": 100,
+              "met_closed": 57,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 68,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 65,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 68,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 66,
+              "eligible": 246,
+              "attempts": 249
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 102,
+              "met_closed": 60,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 59,
+              "eligible": 208,
+              "attempts": 214
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 59,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 104,
+              "met_closed": 56,
+              "eligible": 247,
+              "attempts": 255
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 59,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 94,
+              "met_closed": 56,
+              "eligible": 247,
+              "attempts": 257
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 62,
+              "eligible": 259,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 60,
+              "eligible": 259,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 62,
+              "eligible": 259,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 71,
+              "eligible": 259,
+              "attempts": 255
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 76,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 80,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 76,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "on_time_full": {
+              "met_opened": 124,
+              "met_closed": 85,
+              "eligible": 243,
+              "attempts": 254
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 79,
+              "met_closed": 43,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "uniform": {
+              "met_opened": 81,
+              "met_closed": 44,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "earliest": {
+              "met_opened": 79,
+              "met_closed": 43,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "on_time_full": {
+              "met_opened": 91,
+              "met_closed": 55,
+              "eligible": 193,
+              "attempts": 211
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 106,
+              "met_closed": 58,
+              "eligible": 255,
+              "attempts": 247
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 57,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "earliest": {
+              "met_opened": 106,
+              "met_closed": 58,
+              "eligible": 255,
+              "attempts": 247
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 247
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 79,
+              "met_closed": 40,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "uniform": {
+              "met_opened": 82,
+              "met_closed": 43,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "earliest": {
+              "met_opened": 79,
+              "met_closed": 40,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "on_time_full": {
+              "met_opened": 89,
+              "met_closed": 46,
+              "eligible": 182,
+              "attempts": 200
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 69,
+              "eligible": 255,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 121,
+              "met_closed": 74,
+              "eligible": 255,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 69,
+              "eligible": 255,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 123,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 258
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 310000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 46,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 47,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 45,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 235
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 60,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "uniform": {
+              "met_opened": 95,
+              "met_closed": 60,
+              "eligible": 179,
+              "attempts": 198
+            },
+            "earliest": {
+              "met_opened": 96,
+              "met_closed": 62,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "on_time_full": {
+              "met_opened": 84,
+              "met_closed": 56,
+              "eligible": 179,
+              "attempts": 203
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 65,
+              "eligible": 251,
+              "attempts": 260
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 69,
+              "eligible": 251,
+              "attempts": 260
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 65,
+              "eligible": 251,
+              "attempts": 260
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 71,
+              "eligible": 251,
+              "attempts": 261
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 263,
+              "attempts": 267
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 263,
+              "attempts": 267
+            },
+            "on_time_full": {
+              "met_opened": 123,
+              "met_closed": 71,
+              "eligible": 263,
+              "attempts": 271
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 64,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 78,
+              "eligible": 250,
+              "attempts": 267
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 136,
+              "met_closed": 78,
+              "eligible": 250,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 137,
+              "met_closed": 79,
+              "eligible": 250,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 136,
+              "met_closed": 78,
+              "eligible": 250,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 135,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 259
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 106,
+              "met_closed": 66,
+              "eligible": 254,
+              "attempts": 268
+            },
+            "uniform": {
+              "met_opened": 112,
+              "met_closed": 68,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 268
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 70,
+              "eligible": 254,
+              "attempts": 269
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 91,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "uniform": {
+              "met_opened": 94,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "earliest": {
+              "met_opened": 91,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "on_time_full": {
+              "met_opened": 97,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 243
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "uniform": {
+              "met_opened": 96,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "on_time_full": {
+              "met_opened": 97,
+              "met_closed": 44,
+              "eligible": 223,
+              "attempts": 222
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 56,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 63,
+              "eligible": 233,
+              "attempts": 246
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 56,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 59,
+              "eligible": 233,
+              "attempts": 248
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 95,
+              "met_closed": 46,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "uniform": {
+              "met_opened": 94,
+              "met_closed": 45,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "earliest": {
+              "met_opened": 95,
+              "met_closed": 46,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "on_time_full": {
+              "met_opened": 94,
+              "met_closed": 47,
+              "eligible": 211,
+              "attempts": 232
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 118,
+              "met_closed": 70,
+              "eligible": 241,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 70,
+              "eligible": 241,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 118,
+              "met_closed": 70,
+              "eligible": 241,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 74,
+              "eligible": 241,
+              "attempts": 248
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 52,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 104,
+              "met_closed": 50,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 96,
+              "met_closed": 50,
+              "eligible": 223,
+              "attempts": 237
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 113,
+              "met_closed": 58,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 63,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 113,
+              "met_closed": 58,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 128,
+              "met_closed": 74,
+              "eligible": 254,
+              "attempts": 263
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 112,
+              "met_closed": 63,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 68,
+              "eligible": 253,
+              "attempts": 259
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 63,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 62,
+              "eligible": 253,
+              "attempts": 259
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 51,
+              "eligible": 195,
+              "attempts": 209
+            },
+            "uniform": {
+              "met_opened": 107,
+              "met_closed": 54,
+              "eligible": 195,
+              "attempts": 208
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 51,
+              "eligible": 195,
+              "attempts": 209
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 60,
+              "eligible": 195,
+              "attempts": 211
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 75,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 72,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 120,
+              "met_closed": 75,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 78,
+              "eligible": 248,
+              "attempts": 264
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 69,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 70,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 69,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 71,
+              "eligible": 210,
+              "attempts": 226
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 134,
+              "met_closed": 77,
+              "eligible": 273,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 136,
+              "met_closed": 78,
+              "eligible": 273,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 134,
+              "met_closed": 77,
+              "eligible": 273,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 132,
+              "met_closed": 74,
+              "eligible": 273,
+              "attempts": 264
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 97,
+              "met_closed": 50,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 90,
+              "met_closed": 48,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 62,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 65,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 62,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 66,
+              "eligible": 266,
+              "attempts": 270
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 57,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "uniform": {
+              "met_opened": 102,
+              "met_closed": 57,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 55,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 55,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 118,
+              "met_closed": 60,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 59,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 57,
+              "eligible": 246,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 60,
+              "eligible": 246,
+              "attempts": 251
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 64,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 64,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 214
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 69,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 70,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 120,
+              "met_closed": 69,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 78,
+              "eligible": 247,
+              "attempts": 256
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 112,
+              "met_closed": 54,
+              "eligible": 259,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 57,
+              "eligible": 259,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 54,
+              "eligible": 259,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 69,
+              "eligible": 259,
+              "attempts": 256
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 111,
+              "met_closed": 77,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 109,
+              "met_closed": 75,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "earliest": {
+              "met_opened": 111,
+              "met_closed": 77,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 80,
+              "eligible": 243,
+              "attempts": 253
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 56,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "uniform": {
+              "met_opened": 92,
+              "met_closed": 55,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "earliest": {
+              "met_opened": 94,
+              "met_closed": 56,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "on_time_full": {
+              "met_opened": 95,
+              "met_closed": 60,
+              "eligible": 193,
+              "attempts": 209
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 53,
+              "eligible": 255,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 49,
+              "eligible": 255,
+              "attempts": 250
+            },
+            "earliest": {
+              "met_opened": 101,
+              "met_closed": 53,
+              "eligible": 255,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 100,
+              "met_closed": 52,
+              "eligible": 255,
+              "attempts": 250
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 87,
+              "met_closed": 50,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "uniform": {
+              "met_opened": 90,
+              "met_closed": 52,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "earliest": {
+              "met_opened": 87,
+              "met_closed": 50,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "on_time_full": {
+              "met_opened": 91,
+              "met_closed": 52,
+              "eligible": 182,
+              "attempts": 201
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 135,
+              "met_closed": 83,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 137,
+              "met_closed": 84,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 135,
+              "met_closed": 83,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 140,
+              "met_closed": 89,
+              "eligible": 255,
+              "attempts": 257
+            }
+          }
+        }
+      }
+    }
+  ]
+}

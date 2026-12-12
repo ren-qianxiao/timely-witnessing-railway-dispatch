@@ -1,0 +1,232 @@
+{
+  "development_mixture": [
+    "age3",
+    "age3",
+    0.0
+  ],
+  "seed_offsets": [
+    480000,
+    490000
+  ],
+  "fingerprints": {
+    "bodo_trond": [
+      "65b1ed14ec3c683cfb51d29e30bea6a6",
+      "a860dfbf31f15f6ebeb24d188b54331d"
+    ],
+    "oslo_stav": [
+      "3701b2b47988db494606a69b9b94b58b",
+      "20a0d119ae849d5678b2e5bd37368a01"
+    ],
+    "oslo_voss": [
+      "0b55061d1f80da68a741bc69f17dbacf",
+      "4171e88daf2c747e6c2b5a482ee05c02"
+    ],
+    "stav_oslo": [
+      "8b8264380df9e1575925dbd6143fd51d",
+      "d1f9acdbca0cae6467351bef71321493"
+    ],
+    "trond_bodo": [
+      "c92254145cc17547da803a958c93ea9b",
+      "361c58ba574811ba3291518959202593"
+    ],
+    "trond_oslo": [
+      "7749426798fb2bcc4b7745c47fe4f31c",
+      "3a73780cc1c55dc068b63d8aa6777970"
+    ],
+    "voss_oslo": [
+      "a664f7be4830c45824763f8c3875a37b",
+      "515f2863de47735954d0f699d2bcb2d1"
+    ]
+  },
+  "directions": [
+    {
+      "route": "bodo_trond",
+      "raw_rows": [
+        26393,
+        28929
+      ],
+      "exact_matches": 1435,
+      "included_runs": 4,
+      "segments": 77,
+      "included_blocks": 1173,
+      "selection": {
+        "netcom_only": 24958,
+        "telenor_only": 27494,
+        "nonpositive_duration": 179,
+        "overlap": 11,
+        "included": 1173,
+        "short_segment": 72
+      },
+      "eligible_journeys": 4,
+      "eligible": 1076,
+      "proposed_pct": 12.113122840996395,
+      "proposed_attempts": 158.625,
+      "matched_pct": 10.6576997121938,
+      "matched_attempts": 137.875,
+      "guard90_pct": 13.32985453785829,
+      "guard90_attempts": 146.875
+    },
+    {
+      "route": "oslo_stav",
+      "raw_rows": [
+        20095,
+        19577
+      ],
+      "exact_matches": 4979,
+      "included_runs": 26,
+      "segments": 220,
+      "included_blocks": 2702,
+      "selection": {
+        "netcom_only": 15116,
+        "telenor_only": 14598,
+        "overlap": 131,
+        "nonpositive_duration": 500,
+        "short_segment": 1646,
+        "included": 2702
+      },
+      "eligible_journeys": 26,
+      "eligible": 2409,
+      "proposed_pct": 26.113677040103116,
+      "proposed_attempts": 104.3076923076923,
+      "matched_pct": 23.941283972403777,
+      "matched_attempts": 94.5,
+      "guard90_pct": 26.33829643651654,
+      "guard90_attempts": 98.15384615384616
+    },
+    {
+      "route": "oslo_voss",
+      "raw_rows": [
+        9106,
+        11628
+      ],
+      "exact_matches": 396,
+      "included_runs": 2,
+      "segments": 10,
+      "included_blocks": 324,
+      "selection": {
+        "netcom_only": 8710,
+        "telenor_only": 11232,
+        "nonpositive_duration": 32,
+        "overlap": 11,
+        "included": 324,
+        "short_segment": 29
+      },
+      "eligible_journeys": 2,
+      "eligible": 313,
+      "proposed_pct": 25.237832761718117,
+      "proposed_attempts": 144.75,
+      "matched_pct": 24.75604278948228,
+      "matched_attempts": 133.75,
+      "guard90_pct": 25.556304099297726,
+      "guard90_attempts": 139.25
+    },
+    {
+      "route": "stav_oslo",
+      "raw_rows": [
+        20656,
+        18710
+      ],
+      "exact_matches": 2742,
+      "included_runs": 14,
+      "segments": 129,
+      "included_blocks": 1607,
+      "selection": {
+        "netcom_only": 17914,
+        "telenor_only": 15968,
+        "nonpositive_duration": 278,
+        "overlap": 63,
+        "short_segment": 794,
+        "included": 1607
+      },
+      "eligible_journeys": 14,
+      "eligible": 1441,
+      "proposed_pct": 23.70854234181591,
+      "proposed_attempts": 120.21428571428571,
+      "matched_pct": 21.989662130986037,
+      "matched_attempts": 110.57142857142857,
+      "guard90_pct": 23.40513978877978,
+      "guard90_attempts": 112.32142857142857
+    },
+    {
+      "route": "trond_bodo",
+      "raw_rows": [
+        25966,
+        29255
+      ],
+      "exact_matches": 5354,
+      "included_runs": 18,
+      "segments": 279,
+      "included_blocks": 4086,
+      "selection": {
+        "netcom_only": 20612,
+        "telenor_only": 23901,
+        "overlap": 61,
+        "nonpositive_duration": 752,
+        "included": 4086,
+        "short_segment": 455
+      },
+      "eligible_journeys": 18,
+      "eligible": 3716,
+      "proposed_pct": 12.890464812493981,
+      "proposed_attempts": 129.55555555555554,
+      "matched_pct": 11.624536462012083,
+      "matched_attempts": 115.86111111111111,
+      "guard90_pct": 13.503902103810377,
+      "guard90_attempts": 127.16666666666667
+    },
+    {
+      "route": "trond_oslo",
+      "raw_rows": [
+        9695,
+        9689
+      ],
+      "exact_matches": 9289,
+      "included_runs": 33,
+      "segments": 171,
+      "included_blocks": 7795,
+      "selection": {
+        "netcom_only": 406,
+        "telenor_only": 400,
+        "nonpositive_duration": 1228,
+        "overlap": 212,
+        "included": 7795,
+        "short_segment": 54
+      },
+      "eligible_journeys": 33,
+      "eligible": 7619,
+      "proposed_pct": 26.430161535597875,
+      "proposed_attempts": 233.07575757575756,
+      "matched_pct": 25.109019242297233,
+      "matched_attempts": 226.1969696969697,
+      "guard90_pct": 24.326200878609956,
+      "guard90_attempts": 231.54545454545453
+    },
+    {
+      "route": "voss_oslo",
+      "raw_rows": [
+        9856,
+        11446
+      ],
+      "exact_matches": 389,
+      "included_runs": 2,
+      "segments": 14,
+      "included_blocks": 313,
+      "selection": {
+        "netcom_only": 9467,
+        "telenor_only": 11057,
+        "nonpositive_duration": 33,
+        "overlap": 13,
+        "included": 313,
+        "short_segment": 30
+      },
+      "eligible_journeys": 2,
+      "eligible": 297,
+      "proposed_pct": 18.360544217687075,
+      "proposed_attempts": 149.25,
+      "matched_pct": 17.863945578231295,
+      "matched_attempts": 137.5,
+      "guard90_pct": 22.585034013605444,
+      "guard90_attempts": 142.25
+    }
+  ]
+}

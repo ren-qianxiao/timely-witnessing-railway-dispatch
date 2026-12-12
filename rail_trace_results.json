@@ -1,0 +1,4807 @@
+{
+  "doi": "10.5281/zenodo.47707",
+  "published_md5": {
+    "netcom": "e3b4762f3b5ebee6700e9214daf5be39",
+    "telenor": "dd2181c92f6b5775711817645f19d129"
+  },
+  "flow": {
+    "raw_rows": [
+      9220,
+      9221
+    ],
+    "exact_matches": 8854,
+    "included_runs": 31,
+    "segments": 186,
+    "included_blocks": 7455
+  },
+  "scenarios": [
+    {
+      "threshold": 0.25,
+      "swap": false,
+      "summary": {
+        "selective": {
+          "mean_attempt_reduction": 0.08201561008022502,
+          "mean_on_time_delta": -0.005340868406623726,
+          "runs_with_positive_due_delta": 8
+        },
+        "adaptive": {
+          "mean_attempt_reduction": 0.055951851397961154,
+          "mean_on_time_delta": -0.009295294836601341,
+          "runs_with_positive_due_delta": 10
+        },
+        "periodic_myopic": {
+          "mean_attempt_reduction": 0.2812809351112439,
+          "mean_on_time_delta": -0.24216337567858176,
+          "runs_with_positive_due_delta": 0
+        }
+      },
+      "runs": [
+        {
+          "run": 1,
+          "policies": {
+            "selective": {
+              "attempts": 256,
+              "covered_due": 159,
+              "due_records": 218
+            },
+            "adaptive": {
+              "attempts": 270,
+              "covered_due": 162,
+              "due_records": 218
+            },
+            "triggered_myopic": {
+              "attempts": 275,
+              "covered_due": 165,
+              "due_records": 218
+            },
+            "periodic_myopic": {
+              "attempts": 195,
+              "covered_due": 109,
+              "due_records": 218
+            }
+          }
+        },
+        {
+          "run": 2,
+          "policies": {
+            "selective": {
+              "attempts": 193,
+              "covered_due": 120,
+              "due_records": 166
+            },
+            "adaptive": {
+              "attempts": 195,
+              "covered_due": 123,
+              "due_records": 166
+            },
+            "triggered_myopic": {
+              "attempts": 216,
+              "covered_due": 117,
+              "due_records": 166
+            },
+            "periodic_myopic": {
+              "attempts": 145,
+              "covered_due": 83,
+              "due_records": 166
+            }
+          }
+        },
+        {
+          "run": 3,
+          "policies": {
+            "selective": {
+              "attempts": 276,
+              "covered_due": 181,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 285,
+              "covered_due": 178,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 289,
+              "covered_due": 185,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 214,
+              "covered_due": 129,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 4,
+          "policies": {
+            "selective": {
+              "attempts": 267,
+              "covered_due": 194,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 279,
+              "covered_due": 191,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 296,
+              "covered_due": 196,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 221,
+              "covered_due": 132,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 5,
+          "policies": {
+            "selective": {
+              "attempts": 266,
+              "covered_due": 172,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 270,
+              "covered_due": 170,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 283,
+              "covered_due": 176,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 200,
+              "covered_due": 102,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 6,
+          "policies": {
+            "selective": {
+              "attempts": 263,
+              "covered_due": 177,
+              "due_records": 237
+            },
+            "adaptive": {
+              "attempts": 276,
+              "covered_due": 176,
+              "due_records": 237
+            },
+            "triggered_myopic": {
+              "attempts": 282,
+              "covered_due": 177,
+              "due_records": 237
+            },
+            "periodic_myopic": {
+              "attempts": 206,
+              "covered_due": 132,
+              "due_records": 237
+            }
+          }
+        },
+        {
+          "run": 7,
+          "policies": {
+            "selective": {
+              "attempts": 265,
+              "covered_due": 166,
+              "due_records": 234
+            },
+            "adaptive": {
+              "attempts": 264,
+              "covered_due": 169,
+              "due_records": 234
+            },
+            "triggered_myopic": {
+              "attempts": 287,
+              "covered_due": 166,
+              "due_records": 234
+            },
+            "periodic_myopic": {
+              "attempts": 202,
+              "covered_due": 110,
+              "due_records": 234
+            }
+          }
+        },
+        {
+          "run": 8,
+          "policies": {
+            "selective": {
+              "attempts": 247,
+              "covered_due": 160,
+              "due_records": 210
+            },
+            "adaptive": {
+              "attempts": 257,
+              "covered_due": 157,
+              "due_records": 210
+            },
+            "triggered_myopic": {
+              "attempts": 266,
+              "covered_due": 161,
+              "due_records": 210
+            },
+            "periodic_myopic": {
+              "attempts": 199,
+              "covered_due": 128,
+              "due_records": 210
+            }
+          }
+        },
+        {
+          "run": 9,
+          "policies": {
+            "selective": {
+              "attempts": 234,
+              "covered_due": 152,
+              "due_records": 211
+            },
+            "adaptive": {
+              "attempts": 229,
+              "covered_due": 155,
+              "due_records": 211
+            },
+            "triggered_myopic": {
+              "attempts": 251,
+              "covered_due": 158,
+              "due_records": 211
+            },
+            "periodic_myopic": {
+              "attempts": 185,
+              "covered_due": 118,
+              "due_records": 211
+            }
+          }
+        },
+        {
+          "run": 10,
+          "policies": {
+            "selective": {
+              "attempts": 249,
+              "covered_due": 174,
+              "due_records": 223
+            },
+            "adaptive": {
+              "attempts": 251,
+              "covered_due": 173,
+              "due_records": 223
+            },
+            "triggered_myopic": {
+              "attempts": 262,
+              "covered_due": 183,
+              "due_records": 223
+            },
+            "periodic_myopic": {
+              "attempts": 203,
+              "covered_due": 110,
+              "due_records": 223
+            }
+          }
+        },
+        {
+          "run": 11,
+          "policies": {
+            "selective": {
+              "attempts": 237,
+              "covered_due": 152,
+              "due_records": 194
+            },
+            "adaptive": {
+              "attempts": 242,
+              "covered_due": 152,
+              "due_records": 194
+            },
+            "triggered_myopic": {
+              "attempts": 242,
+              "covered_due": 155,
+              "due_records": 194
+            },
+            "periodic_myopic": {
+              "attempts": 180,
+              "covered_due": 124,
+              "due_records": 194
+            }
+          }
+        },
+        {
+          "run": 12,
+          "policies": {
+            "selective": {
+              "attempts": 271,
+              "covered_due": 171,
+              "due_records": 228
+            },
+            "adaptive": {
+              "attempts": 270,
+              "covered_due": 171,
+              "due_records": 228
+            },
+            "triggered_myopic": {
+              "attempts": 301,
+              "covered_due": 173,
+              "due_records": 228
+            },
+            "periodic_myopic": {
+              "attempts": 209,
+              "covered_due": 120,
+              "due_records": 228
+            }
+          }
+        },
+        {
+          "run": 13,
+          "policies": {
+            "selective": {
+              "attempts": 257,
+              "covered_due": 165,
+              "due_records": 212
+            },
+            "adaptive": {
+              "attempts": 253,
+              "covered_due": 168,
+              "due_records": 212
+            },
+            "triggered_myopic": {
+              "attempts": 285,
+              "covered_due": 167,
+              "due_records": 212
+            },
+            "periodic_myopic": {
+              "attempts": 206,
+              "covered_due": 110,
+              "due_records": 212
+            }
+          }
+        },
+        {
+          "run": 14,
+          "policies": {
+            "selective": {
+              "attempts": 259,
+              "covered_due": 188,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 277,
+              "covered_due": 183,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 285,
+              "covered_due": 185,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 209,
+              "covered_due": 112,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 15,
+          "policies": {
+            "selective": {
+              "attempts": 271,
+              "covered_due": 174,
+              "due_records": 238
+            },
+            "adaptive": {
+              "attempts": 276,
+              "covered_due": 169,
+              "due_records": 238
+            },
+            "triggered_myopic": {
+              "attempts": 303,
+              "covered_due": 173,
+              "due_records": 238
+            },
+            "periodic_myopic": {
+              "attempts": 206,
+              "covered_due": 107,
+              "due_records": 238
+            }
+          }
+        },
+        {
+          "run": 16,
+          "policies": {
+            "selective": {
+              "attempts": 210,
+              "covered_due": 156,
+              "due_records": 186
+            },
+            "adaptive": {
+              "attempts": 215,
+              "covered_due": 158,
+              "due_records": 186
+            },
+            "triggered_myopic": {
+              "attempts": 229,
+              "covered_due": 157,
+              "due_records": 186
+            },
+            "periodic_myopic": {
+              "attempts": 174,
+              "covered_due": 119,
+              "due_records": 186
+            }
+          }
+        },
+        {
+          "run": 17,
+          "policies": {
+            "selective": {
+              "attempts": 270,
+              "covered_due": 167,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 277,
+              "covered_due": 167,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 310,
+              "covered_due": 164,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 201,
+              "covered_due": 87,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 18,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 170,
+              "due_records": 200
+            },
+            "adaptive": {
+              "attempts": 249,
+              "covered_due": 172,
+              "due_records": 200
+            },
+            "triggered_myopic": {
+              "attempts": 265,
+              "covered_due": 170,
+              "due_records": 200
+            },
+            "periodic_myopic": {
+              "attempts": 201,
+              "covered_due": 125,
+              "due_records": 200
+            }
+          }
+        },
+        {
+          "run": 19,
+          "policies": {
+            "selective": {
+              "attempts": 291,
+              "covered_due": 194,
+              "due_records": 265
+            },
+            "adaptive": {
+              "attempts": 300,
+              "covered_due": 191,
+              "due_records": 265
+            },
+            "triggered_myopic": {
+              "attempts": 314,
+              "covered_due": 197,
+              "due_records": 265
+            },
+            "periodic_myopic": {
+              "attempts": 229,
+              "covered_due": 128,
+              "due_records": 265
+            }
+          }
+        },
+        {
+          "run": 20,
+          "policies": {
+            "selective": {
+              "attempts": 247,
+              "covered_due": 173,
+              "due_records": 209
+            },
+            "adaptive": {
+              "attempts": 249,
+              "covered_due": 171,
+              "due_records": 209
+            },
+            "triggered_myopic": {
+              "attempts": 272,
+              "covered_due": 168,
+              "due_records": 209
+            },
+            "periodic_myopic": {
+              "attempts": 202,
+              "covered_due": 129,
+              "due_records": 209
+            }
+          }
+        },
+        {
+          "run": 21,
+          "policies": {
+            "selective": {
+              "attempts": 272,
+              "covered_due": 173,
+              "due_records": 257
+            },
+            "adaptive": {
+              "attempts": 292,
+              "covered_due": 173,
+              "due_records": 257
+            },
+            "triggered_myopic": {
+              "attempts": 305,
+              "covered_due": 181,
+              "due_records": 257
+            },
+            "periodic_myopic": {
+              "attempts": 207,
+              "covered_due": 121,
+              "due_records": 257
+            }
+          }
+        },
+        {
+          "run": 22,
+          "policies": {
+            "selective": {
+              "attempts": 244,
+              "covered_due": 161,
+              "due_records": 195
+            },
+            "adaptive": {
+              "attempts": 257,
+              "covered_due": 155,
+              "due_records": 195
+            },
+            "triggered_myopic": {
+              "attempts": 277,
+              "covered_due": 154,
+              "due_records": 195
+            },
+            "periodic_myopic": {
+              "attempts": 195,
+              "covered_due": 106,
+              "due_records": 195
+            }
+          }
+        },
+        {
+          "run": 23,
+          "policies": {
+            "selective": {
+              "attempts": 264,
+              "covered_due": 170,
+              "due_records": 235
+            },
+            "adaptive": {
+              "attempts": 283,
+              "covered_due": 169,
+              "due_records": 235
+            },
+            "triggered_myopic": {
+              "attempts": 285,
+              "covered_due": 174,
+              "due_records": 235
+            },
+            "periodic_myopic": {
+              "attempts": 206,
+              "covered_due": 118,
+              "due_records": 235
+            }
+          }
+        },
+        {
+          "run": 24,
+          "policies": {
+            "selective": {
+              "attempts": 236,
+              "covered_due": 165,
+              "due_records": 201
+            },
+            "adaptive": {
+              "attempts": 243,
+              "covered_due": 163,
+              "due_records": 201
+            },
+            "triggered_myopic": {
+              "attempts": 258,
+              "covered_due": 167,
+              "due_records": 201
+            },
+            "periodic_myopic": {
+              "attempts": 187,
+              "covered_due": 132,
+              "due_records": 201
+            }
+          }
+        },
+        {
+          "run": 25,
+          "policies": {
+            "selective": {
+              "attempts": 272,
+              "covered_due": 164,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 291,
+              "covered_due": 161,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 313,
+              "covered_due": 164,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 212,
+              "covered_due": 101,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 26,
+          "policies": {
+            "selective": {
+              "attempts": 289,
+              "covered_due": 172,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 300,
+              "covered_due": 173,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 304,
+              "covered_due": 177,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 216,
+              "covered_due": 107,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 27,
+          "policies": {
+            "selective": {
+              "attempts": 265,
+              "covered_due": 172,
+              "due_records": 230
+            },
+            "adaptive": {
+              "attempts": 276,
+              "covered_due": 168,
+              "due_records": 230
+            },
+            "triggered_myopic": {
+              "attempts": 283,
+              "covered_due": 174,
+              "due_records": 230
+            },
+            "periodic_myopic": {
+              "attempts": 206,
+              "covered_due": 122,
+              "due_records": 230
+            }
+          }
+        },
+        {
+          "run": 28,
+          "policies": {
+            "selective": {
+              "attempts": 222,
+              "covered_due": 142,
+              "due_records": 182
+            },
+            "adaptive": {
+              "attempts": 233,
+              "covered_due": 136,
+              "due_records": 182
+            },
+            "triggered_myopic": {
+              "attempts": 247,
+              "covered_due": 139,
+              "due_records": 182
+            },
+            "periodic_myopic": {
+              "attempts": 167,
+              "covered_due": 91,
+              "due_records": 182
+            }
+          }
+        },
+        {
+          "run": 29,
+          "policies": {
+            "selective": {
+              "attempts": 260,
+              "covered_due": 182,
+              "due_records": 248
+            },
+            "adaptive": {
+              "attempts": 257,
+              "covered_due": 181,
+              "due_records": 248
+            },
+            "triggered_myopic": {
+              "attempts": 283,
+              "covered_due": 180,
+              "due_records": 248
+            },
+            "periodic_myopic": {
+              "attempts": 204,
+              "covered_due": 117,
+              "due_records": 248
+            }
+          }
+        },
+        {
+          "run": 30,
+          "policies": {
+            "selective": {
+              "attempts": 206,
+              "covered_due": 144,
+              "due_records": 178
+            },
+            "adaptive": {
+              "attempts": 210,
+              "covered_due": 148,
+              "due_records": 178
+            },
+            "triggered_myopic": {
+              "attempts": 225,
+              "covered_due": 145,
+              "due_records": 178
+            },
+            "periodic_myopic": {
+              "attempts": 172,
+              "covered_due": 105,
+              "due_records": 178
+            }
+          }
+        },
+        {
+          "run": 31,
+          "policies": {
+            "selective": {
+              "attempts": 270,
+              "covered_due": 176,
+              "due_records": 244
+            },
+            "adaptive": {
+              "attempts": 282,
+              "covered_due": 173,
+              "due_records": 244
+            },
+            "triggered_myopic": {
+              "attempts": 295,
+              "covered_due": 179,
+              "due_records": 244
+            },
+            "periodic_myopic": {
+              "attempts": 204,
+              "covered_due": 107,
+              "due_records": 244
+            }
+          }
+        }
+      ]
+    },
+    {
+      "threshold": 0.25,
+      "swap": true,
+      "summary": {
+        "selective": {
+          "mean_attempt_reduction": 0.07355957148888131,
+          "mean_on_time_delta": -0.007740095301393742,
+          "runs_with_positive_due_delta": 9
+        },
+        "adaptive": {
+          "mean_attempt_reduction": 0.062143010645758966,
+          "mean_on_time_delta": -0.0022041838231941758,
+          "runs_with_positive_due_delta": 11
+        },
+        "periodic_myopic": {
+          "mean_attempt_reduction": 0.2738375191912272,
+          "mean_on_time_delta": -0.23577515135409832,
+          "runs_with_positive_due_delta": 0
+        }
+      },
+      "runs": [
+        {
+          "run": 1,
+          "policies": {
+            "selective": {
+              "attempts": 263,
+              "covered_due": 160,
+              "due_records": 218
+            },
+            "adaptive": {
+              "attempts": 265,
+              "covered_due": 167,
+              "due_records": 218
+            },
+            "triggered_myopic": {
+              "attempts": 276,
+              "covered_due": 167,
+              "due_records": 218
+            },
+            "periodic_myopic": {
+              "attempts": 196,
+              "covered_due": 112,
+              "due_records": 218
+            }
+          }
+        },
+        {
+          "run": 2,
+          "policies": {
+            "selective": {
+              "attempts": 187,
+              "covered_due": 119,
+              "due_records": 166
+            },
+            "adaptive": {
+              "attempts": 190,
+              "covered_due": 117,
+              "due_records": 166
+            },
+            "triggered_myopic": {
+              "attempts": 220,
+              "covered_due": 117,
+              "due_records": 166
+            },
+            "periodic_myopic": {
+              "attempts": 144,
+              "covered_due": 71,
+              "due_records": 166
+            }
+          }
+        },
+        {
+          "run": 3,
+          "policies": {
+            "selective": {
+              "attempts": 280,
+              "covered_due": 184,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 274,
+              "covered_due": 184,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 300,
+              "covered_due": 188,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 219,
+              "covered_due": 123,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 4,
+          "policies": {
+            "selective": {
+              "attempts": 285,
+              "covered_due": 187,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 290,
+              "covered_due": 185,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 302,
+              "covered_due": 189,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 225,
+              "covered_due": 111,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 5,
+          "policies": {
+            "selective": {
+              "attempts": 263,
+              "covered_due": 170,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 264,
+              "covered_due": 174,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 286,
+              "covered_due": 174,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 206,
+              "covered_due": 113,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 6,
+          "policies": {
+            "selective": {
+              "attempts": 256,
+              "covered_due": 187,
+              "due_records": 237
+            },
+            "adaptive": {
+              "attempts": 253,
+              "covered_due": 188,
+              "due_records": 237
+            },
+            "triggered_myopic": {
+              "attempts": 269,
+              "covered_due": 186,
+              "due_records": 237
+            },
+            "periodic_myopic": {
+              "attempts": 209,
+              "covered_due": 120,
+              "due_records": 237
+            }
+          }
+        },
+        {
+          "run": 7,
+          "policies": {
+            "selective": {
+              "attempts": 260,
+              "covered_due": 164,
+              "due_records": 234
+            },
+            "adaptive": {
+              "attempts": 270,
+              "covered_due": 164,
+              "due_records": 234
+            },
+            "triggered_myopic": {
+              "attempts": 288,
+              "covered_due": 159,
+              "due_records": 234
+            },
+            "periodic_myopic": {
+              "attempts": 193,
+              "covered_due": 111,
+              "due_records": 234
+            }
+          }
+        },
+        {
+          "run": 8,
+          "policies": {
+            "selective": {
+              "attempts": 246,
+              "covered_due": 152,
+              "due_records": 210
+            },
+            "adaptive": {
+              "attempts": 256,
+              "covered_due": 148,
+              "due_records": 210
+            },
+            "triggered_myopic": {
+              "attempts": 264,
+              "covered_due": 154,
+              "due_records": 210
+            },
+            "periodic_myopic": {
+              "attempts": 192,
+              "covered_due": 120,
+              "due_records": 210
+            }
+          }
+        },
+        {
+          "run": 9,
+          "policies": {
+            "selective": {
+              "attempts": 228,
+              "covered_due": 152,
+              "due_records": 211
+            },
+            "adaptive": {
+              "attempts": 225,
+              "covered_due": 154,
+              "due_records": 211
+            },
+            "triggered_myopic": {
+              "attempts": 245,
+              "covered_due": 155,
+              "due_records": 211
+            },
+            "periodic_myopic": {
+              "attempts": 180,
+              "covered_due": 115,
+              "due_records": 211
+            }
+          }
+        },
+        {
+          "run": 10,
+          "policies": {
+            "selective": {
+              "attempts": 264,
+              "covered_due": 163,
+              "due_records": 223
+            },
+            "adaptive": {
+              "attempts": 256,
+              "covered_due": 163,
+              "due_records": 223
+            },
+            "triggered_myopic": {
+              "attempts": 276,
+              "covered_due": 169,
+              "due_records": 223
+            },
+            "periodic_myopic": {
+              "attempts": 201,
+              "covered_due": 125,
+              "due_records": 223
+            }
+          }
+        },
+        {
+          "run": 11,
+          "policies": {
+            "selective": {
+              "attempts": 240,
+              "covered_due": 145,
+              "due_records": 194
+            },
+            "adaptive": {
+              "attempts": 236,
+              "covered_due": 147,
+              "due_records": 194
+            },
+            "triggered_myopic": {
+              "attempts": 245,
+              "covered_due": 151,
+              "due_records": 194
+            },
+            "periodic_myopic": {
+              "attempts": 180,
+              "covered_due": 110,
+              "due_records": 194
+            }
+          }
+        },
+        {
+          "run": 12,
+          "policies": {
+            "selective": {
+              "attempts": 274,
+              "covered_due": 166,
+              "due_records": 228
+            },
+            "adaptive": {
+              "attempts": 274,
+              "covered_due": 174,
+              "due_records": 228
+            },
+            "triggered_myopic": {
+              "attempts": 293,
+              "covered_due": 174,
+              "due_records": 228
+            },
+            "periodic_myopic": {
+              "attempts": 212,
+              "covered_due": 134,
+              "due_records": 228
+            }
+          }
+        },
+        {
+          "run": 13,
+          "policies": {
+            "selective": {
+              "attempts": 239,
+              "covered_due": 168,
+              "due_records": 212
+            },
+            "adaptive": {
+              "attempts": 241,
+              "covered_due": 174,
+              "due_records": 212
+            },
+            "triggered_myopic": {
+              "attempts": 264,
+              "covered_due": 167,
+              "due_records": 212
+            },
+            "periodic_myopic": {
+              "attempts": 197,
+              "covered_due": 125,
+              "due_records": 212
+            }
+          }
+        },
+        {
+          "run": 14,
+          "policies": {
+            "selective": {
+              "attempts": 273,
+              "covered_due": 185,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 276,
+              "covered_due": 184,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 289,
+              "covered_due": 183,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 210,
+              "covered_due": 127,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 15,
+          "policies": {
+            "selective": {
+              "attempts": 257,
+              "covered_due": 174,
+              "due_records": 238
+            },
+            "adaptive": {
+              "attempts": 266,
+              "covered_due": 172,
+              "due_records": 238
+            },
+            "triggered_myopic": {
+              "attempts": 277,
+              "covered_due": 173,
+              "due_records": 238
+            },
+            "periodic_myopic": {
+              "attempts": 199,
+              "covered_due": 107,
+              "due_records": 238
+            }
+          }
+        },
+        {
+          "run": 16,
+          "policies": {
+            "selective": {
+              "attempts": 221,
+              "covered_due": 151,
+              "due_records": 186
+            },
+            "adaptive": {
+              "attempts": 228,
+              "covered_due": 149,
+              "due_records": 186
+            },
+            "triggered_myopic": {
+              "attempts": 245,
+              "covered_due": 147,
+              "due_records": 186
+            },
+            "periodic_myopic": {
+              "attempts": 172,
+              "covered_due": 107,
+              "due_records": 186
+            }
+          }
+        },
+        {
+          "run": 17,
+          "policies": {
+            "selective": {
+              "attempts": 274,
+              "covered_due": 161,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 279,
+              "covered_due": 165,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 297,
+              "covered_due": 165,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 201,
+              "covered_due": 91,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 18,
+          "policies": {
+            "selective": {
+              "attempts": 234,
+              "covered_due": 179,
+              "due_records": 200
+            },
+            "adaptive": {
+              "attempts": 229,
+              "covered_due": 183,
+              "due_records": 200
+            },
+            "triggered_myopic": {
+              "attempts": 242,
+              "covered_due": 181,
+              "due_records": 200
+            },
+            "periodic_myopic": {
+              "attempts": 195,
+              "covered_due": 121,
+              "due_records": 200
+            }
+          }
+        },
+        {
+          "run": 19,
+          "policies": {
+            "selective": {
+              "attempts": 285,
+              "covered_due": 194,
+              "due_records": 265
+            },
+            "adaptive": {
+              "attempts": 304,
+              "covered_due": 187,
+              "due_records": 265
+            },
+            "triggered_myopic": {
+              "attempts": 325,
+              "covered_due": 189,
+              "due_records": 265
+            },
+            "periodic_myopic": {
+              "attempts": 227,
+              "covered_due": 143,
+              "due_records": 265
+            }
+          }
+        },
+        {
+          "run": 20,
+          "policies": {
+            "selective": {
+              "attempts": 254,
+              "covered_due": 165,
+              "due_records": 209
+            },
+            "adaptive": {
+              "attempts": 254,
+              "covered_due": 168,
+              "due_records": 209
+            },
+            "triggered_myopic": {
+              "attempts": 270,
+              "covered_due": 166,
+              "due_records": 209
+            },
+            "periodic_myopic": {
+              "attempts": 200,
+              "covered_due": 126,
+              "due_records": 209
+            }
+          }
+        },
+        {
+          "run": 21,
+          "policies": {
+            "selective": {
+              "attempts": 276,
+              "covered_due": 177,
+              "due_records": 257
+            },
+            "adaptive": {
+              "attempts": 279,
+              "covered_due": 177,
+              "due_records": 257
+            },
+            "triggered_myopic": {
+              "attempts": 303,
+              "covered_due": 181,
+              "due_records": 257
+            },
+            "periodic_myopic": {
+              "attempts": 208,
+              "covered_due": 121,
+              "due_records": 257
+            }
+          }
+        },
+        {
+          "run": 22,
+          "policies": {
+            "selective": {
+              "attempts": 242,
+              "covered_due": 159,
+              "due_records": 195
+            },
+            "adaptive": {
+              "attempts": 249,
+              "covered_due": 160,
+              "due_records": 195
+            },
+            "triggered_myopic": {
+              "attempts": 260,
+              "covered_due": 160,
+              "due_records": 195
+            },
+            "periodic_myopic": {
+              "attempts": 192,
+              "covered_due": 116,
+              "due_records": 195
+            }
+          }
+        },
+        {
+          "run": 23,
+          "policies": {
+            "selective": {
+              "attempts": 245,
+              "covered_due": 178,
+              "due_records": 235
+            },
+            "adaptive": {
+              "attempts": 256,
+              "covered_due": 177,
+              "due_records": 235
+            },
+            "triggered_myopic": {
+              "attempts": 263,
+              "covered_due": 179,
+              "due_records": 235
+            },
+            "periodic_myopic": {
+              "attempts": 199,
+              "covered_due": 121,
+              "due_records": 235
+            }
+          }
+        },
+        {
+          "run": 24,
+          "policies": {
+            "selective": {
+              "attempts": 228,
+              "covered_due": 164,
+              "due_records": 201
+            },
+            "adaptive": {
+              "attempts": 231,
+              "covered_due": 166,
+              "due_records": 201
+            },
+            "triggered_myopic": {
+              "attempts": 242,
+              "covered_due": 170,
+              "due_records": 201
+            },
+            "periodic_myopic": {
+              "attempts": 184,
+              "covered_due": 131,
+              "due_records": 201
+            }
+          }
+        },
+        {
+          "run": 25,
+          "policies": {
+            "selective": {
+              "attempts": 255,
+              "covered_due": 177,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 260,
+              "covered_due": 178,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 282,
+              "covered_due": 182,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 207,
+              "covered_due": 102,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 26,
+          "policies": {
+            "selective": {
+              "attempts": 281,
+              "covered_due": 179,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 295,
+              "covered_due": 181,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 291,
+              "covered_due": 188,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 209,
+              "covered_due": 107,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 27,
+          "policies": {
+            "selective": {
+              "attempts": 260,
+              "covered_due": 180,
+              "due_records": 230
+            },
+            "adaptive": {
+              "attempts": 257,
+              "covered_due": 183,
+              "due_records": 230
+            },
+            "triggered_myopic": {
+              "attempts": 280,
+              "covered_due": 180,
+              "due_records": 230
+            },
+            "periodic_myopic": {
+              "attempts": 210,
+              "covered_due": 134,
+              "due_records": 230
+            }
+          }
+        },
+        {
+          "run": 28,
+          "policies": {
+            "selective": {
+              "attempts": 223,
+              "covered_due": 139,
+              "due_records": 182
+            },
+            "adaptive": {
+              "attempts": 227,
+              "covered_due": 141,
+              "due_records": 182
+            },
+            "triggered_myopic": {
+              "attempts": 246,
+              "covered_due": 139,
+              "due_records": 182
+            },
+            "periodic_myopic": {
+              "attempts": 167,
+              "covered_due": 109,
+              "due_records": 182
+            }
+          }
+        },
+        {
+          "run": 29,
+          "policies": {
+            "selective": {
+              "attempts": 251,
+              "covered_due": 182,
+              "due_records": 248
+            },
+            "adaptive": {
+              "attempts": 262,
+              "covered_due": 181,
+              "due_records": 248
+            },
+            "triggered_myopic": {
+              "attempts": 278,
+              "covered_due": 180,
+              "due_records": 248
+            },
+            "periodic_myopic": {
+              "attempts": 204,
+              "covered_due": 135,
+              "due_records": 248
+            }
+          }
+        },
+        {
+          "run": 30,
+          "policies": {
+            "selective": {
+              "attempts": 216,
+              "covered_due": 140,
+              "due_records": 178
+            },
+            "adaptive": {
+              "attempts": 212,
+              "covered_due": 146,
+              "due_records": 178
+            },
+            "triggered_myopic": {
+              "attempts": 236,
+              "covered_due": 141,
+              "due_records": 178
+            },
+            "periodic_myopic": {
+              "attempts": 177,
+              "covered_due": 100,
+              "due_records": 178
+            }
+          }
+        },
+        {
+          "run": 31,
+          "policies": {
+            "selective": {
+              "attempts": 262,
+              "covered_due": 191,
+              "due_records": 244
+            },
+            "adaptive": {
+              "attempts": 265,
+              "covered_due": 190,
+              "due_records": 244
+            },
+            "triggered_myopic": {
+              "attempts": 289,
+              "covered_due": 192,
+              "due_records": 244
+            },
+            "periodic_myopic": {
+              "attempts": 212,
+              "covered_due": 122,
+              "due_records": 244
+            }
+          }
+        }
+      ]
+    },
+    {
+      "threshold": 0.5,
+      "swap": false,
+      "summary": {
+        "selective": {
+          "mean_attempt_reduction": 0.0856777278688568,
+          "mean_on_time_delta": -0.012002427504607586,
+          "runs_with_positive_due_delta": 7
+        },
+        "adaptive": {
+          "mean_attempt_reduction": 0.05933659744421242,
+          "mean_on_time_delta": -0.01255876145576359,
+          "runs_with_positive_due_delta": 7
+        },
+        "periodic_myopic": {
+          "mean_attempt_reduction": 0.3059882452105325,
+          "mean_on_time_delta": -0.24204799425719775,
+          "runs_with_positive_due_delta": 0
+        }
+      },
+      "runs": [
+        {
+          "run": 1,
+          "policies": {
+            "selective": {
+              "attempts": 254,
+              "covered_due": 150,
+              "due_records": 218
+            },
+            "adaptive": {
+              "attempts": 267,
+              "covered_due": 153,
+              "due_records": 218
+            },
+            "triggered_myopic": {
+              "attempts": 289,
+              "covered_due": 151,
+              "due_records": 218
+            },
+            "periodic_myopic": {
+              "attempts": 181,
+              "covered_due": 105,
+              "due_records": 218
+            }
+          }
+        },
+        {
+          "run": 2,
+          "policies": {
+            "selective": {
+              "attempts": 187,
+              "covered_due": 110,
+              "due_records": 166
+            },
+            "adaptive": {
+              "attempts": 194,
+              "covered_due": 111,
+              "due_records": 166
+            },
+            "triggered_myopic": {
+              "attempts": 218,
+              "covered_due": 108,
+              "due_records": 166
+            },
+            "periodic_myopic": {
+              "attempts": 137,
+              "covered_due": 71,
+              "due_records": 166
+            }
+          }
+        },
+        {
+          "run": 3,
+          "policies": {
+            "selective": {
+              "attempts": 276,
+              "covered_due": 166,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 296,
+              "covered_due": 167,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 293,
+              "covered_due": 174,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 206,
+              "covered_due": 120,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 4,
+          "policies": {
+            "selective": {
+              "attempts": 269,
+              "covered_due": 182,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 275,
+              "covered_due": 181,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 298,
+              "covered_due": 184,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 212,
+              "covered_due": 120,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 5,
+          "policies": {
+            "selective": {
+              "attempts": 261,
+              "covered_due": 156,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 266,
+              "covered_due": 154,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 285,
+              "covered_due": 160,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 191,
+              "covered_due": 93,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 6,
+          "policies": {
+            "selective": {
+              "attempts": 269,
+              "covered_due": 162,
+              "due_records": 237
+            },
+            "adaptive": {
+              "attempts": 274,
+              "covered_due": 163,
+              "due_records": 237
+            },
+            "triggered_myopic": {
+              "attempts": 292,
+              "covered_due": 162,
+              "due_records": 237
+            },
+            "periodic_myopic": {
+              "attempts": 199,
+              "covered_due": 129,
+              "due_records": 237
+            }
+          }
+        },
+        {
+          "run": 7,
+          "policies": {
+            "selective": {
+              "attempts": 251,
+              "covered_due": 158,
+              "due_records": 234
+            },
+            "adaptive": {
+              "attempts": 247,
+              "covered_due": 164,
+              "due_records": 234
+            },
+            "triggered_myopic": {
+              "attempts": 279,
+              "covered_due": 160,
+              "due_records": 234
+            },
+            "periodic_myopic": {
+              "attempts": 193,
+              "covered_due": 109,
+              "due_records": 234
+            }
+          }
+        },
+        {
+          "run": 8,
+          "policies": {
+            "selective": {
+              "attempts": 241,
+              "covered_due": 155,
+              "due_records": 210
+            },
+            "adaptive": {
+              "attempts": 249,
+              "covered_due": 156,
+              "due_records": 210
+            },
+            "triggered_myopic": {
+              "attempts": 253,
+              "covered_due": 158,
+              "due_records": 210
+            },
+            "periodic_myopic": {
+              "attempts": 193,
+              "covered_due": 119,
+              "due_records": 210
+            }
+          }
+        },
+        {
+          "run": 9,
+          "policies": {
+            "selective": {
+              "attempts": 239,
+              "covered_due": 136,
+              "due_records": 211
+            },
+            "adaptive": {
+              "attempts": 238,
+              "covered_due": 139,
+              "due_records": 211
+            },
+            "triggered_myopic": {
+              "attempts": 265,
+              "covered_due": 145,
+              "due_records": 211
+            },
+            "periodic_myopic": {
+              "attempts": 176,
+              "covered_due": 111,
+              "due_records": 211
+            }
+          }
+        },
+        {
+          "run": 10,
+          "policies": {
+            "selective": {
+              "attempts": 258,
+              "covered_due": 162,
+              "due_records": 223
+            },
+            "adaptive": {
+              "attempts": 262,
+              "covered_due": 164,
+              "due_records": 223
+            },
+            "triggered_myopic": {
+              "attempts": 281,
+              "covered_due": 167,
+              "due_records": 223
+            },
+            "periodic_myopic": {
+              "attempts": 200,
+              "covered_due": 104,
+              "due_records": 223
+            }
+          }
+        },
+        {
+          "run": 11,
+          "policies": {
+            "selective": {
+              "attempts": 238,
+              "covered_due": 143,
+              "due_records": 194
+            },
+            "adaptive": {
+              "attempts": 247,
+              "covered_due": 143,
+              "due_records": 194
+            },
+            "triggered_myopic": {
+              "attempts": 244,
+              "covered_due": 149,
+              "due_records": 194
+            },
+            "periodic_myopic": {
+              "attempts": 176,
+              "covered_due": 110,
+              "due_records": 194
+            }
+          }
+        },
+        {
+          "run": 12,
+          "policies": {
+            "selective": {
+              "attempts": 266,
+              "covered_due": 164,
+              "due_records": 228
+            },
+            "adaptive": {
+              "attempts": 267,
+              "covered_due": 162,
+              "due_records": 228
+            },
+            "triggered_myopic": {
+              "attempts": 271,
+              "covered_due": 170,
+              "due_records": 228
+            },
+            "periodic_myopic": {
+              "attempts": 204,
+              "covered_due": 113,
+              "due_records": 228
+            }
+          }
+        },
+        {
+          "run": 13,
+          "policies": {
+            "selective": {
+              "attempts": 253,
+              "covered_due": 156,
+              "due_records": 212
+            },
+            "adaptive": {
+              "attempts": 255,
+              "covered_due": 160,
+              "due_records": 212
+            },
+            "triggered_myopic": {
+              "attempts": 275,
+              "covered_due": 165,
+              "due_records": 212
+            },
+            "periodic_myopic": {
+              "attempts": 199,
+              "covered_due": 97,
+              "due_records": 212
+            }
+          }
+        },
+        {
+          "run": 14,
+          "policies": {
+            "selective": {
+              "attempts": 267,
+              "covered_due": 175,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 282,
+              "covered_due": 176,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 288,
+              "covered_due": 178,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 199,
+              "covered_due": 100,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 15,
+          "policies": {
+            "selective": {
+              "attempts": 264,
+              "covered_due": 163,
+              "due_records": 238
+            },
+            "adaptive": {
+              "attempts": 264,
+              "covered_due": 161,
+              "due_records": 238
+            },
+            "triggered_myopic": {
+              "attempts": 283,
+              "covered_due": 170,
+              "due_records": 238
+            },
+            "periodic_myopic": {
+              "attempts": 193,
+              "covered_due": 97,
+              "due_records": 238
+            }
+          }
+        },
+        {
+          "run": 16,
+          "policies": {
+            "selective": {
+              "attempts": 214,
+              "covered_due": 146,
+              "due_records": 186
+            },
+            "adaptive": {
+              "attempts": 220,
+              "covered_due": 143,
+              "due_records": 186
+            },
+            "triggered_myopic": {
+              "attempts": 230,
+              "covered_due": 148,
+              "due_records": 186
+            },
+            "periodic_myopic": {
+              "attempts": 170,
+              "covered_due": 113,
+              "due_records": 186
+            }
+          }
+        },
+        {
+          "run": 17,
+          "policies": {
+            "selective": {
+              "attempts": 264,
+              "covered_due": 155,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 269,
+              "covered_due": 154,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 306,
+              "covered_due": 152,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 190,
+              "covered_due": 84,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 18,
+          "policies": {
+            "selective": {
+              "attempts": 241,
+              "covered_due": 161,
+              "due_records": 200
+            },
+            "adaptive": {
+              "attempts": 248,
+              "covered_due": 160,
+              "due_records": 200
+            },
+            "triggered_myopic": {
+              "attempts": 267,
+              "covered_due": 161,
+              "due_records": 200
+            },
+            "periodic_myopic": {
+              "attempts": 194,
+              "covered_due": 107,
+              "due_records": 200
+            }
+          }
+        },
+        {
+          "run": 19,
+          "policies": {
+            "selective": {
+              "attempts": 293,
+              "covered_due": 179,
+              "due_records": 265
+            },
+            "adaptive": {
+              "attempts": 305,
+              "covered_due": 179,
+              "due_records": 265
+            },
+            "triggered_myopic": {
+              "attempts": 323,
+              "covered_due": 181,
+              "due_records": 265
+            },
+            "periodic_myopic": {
+              "attempts": 222,
+              "covered_due": 125,
+              "due_records": 265
+            }
+          }
+        },
+        {
+          "run": 20,
+          "policies": {
+            "selective": {
+              "attempts": 247,
+              "covered_due": 164,
+              "due_records": 209
+            },
+            "adaptive": {
+              "attempts": 260,
+              "covered_due": 160,
+              "due_records": 209
+            },
+            "triggered_myopic": {
+              "attempts": 267,
+              "covered_due": 166,
+              "due_records": 209
+            },
+            "periodic_myopic": {
+              "attempts": 197,
+              "covered_due": 114,
+              "due_records": 209
+            }
+          }
+        },
+        {
+          "run": 21,
+          "policies": {
+            "selective": {
+              "attempts": 272,
+              "covered_due": 164,
+              "due_records": 257
+            },
+            "adaptive": {
+              "attempts": 278,
+              "covered_due": 165,
+              "due_records": 257
+            },
+            "triggered_myopic": {
+              "attempts": 303,
+              "covered_due": 169,
+              "due_records": 257
+            },
+            "periodic_myopic": {
+              "attempts": 202,
+              "covered_due": 97,
+              "due_records": 257
+            }
+          }
+        },
+        {
+          "run": 22,
+          "policies": {
+            "selective": {
+              "attempts": 242,
+              "covered_due": 146,
+              "due_records": 195
+            },
+            "adaptive": {
+              "attempts": 253,
+              "covered_due": 144,
+              "due_records": 195
+            },
+            "triggered_myopic": {
+              "attempts": 275,
+              "covered_due": 143,
+              "due_records": 195
+            },
+            "periodic_myopic": {
+              "attempts": 191,
+              "covered_due": 97,
+              "due_records": 195
+            }
+          }
+        },
+        {
+          "run": 23,
+          "policies": {
+            "selective": {
+              "attempts": 263,
+              "covered_due": 152,
+              "due_records": 235
+            },
+            "adaptive": {
+              "attempts": 270,
+              "covered_due": 161,
+              "due_records": 235
+            },
+            "triggered_myopic": {
+              "attempts": 284,
+              "covered_due": 161,
+              "due_records": 235
+            },
+            "periodic_myopic": {
+              "attempts": 194,
+              "covered_due": 109,
+              "due_records": 235
+            }
+          }
+        },
+        {
+          "run": 24,
+          "policies": {
+            "selective": {
+              "attempts": 235,
+              "covered_due": 151,
+              "due_records": 201
+            },
+            "adaptive": {
+              "attempts": 243,
+              "covered_due": 149,
+              "due_records": 201
+            },
+            "triggered_myopic": {
+              "attempts": 259,
+              "covered_due": 154,
+              "due_records": 201
+            },
+            "periodic_myopic": {
+              "attempts": 183,
+              "covered_due": 116,
+              "due_records": 201
+            }
+          }
+        },
+        {
+          "run": 25,
+          "policies": {
+            "selective": {
+              "attempts": 272,
+              "covered_due": 159,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 282,
+              "covered_due": 157,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 310,
+              "covered_due": 158,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 204,
+              "covered_due": 93,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 26,
+          "policies": {
+            "selective": {
+              "attempts": 278,
+              "covered_due": 159,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 287,
+              "covered_due": 160,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 308,
+              "covered_due": 161,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 202,
+              "covered_due": 99,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 27,
+          "policies": {
+            "selective": {
+              "attempts": 254,
+              "covered_due": 170,
+              "due_records": 230
+            },
+            "adaptive": {
+              "attempts": 257,
+              "covered_due": 172,
+              "due_records": 230
+            },
+            "triggered_myopic": {
+              "attempts": 277,
+              "covered_due": 168,
+              "due_records": 230
+            },
+            "periodic_myopic": {
+              "attempts": 205,
+              "covered_due": 114,
+              "due_records": 230
+            }
+          }
+        },
+        {
+          "run": 28,
+          "policies": {
+            "selective": {
+              "attempts": 216,
+              "covered_due": 135,
+              "due_records": 182
+            },
+            "adaptive": {
+              "attempts": 240,
+              "covered_due": 124,
+              "due_records": 182
+            },
+            "triggered_myopic": {
+              "attempts": 237,
+              "covered_due": 136,
+              "due_records": 182
+            },
+            "periodic_myopic": {
+              "attempts": 161,
+              "covered_due": 91,
+              "due_records": 182
+            }
+          }
+        },
+        {
+          "run": 29,
+          "policies": {
+            "selective": {
+              "attempts": 265,
+              "covered_due": 169,
+              "due_records": 248
+            },
+            "adaptive": {
+              "attempts": 269,
+              "covered_due": 166,
+              "due_records": 248
+            },
+            "triggered_myopic": {
+              "attempts": 291,
+              "covered_due": 167,
+              "due_records": 248
+            },
+            "periodic_myopic": {
+              "attempts": 197,
+              "covered_due": 111,
+              "due_records": 248
+            }
+          }
+        },
+        {
+          "run": 30,
+          "policies": {
+            "selective": {
+              "attempts": 209,
+              "covered_due": 136,
+              "due_records": 178
+            },
+            "adaptive": {
+              "attempts": 213,
+              "covered_due": 135,
+              "due_records": 178
+            },
+            "triggered_myopic": {
+              "attempts": 231,
+              "covered_due": 135,
+              "due_records": 178
+            },
+            "periodic_myopic": {
+              "attempts": 167,
+              "covered_due": 99,
+              "due_records": 178
+            }
+          }
+        },
+        {
+          "run": 31,
+          "policies": {
+            "selective": {
+              "attempts": 267,
+              "covered_due": 168,
+              "due_records": 244
+            },
+            "adaptive": {
+              "attempts": 271,
+              "covered_due": 169,
+              "due_records": 244
+            },
+            "triggered_myopic": {
+              "attempts": 280,
+              "covered_due": 176,
+              "due_records": 244
+            },
+            "periodic_myopic": {
+              "attempts": 195,
+              "covered_due": 89,
+              "due_records": 244
+            }
+          }
+        }
+      ]
+    },
+    {
+      "threshold": 0.5,
+      "swap": true,
+      "summary": {
+        "selective": {
+          "mean_attempt_reduction": 0.07562189639413414,
+          "mean_on_time_delta": -0.012691357026565906,
+          "runs_with_positive_due_delta": 5
+        },
+        "adaptive": {
+          "mean_attempt_reduction": 0.053067958112282404,
+          "mean_on_time_delta": -0.012256853694906457,
+          "runs_with_positive_due_delta": 4
+        },
+        "periodic_myopic": {
+          "mean_attempt_reduction": 0.2900529413300277,
+          "mean_on_time_delta": -0.24599260218559296,
+          "runs_with_positive_due_delta": 0
+        }
+      },
+      "runs": [
+        {
+          "run": 1,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 152,
+              "due_records": 218
+            },
+            "adaptive": {
+              "attempts": 261,
+              "covered_due": 153,
+              "due_records": 218
+            },
+            "triggered_myopic": {
+              "attempts": 280,
+              "covered_due": 154,
+              "due_records": 218
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 102,
+              "due_records": 218
+            }
+          }
+        },
+        {
+          "run": 2,
+          "policies": {
+            "selective": {
+              "attempts": 182,
+              "covered_due": 113,
+              "due_records": 166
+            },
+            "adaptive": {
+              "attempts": 197,
+              "covered_due": 108,
+              "due_records": 166
+            },
+            "triggered_myopic": {
+              "attempts": 213,
+              "covered_due": 110,
+              "due_records": 166
+            },
+            "periodic_myopic": {
+              "attempts": 139,
+              "covered_due": 68,
+              "due_records": 166
+            }
+          }
+        },
+        {
+          "run": 3,
+          "policies": {
+            "selective": {
+              "attempts": 268,
+              "covered_due": 173,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 273,
+              "covered_due": 169,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 288,
+              "covered_due": 175,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 207,
+              "covered_due": 113,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 4,
+          "policies": {
+            "selective": {
+              "attempts": 279,
+              "covered_due": 173,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 286,
+              "covered_due": 173,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 295,
+              "covered_due": 179,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 215,
+              "covered_due": 102,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 5,
+          "policies": {
+            "selective": {
+              "attempts": 255,
+              "covered_due": 161,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 251,
+              "covered_due": 163,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 264,
+              "covered_due": 169,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 195,
+              "covered_due": 110,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 6,
+          "policies": {
+            "selective": {
+              "attempts": 253,
+              "covered_due": 174,
+              "due_records": 237
+            },
+            "adaptive": {
+              "attempts": 261,
+              "covered_due": 176,
+              "due_records": 237
+            },
+            "triggered_myopic": {
+              "attempts": 279,
+              "covered_due": 176,
+              "due_records": 237
+            },
+            "periodic_myopic": {
+              "attempts": 200,
+              "covered_due": 108,
+              "due_records": 237
+            }
+          }
+        },
+        {
+          "run": 7,
+          "policies": {
+            "selective": {
+              "attempts": 239,
+              "covered_due": 158,
+              "due_records": 234
+            },
+            "adaptive": {
+              "attempts": 246,
+              "covered_due": 155,
+              "due_records": 234
+            },
+            "triggered_myopic": {
+              "attempts": 260,
+              "covered_due": 158,
+              "due_records": 234
+            },
+            "periodic_myopic": {
+              "attempts": 183,
+              "covered_due": 108,
+              "due_records": 234
+            }
+          }
+        },
+        {
+          "run": 8,
+          "policies": {
+            "selective": {
+              "attempts": 238,
+              "covered_due": 143,
+              "due_records": 210
+            },
+            "adaptive": {
+              "attempts": 245,
+              "covered_due": 140,
+              "due_records": 210
+            },
+            "triggered_myopic": {
+              "attempts": 257,
+              "covered_due": 143,
+              "due_records": 210
+            },
+            "periodic_myopic": {
+              "attempts": 186,
+              "covered_due": 110,
+              "due_records": 210
+            }
+          }
+        },
+        {
+          "run": 9,
+          "policies": {
+            "selective": {
+              "attempts": 215,
+              "covered_due": 145,
+              "due_records": 211
+            },
+            "adaptive": {
+              "attempts": 215,
+              "covered_due": 148,
+              "due_records": 211
+            },
+            "triggered_myopic": {
+              "attempts": 240,
+              "covered_due": 151,
+              "due_records": 211
+            },
+            "periodic_myopic": {
+              "attempts": 168,
+              "covered_due": 109,
+              "due_records": 211
+            }
+          }
+        },
+        {
+          "run": 10,
+          "policies": {
+            "selective": {
+              "attempts": 267,
+              "covered_due": 153,
+              "due_records": 223
+            },
+            "adaptive": {
+              "attempts": 263,
+              "covered_due": 155,
+              "due_records": 223
+            },
+            "triggered_myopic": {
+              "attempts": 276,
+              "covered_due": 162,
+              "due_records": 223
+            },
+            "periodic_myopic": {
+              "attempts": 196,
+              "covered_due": 113,
+              "due_records": 223
+            }
+          }
+        },
+        {
+          "run": 11,
+          "policies": {
+            "selective": {
+              "attempts": 231,
+              "covered_due": 138,
+              "due_records": 194
+            },
+            "adaptive": {
+              "attempts": 234,
+              "covered_due": 139,
+              "due_records": 194
+            },
+            "triggered_myopic": {
+              "attempts": 240,
+              "covered_due": 146,
+              "due_records": 194
+            },
+            "periodic_myopic": {
+              "attempts": 169,
+              "covered_due": 95,
+              "due_records": 194
+            }
+          }
+        },
+        {
+          "run": 12,
+          "policies": {
+            "selective": {
+              "attempts": 259,
+              "covered_due": 165,
+              "due_records": 228
+            },
+            "adaptive": {
+              "attempts": 261,
+              "covered_due": 167,
+              "due_records": 228
+            },
+            "triggered_myopic": {
+              "attempts": 263,
+              "covered_due": 174,
+              "due_records": 228
+            },
+            "periodic_myopic": {
+              "attempts": 205,
+              "covered_due": 119,
+              "due_records": 228
+            }
+          }
+        },
+        {
+          "run": 13,
+          "policies": {
+            "selective": {
+              "attempts": 232,
+              "covered_due": 163,
+              "due_records": 212
+            },
+            "adaptive": {
+              "attempts": 231,
+              "covered_due": 167,
+              "due_records": 212
+            },
+            "triggered_myopic": {
+              "attempts": 252,
+              "covered_due": 162,
+              "due_records": 212
+            },
+            "periodic_myopic": {
+              "attempts": 191,
+              "covered_due": 113,
+              "due_records": 212
+            }
+          }
+        },
+        {
+          "run": 14,
+          "policies": {
+            "selective": {
+              "attempts": 265,
+              "covered_due": 177,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 272,
+              "covered_due": 177,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 284,
+              "covered_due": 180,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 201,
+              "covered_due": 109,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 15,
+          "policies": {
+            "selective": {
+              "attempts": 257,
+              "covered_due": 164,
+              "due_records": 238
+            },
+            "adaptive": {
+              "attempts": 259,
+              "covered_due": 164,
+              "due_records": 238
+            },
+            "triggered_myopic": {
+              "attempts": 271,
+              "covered_due": 166,
+              "due_records": 238
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 101,
+              "due_records": 238
+            }
+          }
+        },
+        {
+          "run": 16,
+          "policies": {
+            "selective": {
+              "attempts": 221,
+              "covered_due": 146,
+              "due_records": 186
+            },
+            "adaptive": {
+              "attempts": 227,
+              "covered_due": 141,
+              "due_records": 186
+            },
+            "triggered_myopic": {
+              "attempts": 232,
+              "covered_due": 144,
+              "due_records": 186
+            },
+            "periodic_myopic": {
+              "attempts": 170,
+              "covered_due": 101,
+              "due_records": 186
+            }
+          }
+        },
+        {
+          "run": 17,
+          "policies": {
+            "selective": {
+              "attempts": 264,
+              "covered_due": 155,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 270,
+              "covered_due": 160,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 290,
+              "covered_due": 160,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 190,
+              "covered_due": 88,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 18,
+          "policies": {
+            "selective": {
+              "attempts": 242,
+              "covered_due": 162,
+              "due_records": 200
+            },
+            "adaptive": {
+              "attempts": 248,
+              "covered_due": 161,
+              "due_records": 200
+            },
+            "triggered_myopic": {
+              "attempts": 263,
+              "covered_due": 162,
+              "due_records": 200
+            },
+            "periodic_myopic": {
+              "attempts": 192,
+              "covered_due": 106,
+              "due_records": 200
+            }
+          }
+        },
+        {
+          "run": 19,
+          "policies": {
+            "selective": {
+              "attempts": 287,
+              "covered_due": 185,
+              "due_records": 265
+            },
+            "adaptive": {
+              "attempts": 300,
+              "covered_due": 182,
+              "due_records": 265
+            },
+            "triggered_myopic": {
+              "attempts": 315,
+              "covered_due": 185,
+              "due_records": 265
+            },
+            "periodic_myopic": {
+              "attempts": 219,
+              "covered_due": 140,
+              "due_records": 265
+            }
+          }
+        },
+        {
+          "run": 20,
+          "policies": {
+            "selective": {
+              "attempts": 248,
+              "covered_due": 155,
+              "due_records": 209
+            },
+            "adaptive": {
+              "attempts": 248,
+              "covered_due": 157,
+              "due_records": 209
+            },
+            "triggered_myopic": {
+              "attempts": 274,
+              "covered_due": 155,
+              "due_records": 209
+            },
+            "periodic_myopic": {
+              "attempts": 195,
+              "covered_due": 111,
+              "due_records": 209
+            }
+          }
+        },
+        {
+          "run": 21,
+          "policies": {
+            "selective": {
+              "attempts": 264,
+              "covered_due": 173,
+              "due_records": 257
+            },
+            "adaptive": {
+              "attempts": 280,
+              "covered_due": 173,
+              "due_records": 257
+            },
+            "triggered_myopic": {
+              "attempts": 297,
+              "covered_due": 174,
+              "due_records": 257
+            },
+            "periodic_myopic": {
+              "attempts": 198,
+              "covered_due": 106,
+              "due_records": 257
+            }
+          }
+        },
+        {
+          "run": 22,
+          "policies": {
+            "selective": {
+              "attempts": 230,
+              "covered_due": 158,
+              "due_records": 195
+            },
+            "adaptive": {
+              "attempts": 243,
+              "covered_due": 158,
+              "due_records": 195
+            },
+            "triggered_myopic": {
+              "attempts": 261,
+              "covered_due": 155,
+              "due_records": 195
+            },
+            "periodic_myopic": {
+              "attempts": 186,
+              "covered_due": 95,
+              "due_records": 195
+            }
+          }
+        },
+        {
+          "run": 23,
+          "policies": {
+            "selective": {
+              "attempts": 253,
+              "covered_due": 159,
+              "due_records": 235
+            },
+            "adaptive": {
+              "attempts": 269,
+              "covered_due": 160,
+              "due_records": 235
+            },
+            "triggered_myopic": {
+              "attempts": 274,
+              "covered_due": 160,
+              "due_records": 235
+            },
+            "periodic_myopic": {
+              "attempts": 190,
+              "covered_due": 109,
+              "due_records": 235
+            }
+          }
+        },
+        {
+          "run": 24,
+          "policies": {
+            "selective": {
+              "attempts": 230,
+              "covered_due": 154,
+              "due_records": 201
+            },
+            "adaptive": {
+              "attempts": 232,
+              "covered_due": 155,
+              "due_records": 201
+            },
+            "triggered_myopic": {
+              "attempts": 255,
+              "covered_due": 157,
+              "due_records": 201
+            },
+            "periodic_myopic": {
+              "attempts": 180,
+              "covered_due": 119,
+              "due_records": 201
+            }
+          }
+        },
+        {
+          "run": 25,
+          "policies": {
+            "selective": {
+              "attempts": 249,
+              "covered_due": 157,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 258,
+              "covered_due": 157,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 275,
+              "covered_due": 167,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 199,
+              "covered_due": 92,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 26,
+          "policies": {
+            "selective": {
+              "attempts": 265,
+              "covered_due": 166,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 279,
+              "covered_due": 171,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 277,
+              "covered_due": 174,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 193,
+              "covered_due": 101,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 27,
+          "policies": {
+            "selective": {
+              "attempts": 253,
+              "covered_due": 179,
+              "due_records": 230
+            },
+            "adaptive": {
+              "attempts": 252,
+              "covered_due": 179,
+              "due_records": 230
+            },
+            "triggered_myopic": {
+              "attempts": 267,
+              "covered_due": 175,
+              "due_records": 230
+            },
+            "periodic_myopic": {
+              "attempts": 206,
+              "covered_due": 127,
+              "due_records": 230
+            }
+          }
+        },
+        {
+          "run": 28,
+          "policies": {
+            "selective": {
+              "attempts": 219,
+              "covered_due": 135,
+              "due_records": 182
+            },
+            "adaptive": {
+              "attempts": 223,
+              "covered_due": 136,
+              "due_records": 182
+            },
+            "triggered_myopic": {
+              "attempts": 238,
+              "covered_due": 139,
+              "due_records": 182
+            },
+            "periodic_myopic": {
+              "attempts": 157,
+              "covered_due": 109,
+              "due_records": 182
+            }
+          }
+        },
+        {
+          "run": 29,
+          "policies": {
+            "selective": {
+              "attempts": 242,
+              "covered_due": 175,
+              "due_records": 248
+            },
+            "adaptive": {
+              "attempts": 253,
+              "covered_due": 174,
+              "due_records": 248
+            },
+            "triggered_myopic": {
+              "attempts": 264,
+              "covered_due": 181,
+              "due_records": 248
+            },
+            "periodic_myopic": {
+              "attempts": 196,
+              "covered_due": 114,
+              "due_records": 248
+            }
+          }
+        },
+        {
+          "run": 30,
+          "policies": {
+            "selective": {
+              "attempts": 209,
+              "covered_due": 134,
+              "due_records": 178
+            },
+            "adaptive": {
+              "attempts": 209,
+              "covered_due": 134,
+              "due_records": 178
+            },
+            "triggered_myopic": {
+              "attempts": 227,
+              "covered_due": 137,
+              "due_records": 178
+            },
+            "periodic_myopic": {
+              "attempts": 166,
+              "covered_due": 90,
+              "due_records": 178
+            }
+          }
+        },
+        {
+          "run": 31,
+          "policies": {
+            "selective": {
+              "attempts": 264,
+              "covered_due": 175,
+              "due_records": 244
+            },
+            "adaptive": {
+              "attempts": 272,
+              "covered_due": 173,
+              "due_records": 244
+            },
+            "triggered_myopic": {
+              "attempts": 281,
+              "covered_due": 181,
+              "due_records": 244
+            },
+            "periodic_myopic": {
+              "attempts": 201,
+              "covered_due": 119,
+              "due_records": 244
+            }
+          }
+        }
+      ]
+    },
+    {
+      "threshold": 0.75,
+      "swap": false,
+      "summary": {
+        "selective": {
+          "mean_attempt_reduction": 0.09641481313415999,
+          "mean_on_time_delta": -0.009302929175379124,
+          "runs_with_positive_due_delta": 6
+        },
+        "adaptive": {
+          "mean_attempt_reduction": 0.06051916073642337,
+          "mean_on_time_delta": -0.010929651296960923,
+          "runs_with_positive_due_delta": 6
+        },
+        "periodic_myopic": {
+          "mean_attempt_reduction": 0.3423976783753241,
+          "mean_on_time_delta": -0.23489399843220654,
+          "runs_with_positive_due_delta": 0
+        }
+      },
+      "runs": [
+        {
+          "run": 1,
+          "policies": {
+            "selective": {
+              "attempts": 248,
+              "covered_due": 133,
+              "due_records": 218
+            },
+            "adaptive": {
+              "attempts": 263,
+              "covered_due": 136,
+              "due_records": 218
+            },
+            "triggered_myopic": {
+              "attempts": 279,
+              "covered_due": 130,
+              "due_records": 218
+            },
+            "periodic_myopic": {
+              "attempts": 173,
+              "covered_due": 90,
+              "due_records": 218
+            }
+          }
+        },
+        {
+          "run": 2,
+          "policies": {
+            "selective": {
+              "attempts": 181,
+              "covered_due": 92,
+              "due_records": 166
+            },
+            "adaptive": {
+              "attempts": 184,
+              "covered_due": 93,
+              "due_records": 166
+            },
+            "triggered_myopic": {
+              "attempts": 204,
+              "covered_due": 94,
+              "due_records": 166
+            },
+            "periodic_myopic": {
+              "attempts": 131,
+              "covered_due": 59,
+              "due_records": 166
+            }
+          }
+        },
+        {
+          "run": 3,
+          "policies": {
+            "selective": {
+              "attempts": 259,
+              "covered_due": 155,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 263,
+              "covered_due": 154,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 285,
+              "covered_due": 160,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 184,
+              "covered_due": 102,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 4,
+          "policies": {
+            "selective": {
+              "attempts": 258,
+              "covered_due": 163,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 263,
+              "covered_due": 163,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 280,
+              "covered_due": 168,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 200,
+              "covered_due": 108,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 5,
+          "policies": {
+            "selective": {
+              "attempts": 258,
+              "covered_due": 140,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 267,
+              "covered_due": 138,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 284,
+              "covered_due": 143,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 179,
+              "covered_due": 92,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 6,
+          "policies": {
+            "selective": {
+              "attempts": 247,
+              "covered_due": 148,
+              "due_records": 237
+            },
+            "adaptive": {
+              "attempts": 251,
+              "covered_due": 149,
+              "due_records": 237
+            },
+            "triggered_myopic": {
+              "attempts": 279,
+              "covered_due": 148,
+              "due_records": 237
+            },
+            "periodic_myopic": {
+              "attempts": 177,
+              "covered_due": 105,
+              "due_records": 237
+            }
+          }
+        },
+        {
+          "run": 7,
+          "policies": {
+            "selective": {
+              "attempts": 258,
+              "covered_due": 136,
+              "due_records": 234
+            },
+            "adaptive": {
+              "attempts": 267,
+              "covered_due": 139,
+              "due_records": 234
+            },
+            "triggered_myopic": {
+              "attempts": 292,
+              "covered_due": 139,
+              "due_records": 234
+            },
+            "periodic_myopic": {
+              "attempts": 185,
+              "covered_due": 94,
+              "due_records": 234
+            }
+          }
+        },
+        {
+          "run": 8,
+          "policies": {
+            "selective": {
+              "attempts": 241,
+              "covered_due": 133,
+              "due_records": 210
+            },
+            "adaptive": {
+              "attempts": 246,
+              "covered_due": 137,
+              "due_records": 210
+            },
+            "triggered_myopic": {
+              "attempts": 261,
+              "covered_due": 136,
+              "due_records": 210
+            },
+            "periodic_myopic": {
+              "attempts": 178,
+              "covered_due": 97,
+              "due_records": 210
+            }
+          }
+        },
+        {
+          "run": 9,
+          "policies": {
+            "selective": {
+              "attempts": 230,
+              "covered_due": 126,
+              "due_records": 211
+            },
+            "adaptive": {
+              "attempts": 241,
+              "covered_due": 129,
+              "due_records": 211
+            },
+            "triggered_myopic": {
+              "attempts": 261,
+              "covered_due": 123,
+              "due_records": 211
+            },
+            "periodic_myopic": {
+              "attempts": 166,
+              "covered_due": 96,
+              "due_records": 211
+            }
+          }
+        },
+        {
+          "run": 10,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 137,
+              "due_records": 223
+            },
+            "adaptive": {
+              "attempts": 264,
+              "covered_due": 134,
+              "due_records": 223
+            },
+            "triggered_myopic": {
+              "attempts": 287,
+              "covered_due": 138,
+              "due_records": 223
+            },
+            "periodic_myopic": {
+              "attempts": 179,
+              "covered_due": 77,
+              "due_records": 223
+            }
+          }
+        },
+        {
+          "run": 11,
+          "policies": {
+            "selective": {
+              "attempts": 229,
+              "covered_due": 124,
+              "due_records": 194
+            },
+            "adaptive": {
+              "attempts": 238,
+              "covered_due": 124,
+              "due_records": 194
+            },
+            "triggered_myopic": {
+              "attempts": 243,
+              "covered_due": 127,
+              "due_records": 194
+            },
+            "periodic_myopic": {
+              "attempts": 163,
+              "covered_due": 95,
+              "due_records": 194
+            }
+          }
+        },
+        {
+          "run": 12,
+          "policies": {
+            "selective": {
+              "attempts": 256,
+              "covered_due": 149,
+              "due_records": 228
+            },
+            "adaptive": {
+              "attempts": 255,
+              "covered_due": 153,
+              "due_records": 228
+            },
+            "triggered_myopic": {
+              "attempts": 270,
+              "covered_due": 153,
+              "due_records": 228
+            },
+            "periodic_myopic": {
+              "attempts": 191,
+              "covered_due": 104,
+              "due_records": 228
+            }
+          }
+        },
+        {
+          "run": 13,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 148,
+              "due_records": 212
+            },
+            "adaptive": {
+              "attempts": 262,
+              "covered_due": 149,
+              "due_records": 212
+            },
+            "triggered_myopic": {
+              "attempts": 281,
+              "covered_due": 151,
+              "due_records": 212
+            },
+            "periodic_myopic": {
+              "attempts": 192,
+              "covered_due": 79,
+              "due_records": 212
+            }
+          }
+        },
+        {
+          "run": 14,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 151,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 269,
+              "covered_due": 144,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 280,
+              "covered_due": 152,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 186,
+              "covered_due": 77,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 15,
+          "policies": {
+            "selective": {
+              "attempts": 254,
+              "covered_due": 145,
+              "due_records": 238
+            },
+            "adaptive": {
+              "attempts": 269,
+              "covered_due": 143,
+              "due_records": 238
+            },
+            "triggered_myopic": {
+              "attempts": 278,
+              "covered_due": 148,
+              "due_records": 238
+            },
+            "periodic_myopic": {
+              "attempts": 176,
+              "covered_due": 76,
+              "due_records": 238
+            }
+          }
+        },
+        {
+          "run": 16,
+          "policies": {
+            "selective": {
+              "attempts": 206,
+              "covered_due": 134,
+              "due_records": 186
+            },
+            "adaptive": {
+              "attempts": 209,
+              "covered_due": 135,
+              "due_records": 186
+            },
+            "triggered_myopic": {
+              "attempts": 217,
+              "covered_due": 139,
+              "due_records": 186
+            },
+            "periodic_myopic": {
+              "attempts": 155,
+              "covered_due": 107,
+              "due_records": 186
+            }
+          }
+        },
+        {
+          "run": 17,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 136,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 272,
+              "covered_due": 132,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 279,
+              "covered_due": 139,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 175,
+              "covered_due": 68,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 18,
+          "policies": {
+            "selective": {
+              "attempts": 239,
+              "covered_due": 150,
+              "due_records": 200
+            },
+            "adaptive": {
+              "attempts": 244,
+              "covered_due": 150,
+              "due_records": 200
+            },
+            "triggered_myopic": {
+              "attempts": 267,
+              "covered_due": 154,
+              "due_records": 200
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 95,
+              "due_records": 200
+            }
+          }
+        },
+        {
+          "run": 19,
+          "policies": {
+            "selective": {
+              "attempts": 282,
+              "covered_due": 154,
+              "due_records": 265
+            },
+            "adaptive": {
+              "attempts": 289,
+              "covered_due": 158,
+              "due_records": 265
+            },
+            "triggered_myopic": {
+              "attempts": 310,
+              "covered_due": 161,
+              "due_records": 265
+            },
+            "periodic_myopic": {
+              "attempts": 205,
+              "covered_due": 104,
+              "due_records": 265
+            }
+          }
+        },
+        {
+          "run": 20,
+          "policies": {
+            "selective": {
+              "attempts": 237,
+              "covered_due": 149,
+              "due_records": 209
+            },
+            "adaptive": {
+              "attempts": 247,
+              "covered_due": 145,
+              "due_records": 209
+            },
+            "triggered_myopic": {
+              "attempts": 260,
+              "covered_due": 151,
+              "due_records": 209
+            },
+            "periodic_myopic": {
+              "attempts": 184,
+              "covered_due": 108,
+              "due_records": 209
+            }
+          }
+        },
+        {
+          "run": 21,
+          "policies": {
+            "selective": {
+              "attempts": 271,
+              "covered_due": 140,
+              "due_records": 257
+            },
+            "adaptive": {
+              "attempts": 279,
+              "covered_due": 139,
+              "due_records": 257
+            },
+            "triggered_myopic": {
+              "attempts": 295,
+              "covered_due": 146,
+              "due_records": 257
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 88,
+              "due_records": 257
+            }
+          }
+        },
+        {
+          "run": 22,
+          "policies": {
+            "selective": {
+              "attempts": 227,
+              "covered_due": 144,
+              "due_records": 195
+            },
+            "adaptive": {
+              "attempts": 241,
+              "covered_due": 141,
+              "due_records": 195
+            },
+            "triggered_myopic": {
+              "attempts": 258,
+              "covered_due": 138,
+              "due_records": 195
+            },
+            "periodic_myopic": {
+              "attempts": 184,
+              "covered_due": 88,
+              "due_records": 195
+            }
+          }
+        },
+        {
+          "run": 23,
+          "policies": {
+            "selective": {
+              "attempts": 256,
+              "covered_due": 137,
+              "due_records": 235
+            },
+            "adaptive": {
+              "attempts": 263,
+              "covered_due": 145,
+              "due_records": 235
+            },
+            "triggered_myopic": {
+              "attempts": 270,
+              "covered_due": 145,
+              "due_records": 235
+            },
+            "periodic_myopic": {
+              "attempts": 171,
+              "covered_due": 79,
+              "due_records": 235
+            }
+          }
+        },
+        {
+          "run": 24,
+          "policies": {
+            "selective": {
+              "attempts": 227,
+              "covered_due": 133,
+              "due_records": 201
+            },
+            "adaptive": {
+              "attempts": 244,
+              "covered_due": 131,
+              "due_records": 201
+            },
+            "triggered_myopic": {
+              "attempts": 258,
+              "covered_due": 137,
+              "due_records": 201
+            },
+            "periodic_myopic": {
+              "attempts": 169,
+              "covered_due": 92,
+              "due_records": 201
+            }
+          }
+        },
+        {
+          "run": 25,
+          "policies": {
+            "selective": {
+              "attempts": 257,
+              "covered_due": 137,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 270,
+              "covered_due": 131,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 290,
+              "covered_due": 138,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 184,
+              "covered_due": 72,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 26,
+          "policies": {
+            "selective": {
+              "attempts": 271,
+              "covered_due": 145,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 288,
+              "covered_due": 140,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 309,
+              "covered_due": 144,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 193,
+              "covered_due": 87,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 27,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 148,
+              "due_records": 230
+            },
+            "adaptive": {
+              "attempts": 248,
+              "covered_due": 153,
+              "due_records": 230
+            },
+            "triggered_myopic": {
+              "attempts": 268,
+              "covered_due": 155,
+              "due_records": 230
+            },
+            "periodic_myopic": {
+              "attempts": 186,
+              "covered_due": 98,
+              "due_records": 230
+            }
+          }
+        },
+        {
+          "run": 28,
+          "policies": {
+            "selective": {
+              "attempts": 201,
+              "covered_due": 125,
+              "due_records": 182
+            },
+            "adaptive": {
+              "attempts": 222,
+              "covered_due": 118,
+              "due_records": 182
+            },
+            "triggered_myopic": {
+              "attempts": 237,
+              "covered_due": 121,
+              "due_records": 182
+            },
+            "periodic_myopic": {
+              "attempts": 144,
+              "covered_due": 86,
+              "due_records": 182
+            }
+          }
+        },
+        {
+          "run": 29,
+          "policies": {
+            "selective": {
+              "attempts": 254,
+              "covered_due": 151,
+              "due_records": 248
+            },
+            "adaptive": {
+              "attempts": 266,
+              "covered_due": 149,
+              "due_records": 248
+            },
+            "triggered_myopic": {
+              "attempts": 279,
+              "covered_due": 148,
+              "due_records": 248
+            },
+            "periodic_myopic": {
+              "attempts": 179,
+              "covered_due": 105,
+              "due_records": 248
+            }
+          }
+        },
+        {
+          "run": 30,
+          "policies": {
+            "selective": {
+              "attempts": 204,
+              "covered_due": 126,
+              "due_records": 178
+            },
+            "adaptive": {
+              "attempts": 212,
+              "covered_due": 127,
+              "due_records": 178
+            },
+            "triggered_myopic": {
+              "attempts": 218,
+              "covered_due": 129,
+              "due_records": 178
+            },
+            "periodic_myopic": {
+              "attempts": 154,
+              "covered_due": 84,
+              "due_records": 178
+            }
+          }
+        },
+        {
+          "run": 31,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 157,
+              "due_records": 244
+            },
+            "adaptive": {
+              "attempts": 256,
+              "covered_due": 156,
+              "due_records": 244
+            },
+            "triggered_myopic": {
+              "attempts": 282,
+              "covered_due": 157,
+              "due_records": 244
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 71,
+              "due_records": 244
+            }
+          }
+        }
+      ]
+    },
+    {
+      "threshold": 0.75,
+      "swap": true,
+      "summary": {
+        "selective": {
+          "mean_attempt_reduction": 0.08217950619418563,
+          "mean_on_time_delta": -0.013450506609743795,
+          "runs_with_positive_due_delta": 8
+        },
+        "adaptive": {
+          "mean_attempt_reduction": 0.056804246175707736,
+          "mean_on_time_delta": -0.009926821181054554,
+          "runs_with_positive_due_delta": 8
+        },
+        "periodic_myopic": {
+          "mean_attempt_reduction": 0.32482230862284783,
+          "mean_on_time_delta": -0.24405481234413423,
+          "runs_with_positive_due_delta": 0
+        }
+      },
+      "runs": [
+        {
+          "run": 1,
+          "policies": {
+            "selective": {
+              "attempts": 242,
+              "covered_due": 140,
+              "due_records": 218
+            },
+            "adaptive": {
+              "attempts": 250,
+              "covered_due": 142,
+              "due_records": 218
+            },
+            "triggered_myopic": {
+              "attempts": 263,
+              "covered_due": 143,
+              "due_records": 218
+            },
+            "periodic_myopic": {
+              "attempts": 171,
+              "covered_due": 90,
+              "due_records": 218
+            }
+          }
+        },
+        {
+          "run": 2,
+          "policies": {
+            "selective": {
+              "attempts": 176,
+              "covered_due": 99,
+              "due_records": 166
+            },
+            "adaptive": {
+              "attempts": 188,
+              "covered_due": 98,
+              "due_records": 166
+            },
+            "triggered_myopic": {
+              "attempts": 202,
+              "covered_due": 96,
+              "due_records": 166
+            },
+            "periodic_myopic": {
+              "attempts": 131,
+              "covered_due": 53,
+              "due_records": 166
+            }
+          }
+        },
+        {
+          "run": 3,
+          "policies": {
+            "selective": {
+              "attempts": 265,
+              "covered_due": 152,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 272,
+              "covered_due": 155,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 294,
+              "covered_due": 154,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 93,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 4,
+          "policies": {
+            "selective": {
+              "attempts": 262,
+              "covered_due": 151,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 274,
+              "covered_due": 151,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 292,
+              "covered_due": 155,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 204,
+              "covered_due": 87,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 5,
+          "policies": {
+            "selective": {
+              "attempts": 245,
+              "covered_due": 147,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 253,
+              "covered_due": 150,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 255,
+              "covered_due": 159,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 180,
+              "covered_due": 109,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 6,
+          "policies": {
+            "selective": {
+              "attempts": 247,
+              "covered_due": 155,
+              "due_records": 237
+            },
+            "adaptive": {
+              "attempts": 254,
+              "covered_due": 155,
+              "due_records": 237
+            },
+            "triggered_myopic": {
+              "attempts": 286,
+              "covered_due": 154,
+              "due_records": 237
+            },
+            "periodic_myopic": {
+              "attempts": 181,
+              "covered_due": 87,
+              "due_records": 237
+            }
+          }
+        },
+        {
+          "run": 7,
+          "policies": {
+            "selective": {
+              "attempts": 230,
+              "covered_due": 148,
+              "due_records": 234
+            },
+            "adaptive": {
+              "attempts": 240,
+              "covered_due": 150,
+              "due_records": 234
+            },
+            "triggered_myopic": {
+              "attempts": 248,
+              "covered_due": 147,
+              "due_records": 234
+            },
+            "periodic_myopic": {
+              "attempts": 176,
+              "covered_due": 99,
+              "due_records": 234
+            }
+          }
+        },
+        {
+          "run": 8,
+          "policies": {
+            "selective": {
+              "attempts": 235,
+              "covered_due": 120,
+              "due_records": 210
+            },
+            "adaptive": {
+              "attempts": 245,
+              "covered_due": 121,
+              "due_records": 210
+            },
+            "triggered_myopic": {
+              "attempts": 252,
+              "covered_due": 124,
+              "due_records": 210
+            },
+            "periodic_myopic": {
+              "attempts": 171,
+              "covered_due": 91,
+              "due_records": 210
+            }
+          }
+        },
+        {
+          "run": 9,
+          "policies": {
+            "selective": {
+              "attempts": 218,
+              "covered_due": 126,
+              "due_records": 211
+            },
+            "adaptive": {
+              "attempts": 228,
+              "covered_due": 129,
+              "due_records": 211
+            },
+            "triggered_myopic": {
+              "attempts": 233,
+              "covered_due": 133,
+              "due_records": 211
+            },
+            "periodic_myopic": {
+              "attempts": 159,
+              "covered_due": 82,
+              "due_records": 211
+            }
+          }
+        },
+        {
+          "run": 10,
+          "policies": {
+            "selective": {
+              "attempts": 241,
+              "covered_due": 137,
+              "due_records": 223
+            },
+            "adaptive": {
+              "attempts": 247,
+              "covered_due": 139,
+              "due_records": 223
+            },
+            "triggered_myopic": {
+              "attempts": 257,
+              "covered_due": 146,
+              "due_records": 223
+            },
+            "periodic_myopic": {
+              "attempts": 166,
+              "covered_due": 86,
+              "due_records": 223
+            }
+          }
+        },
+        {
+          "run": 11,
+          "policies": {
+            "selective": {
+              "attempts": 216,
+              "covered_due": 123,
+              "due_records": 194
+            },
+            "adaptive": {
+              "attempts": 226,
+              "covered_due": 125,
+              "due_records": 194
+            },
+            "triggered_myopic": {
+              "attempts": 229,
+              "covered_due": 127,
+              "due_records": 194
+            },
+            "periodic_myopic": {
+              "attempts": 154,
+              "covered_due": 83,
+              "due_records": 194
+            }
+          }
+        },
+        {
+          "run": 12,
+          "policies": {
+            "selective": {
+              "attempts": 249,
+              "covered_due": 151,
+              "due_records": 228
+            },
+            "adaptive": {
+              "attempts": 259,
+              "covered_due": 150,
+              "due_records": 228
+            },
+            "triggered_myopic": {
+              "attempts": 275,
+              "covered_due": 152,
+              "due_records": 228
+            },
+            "periodic_myopic": {
+              "attempts": 194,
+              "covered_due": 98,
+              "due_records": 228
+            }
+          }
+        },
+        {
+          "run": 13,
+          "policies": {
+            "selective": {
+              "attempts": 231,
+              "covered_due": 147,
+              "due_records": 212
+            },
+            "adaptive": {
+              "attempts": 233,
+              "covered_due": 146,
+              "due_records": 212
+            },
+            "triggered_myopic": {
+              "attempts": 253,
+              "covered_due": 148,
+              "due_records": 212
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 97,
+              "due_records": 212
+            }
+          }
+        },
+        {
+          "run": 14,
+          "policies": {
+            "selective": {
+              "attempts": 241,
+              "covered_due": 157,
+              "due_records": 241
+            },
+            "adaptive": {
+              "attempts": 253,
+              "covered_due": 152,
+              "due_records": 241
+            },
+            "triggered_myopic": {
+              "attempts": 271,
+              "covered_due": 156,
+              "due_records": 241
+            },
+            "periodic_myopic": {
+              "attempts": 188,
+              "covered_due": 91,
+              "due_records": 241
+            }
+          }
+        },
+        {
+          "run": 15,
+          "policies": {
+            "selective": {
+              "attempts": 241,
+              "covered_due": 138,
+              "due_records": 238
+            },
+            "adaptive": {
+              "attempts": 239,
+              "covered_due": 141,
+              "due_records": 238
+            },
+            "triggered_myopic": {
+              "attempts": 258,
+              "covered_due": 145,
+              "due_records": 238
+            },
+            "periodic_myopic": {
+              "attempts": 167,
+              "covered_due": 77,
+              "due_records": 238
+            }
+          }
+        },
+        {
+          "run": 16,
+          "policies": {
+            "selective": {
+              "attempts": 215,
+              "covered_due": 126,
+              "due_records": 186
+            },
+            "adaptive": {
+              "attempts": 220,
+              "covered_due": 128,
+              "due_records": 186
+            },
+            "triggered_myopic": {
+              "attempts": 233,
+              "covered_due": 130,
+              "due_records": 186
+            },
+            "periodic_myopic": {
+              "attempts": 157,
+              "covered_due": 92,
+              "due_records": 186
+            }
+          }
+        },
+        {
+          "run": 17,
+          "policies": {
+            "selective": {
+              "attempts": 233,
+              "covered_due": 151,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 242,
+              "covered_due": 146,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 253,
+              "covered_due": 147,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 169,
+              "covered_due": 72,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 18,
+          "policies": {
+            "selective": {
+              "attempts": 238,
+              "covered_due": 148,
+              "due_records": 200
+            },
+            "adaptive": {
+              "attempts": 236,
+              "covered_due": 152,
+              "due_records": 200
+            },
+            "triggered_myopic": {
+              "attempts": 269,
+              "covered_due": 146,
+              "due_records": 200
+            },
+            "periodic_myopic": {
+              "attempts": 176,
+              "covered_due": 91,
+              "due_records": 200
+            }
+          }
+        },
+        {
+          "run": 19,
+          "policies": {
+            "selective": {
+              "attempts": 265,
+              "covered_due": 170,
+              "due_records": 265
+            },
+            "adaptive": {
+              "attempts": 265,
+              "covered_due": 173,
+              "due_records": 265
+            },
+            "triggered_myopic": {
+              "attempts": 293,
+              "covered_due": 171,
+              "due_records": 265
+            },
+            "periodic_myopic": {
+              "attempts": 194,
+              "covered_due": 113,
+              "due_records": 265
+            }
+          }
+        },
+        {
+          "run": 20,
+          "policies": {
+            "selective": {
+              "attempts": 251,
+              "covered_due": 145,
+              "due_records": 209
+            },
+            "adaptive": {
+              "attempts": 260,
+              "covered_due": 145,
+              "due_records": 209
+            },
+            "triggered_myopic": {
+              "attempts": 269,
+              "covered_due": 150,
+              "due_records": 209
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 99,
+              "due_records": 209
+            }
+          }
+        },
+        {
+          "run": 21,
+          "policies": {
+            "selective": {
+              "attempts": 255,
+              "covered_due": 141,
+              "due_records": 257
+            },
+            "adaptive": {
+              "attempts": 264,
+              "covered_due": 140,
+              "due_records": 257
+            },
+            "triggered_myopic": {
+              "attempts": 287,
+              "covered_due": 148,
+              "due_records": 257
+            },
+            "periodic_myopic": {
+              "attempts": 178,
+              "covered_due": 85,
+              "due_records": 257
+            }
+          }
+        },
+        {
+          "run": 22,
+          "policies": {
+            "selective": {
+              "attempts": 218,
+              "covered_due": 148,
+              "due_records": 195
+            },
+            "adaptive": {
+              "attempts": 233,
+              "covered_due": 142,
+              "due_records": 195
+            },
+            "triggered_myopic": {
+              "attempts": 252,
+              "covered_due": 138,
+              "due_records": 195
+            },
+            "periodic_myopic": {
+              "attempts": 179,
+              "covered_due": 80,
+              "due_records": 195
+            }
+          }
+        },
+        {
+          "run": 23,
+          "policies": {
+            "selective": {
+              "attempts": 250,
+              "covered_due": 131,
+              "due_records": 235
+            },
+            "adaptive": {
+              "attempts": 255,
+              "covered_due": 136,
+              "due_records": 235
+            },
+            "triggered_myopic": {
+              "attempts": 265,
+              "covered_due": 139,
+              "due_records": 235
+            },
+            "periodic_myopic": {
+              "attempts": 168,
+              "covered_due": 79,
+              "due_records": 235
+            }
+          }
+        },
+        {
+          "run": 24,
+          "policies": {
+            "selective": {
+              "attempts": 221,
+              "covered_due": 135,
+              "due_records": 201
+            },
+            "adaptive": {
+              "attempts": 226,
+              "covered_due": 139,
+              "due_records": 201
+            },
+            "triggered_myopic": {
+              "attempts": 236,
+              "covered_due": 146,
+              "due_records": 201
+            },
+            "periodic_myopic": {
+              "attempts": 165,
+              "covered_due": 101,
+              "due_records": 201
+            }
+          }
+        },
+        {
+          "run": 25,
+          "policies": {
+            "selective": {
+              "attempts": 233,
+              "covered_due": 143,
+              "due_records": 236
+            },
+            "adaptive": {
+              "attempts": 242,
+              "covered_due": 143,
+              "due_records": 236
+            },
+            "triggered_myopic": {
+              "attempts": 252,
+              "covered_due": 152,
+              "due_records": 236
+            },
+            "periodic_myopic": {
+              "attempts": 178,
+              "covered_due": 83,
+              "due_records": 236
+            }
+          }
+        },
+        {
+          "run": 26,
+          "policies": {
+            "selective": {
+              "attempts": 257,
+              "covered_due": 150,
+              "due_records": 253
+            },
+            "adaptive": {
+              "attempts": 258,
+              "covered_due": 154,
+              "due_records": 253
+            },
+            "triggered_myopic": {
+              "attempts": 274,
+              "covered_due": 152,
+              "due_records": 253
+            },
+            "periodic_myopic": {
+              "attempts": 185,
+              "covered_due": 95,
+              "due_records": 253
+            }
+          }
+        },
+        {
+          "run": 27,
+          "policies": {
+            "selective": {
+              "attempts": 244,
+              "covered_due": 156,
+              "due_records": 230
+            },
+            "adaptive": {
+              "attempts": 237,
+              "covered_due": 162,
+              "due_records": 230
+            },
+            "triggered_myopic": {
+              "attempts": 256,
+              "covered_due": 164,
+              "due_records": 230
+            },
+            "periodic_myopic": {
+              "attempts": 190,
+              "covered_due": 119,
+              "due_records": 230
+            }
+          }
+        },
+        {
+          "run": 28,
+          "policies": {
+            "selective": {
+              "attempts": 206,
+              "covered_due": 125,
+              "due_records": 182
+            },
+            "adaptive": {
+              "attempts": 207,
+              "covered_due": 122,
+              "due_records": 182
+            },
+            "triggered_myopic": {
+              "attempts": 219,
+              "covered_due": 123,
+              "due_records": 182
+            },
+            "periodic_myopic": {
+              "attempts": 138,
+              "covered_due": 104,
+              "due_records": 182
+            }
+          }
+        },
+        {
+          "run": 29,
+          "policies": {
+            "selective": {
+              "attempts": 242,
+              "covered_due": 154,
+              "due_records": 248
+            },
+            "adaptive": {
+              "attempts": 255,
+              "covered_due": 153,
+              "due_records": 248
+            },
+            "triggered_myopic": {
+              "attempts": 268,
+              "covered_due": 158,
+              "due_records": 248
+            },
+            "periodic_myopic": {
+              "attempts": 182,
+              "covered_due": 90,
+              "due_records": 248
+            }
+          }
+        },
+        {
+          "run": 30,
+          "policies": {
+            "selective": {
+              "attempts": 203,
+              "covered_due": 123,
+              "due_records": 178
+            },
+            "adaptive": {
+              "attempts": 208,
+              "covered_due": 122,
+              "due_records": 178
+            },
+            "triggered_myopic": {
+              "attempts": 221,
+              "covered_due": 124,
+              "due_records": 178
+            },
+            "periodic_myopic": {
+              "attempts": 157,
+              "covered_due": 81,
+              "due_records": 178
+            }
+          }
+        },
+        {
+          "run": 31,
+          "policies": {
+            "selective": {
+              "attempts": 261,
+              "covered_due": 155,
+              "due_records": 244
+            },
+            "adaptive": {
+              "attempts": 262,
+              "covered_due": 157,
+              "due_records": 244
+            },
+            "triggered_myopic": {
+              "attempts": 277,
+              "covered_due": 162,
+              "due_records": 244
+            },
+            "periodic_myopic": {
+              "attempts": 188,
+              "covered_due": 89,
+              "due_records": 244
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

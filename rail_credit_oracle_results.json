@@ -1,0 +1,331 @@
+{
+  "flow": {
+    "raw_rows": [
+      9220,
+      9221
+    ],
+    "exact_matches": 8854,
+    "included_runs": 31,
+    "segments": 186,
+    "included_blocks": 7455
+  },
+  "offset": 240000,
+  "rate_half_units": 2,
+  "runs": [
+    {
+      "run_id": 1,
+      "eligible": 229,
+      "attempts": 239,
+      "causal": 59,
+      "oracle_lower": 130,
+      "oracle_upper": 130,
+      "exact_segments": 6,
+      "segments": 6
+    },
+    {
+      "run_id": 2,
+      "eligible": 179,
+      "attempts": 201,
+      "causal": 49,
+      "oracle_lower": 98,
+      "oracle_upper": 98,
+      "exact_segments": 10,
+      "segments": 10
+    },
+    {
+      "run_id": 3,
+      "eligible": 251,
+      "attempts": 256,
+      "causal": 68,
+      "oracle_lower": 151,
+      "oracle_upper": 151,
+      "exact_segments": 7,
+      "segments": 7
+    },
+    {
+      "run_id": 4,
+      "eligible": 263,
+      "attempts": 269,
+      "causal": 73,
+      "oracle_lower": 152,
+      "oracle_upper": 152,
+      "exact_segments": 5,
+      "segments": 5
+    },
+    {
+      "run_id": 5,
+      "eligible": 250,
+      "attempts": 268,
+      "causal": 72,
+      "oracle_lower": 136,
+      "oracle_upper": 136,
+      "exact_segments": 8,
+      "segments": 8
+    },
+    {
+      "run_id": 6,
+      "eligible": 250,
+      "attempts": 259,
+      "causal": 75,
+      "oracle_lower": 150,
+      "oracle_upper": 150,
+      "exact_segments": 7,
+      "segments": 7
+    },
+    {
+      "run_id": 7,
+      "eligible": 254,
+      "attempts": 266,
+      "causal": 72,
+      "oracle_lower": 146,
+      "oracle_upper": 146,
+      "exact_segments": 10,
+      "segments": 10
+    },
+    {
+      "run_id": 8,
+      "eligible": 223,
+      "attempts": 235,
+      "causal": 46,
+      "oracle_lower": 115,
+      "oracle_upper": 115,
+      "exact_segments": 8,
+      "segments": 8
+    },
+    {
+      "run_id": 9,
+      "eligible": 223,
+      "attempts": 221,
+      "causal": 50,
+      "oracle_lower": 111,
+      "oracle_upper": 111,
+      "exact_segments": 6,
+      "segments": 6
+    },
+    {
+      "run_id": 10,
+      "eligible": 233,
+      "attempts": 245,
+      "causal": 65,
+      "oracle_lower": 135,
+      "oracle_upper": 135,
+      "exact_segments": 6,
+      "segments": 6
+    },
+    {
+      "run_id": 11,
+      "eligible": 211,
+      "attempts": 230,
+      "causal": 55,
+      "oracle_lower": 120,
+      "oracle_upper": 120,
+      "exact_segments": 9,
+      "segments": 9
+    },
+    {
+      "run_id": 12,
+      "eligible": 241,
+      "attempts": 244,
+      "causal": 77,
+      "oracle_lower": 147,
+      "oracle_upper": 147,
+      "exact_segments": 7,
+      "segments": 7
+    },
+    {
+      "run_id": 13,
+      "eligible": 223,
+      "attempts": 236,
+      "causal": 41,
+      "oracle_lower": 107,
+      "oracle_upper": 107,
+      "exact_segments": 5,
+      "segments": 5
+    },
+    {
+      "run_id": 14,
+      "eligible": 254,
+      "attempts": 262,
+      "causal": 76,
+      "oracle_lower": 149,
+      "oracle_upper": 149,
+      "exact_segments": 8,
+      "segments": 8
+    },
+    {
+      "run_id": 15,
+      "eligible": 253,
+      "attempts": 256,
+      "causal": 63,
+      "oracle_lower": 135,
+      "oracle_upper": 135,
+      "exact_segments": 7,
+      "segments": 7
+    },
+    {
+      "run_id": 16,
+      "eligible": 195,
+      "attempts": 211,
+      "causal": 44,
+      "oracle_lower": 120,
+      "oracle_upper": 120,
+      "exact_segments": 6,
+      "segments": 6
+    },
+    {
+      "run_id": 17,
+      "eligible": 248,
+      "attempts": 260,
+      "causal": 62,
+      "oracle_lower": 134,
+      "oracle_upper": 134,
+      "exact_segments": 7,
+      "segments": 7
+    },
+    {
+      "run_id": 18,
+      "eligible": 210,
+      "attempts": 225,
+      "causal": 49,
+      "oracle_lower": 130,
+      "oracle_upper": 130,
+      "exact_segments": 5,
+      "segments": 5
+    },
+    {
+      "run_id": 19,
+      "eligible": 273,
+      "attempts": 261,
+      "causal": 75,
+      "oracle_lower": 106,
+      "oracle_upper": 162,
+      "exact_segments": 2,
+      "segments": 3
+    },
+    {
+      "run_id": 20,
+      "eligible": 215,
+      "attempts": 223,
+      "causal": 65,
+      "oracle_lower": 132,
+      "oracle_upper": 132,
+      "exact_segments": 3,
+      "segments": 3
+    },
+    {
+      "run_id": 21,
+      "eligible": 266,
+      "attempts": 270,
+      "causal": 72,
+      "oracle_lower": 143,
+      "oracle_upper": 143,
+      "exact_segments": 5,
+      "segments": 5
+    },
+    {
+      "run_id": 22,
+      "eligible": 203,
+      "attempts": 217,
+      "causal": 65,
+      "oracle_lower": 128,
+      "oracle_upper": 128,
+      "exact_segments": 4,
+      "segments": 4
+    },
+    {
+      "run_id": 23,
+      "eligible": 246,
+      "attempts": 247,
+      "causal": 56,
+      "oracle_lower": 133,
+      "oracle_upper": 133,
+      "exact_segments": 5,
+      "segments": 5
+    },
+    {
+      "run_id": 24,
+      "eligible": 208,
+      "attempts": 214,
+      "causal": 59,
+      "oracle_lower": 131,
+      "oracle_upper": 131,
+      "exact_segments": 3,
+      "segments": 3
+    },
+    {
+      "run_id": 25,
+      "eligible": 247,
+      "attempts": 253,
+      "causal": 58,
+      "oracle_lower": 130,
+      "oracle_upper": 130,
+      "exact_segments": 5,
+      "segments": 5
+    },
+    {
+      "run_id": 26,
+      "eligible": 259,
+      "attempts": 254,
+      "causal": 60,
+      "oracle_lower": 141,
+      "oracle_upper": 141,
+      "exact_segments": 4,
+      "segments": 4
+    },
+    {
+      "run_id": 27,
+      "eligible": 243,
+      "attempts": 252,
+      "causal": 65,
+      "oracle_lower": 147,
+      "oracle_upper": 147,
+      "exact_segments": 8,
+      "segments": 8
+    },
+    {
+      "run_id": 28,
+      "eligible": 193,
+      "attempts": 210,
+      "causal": 54,
+      "oracle_lower": 118,
+      "oracle_upper": 118,
+      "exact_segments": 6,
+      "segments": 6
+    },
+    {
+      "run_id": 29,
+      "eligible": 255,
+      "attempts": 249,
+      "causal": 67,
+      "oracle_lower": 141,
+      "oracle_upper": 141,
+      "exact_segments": 4,
+      "segments": 4
+    },
+    {
+      "run_id": 30,
+      "eligible": 182,
+      "attempts": 201,
+      "causal": 51,
+      "oracle_lower": 106,
+      "oracle_upper": 106,
+      "exact_segments": 4,
+      "segments": 4
+    },
+    {
+      "run_id": 31,
+      "eligible": 255,
+      "attempts": 254,
+      "causal": 70,
+      "oracle_lower": 117,
+      "oracle_upper": 141,
+      "exact_segments": 4,
+      "segments": 5
+    }
+  ],
+  "mean_pct": {
+    "causal": 26.427330354382008,
+    "oracle_lower": 56.07062984488399,
+    "oracle_upper": 57.035939045487304
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "cases": {
+    "overlapping_prefix_lengths": 3,
+    "strict_cutoff": 0,
+    "duplicate_observation": 0,
+    "alternate_valid_transcript": 0,
+    "unavailable_transcript_tail": 0,
+    "mixed_streams": 0,
+    "trusted_anchor_and_late_suffix": 4
+  },
+  "example_checkpoint_body_bytes": 193,
+  "checkpoint_signature_encoding": "SM2 ASN.1 DER, length varies"
+}

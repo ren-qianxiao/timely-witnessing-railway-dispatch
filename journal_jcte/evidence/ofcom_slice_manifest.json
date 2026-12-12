@@ -1,0 +1,243 @@
+{
+  "url": "https://static.ofcom.org.uk/static/research/connected-nations2019/lte-jun18tojun19-yt.csv",
+  "etag": "\"8ac56b53-652f2088a9ffa\"",
+  "total_bytes": 2328193875,
+  "header": [
+    "latitude",
+    "longitude",
+    "eastings",
+    "northings",
+    "speed",
+    "train",
+    "datetime",
+    "mnc",
+    "operator",
+    "earfcn",
+    "dlfreq",
+    "phylayercellid",
+    "pci",
+    "rsrp",
+    "cal_rsrp",
+    "total_power",
+    "rsrq",
+    "sinr"
+  ],
+  "slices": [
+    {
+      "chunk": 0,
+      "start_byte": 47504039,
+      "length": 2000000,
+      "sha256": "ee190f92d59c7fb35b7ac458e8978f632a66a2168f30681243f84d7f25abfe53",
+      "source_rows": 16466,
+      "train_timestamps": 7879,
+      "paired_bins": 2079
+    },
+    {
+      "chunk": 1,
+      "start_byte": 144512117,
+      "length": 2000000,
+      "sha256": "35fb608804c530fa8ddebd7a4875b4f89806bbe790e5d432827d879b082a43c5",
+      "source_rows": 16474,
+      "train_timestamps": 8318,
+      "paired_bins": 2262
+    },
+    {
+      "chunk": 2,
+      "start_byte": 241520195,
+      "length": 2000000,
+      "sha256": "9ff25cb14f5d0c5980734c054cdcc5f30ccd2aa3dca37a992bd6450e19efbcdd",
+      "source_rows": 16596,
+      "train_timestamps": 8243,
+      "paired_bins": 2132
+    },
+    {
+      "chunk": 3,
+      "start_byte": 338528273,
+      "length": 2000000,
+      "sha256": "facc38fa96bbed8f94809e46d780a76a02b9fa5d10f04e63ab908da3ded3c488",
+      "source_rows": 16639,
+      "train_timestamps": 9668,
+      "paired_bins": 1929
+    },
+    {
+      "chunk": 4,
+      "start_byte": 435536351,
+      "length": 2000000,
+      "sha256": "f4926e5c8b33c8d94e218ffd3724e8cb1ee83d97234295ea2790651436ab24c6",
+      "source_rows": 16541,
+      "train_timestamps": 9426,
+      "paired_bins": 1757
+    },
+    {
+      "chunk": 5,
+      "start_byte": 532544429,
+      "length": 2000000,
+      "sha256": "c3cbbc9ffbc2c5f428e685f8605587436165804f7ed77b5784d6f67ab46d54c2",
+      "source_rows": 16638,
+      "train_timestamps": 9195,
+      "paired_bins": 1971
+    },
+    {
+      "chunk": 6,
+      "start_byte": 629552507,
+      "length": 2000000,
+      "sha256": "bc585cf134c016eaf45e2d41398a50d6974f6b8274d4d8da8f9376d634ddbdbd",
+      "source_rows": 16591,
+      "train_timestamps": 8861,
+      "paired_bins": 2019
+    },
+    {
+      "chunk": 7,
+      "start_byte": 726560585,
+      "length": 2000000,
+      "sha256": "fea98bae21e9347d5627f0e4bd88ef562f24bc33db4a159c6c99a0754ccffff2",
+      "source_rows": 16582,
+      "train_timestamps": 9181,
+      "paired_bins": 1845
+    },
+    {
+      "chunk": 8,
+      "start_byte": 823568664,
+      "length": 2000000,
+      "sha256": "85160d7e5f834cb6861ef2b6ccaa6654da73a5d77b20dc3859cb12a916ad9810",
+      "source_rows": 16546,
+      "train_timestamps": 8826,
+      "paired_bins": 2126
+    },
+    {
+      "chunk": 9,
+      "start_byte": 920576742,
+      "length": 2000000,
+      "sha256": "f175fe5b173c73de434ecdab03b251d0c031f811dbd600cb4544f562c85fc1c9",
+      "source_rows": 16665,
+      "train_timestamps": 8703,
+      "paired_bins": 2228
+    },
+    {
+      "chunk": 10,
+      "start_byte": 1017584820,
+      "length": 2000000,
+      "sha256": "78aa312dd44b7c85adab5bd1d96cd7b6379d2429eca1274f54463a1ddd61aa60",
+      "source_rows": 16585,
+      "train_timestamps": 8419,
+      "paired_bins": 1978
+    },
+    {
+      "chunk": 11,
+      "start_byte": 1114592898,
+      "length": 2000000,
+      "sha256": "3c61ca649fa7afb0c9e1697c25f3288a5f841c713c8c4357d4b80fa46d03451d",
+      "source_rows": 16513,
+      "train_timestamps": 9781,
+      "paired_bins": 1750
+    },
+    {
+      "chunk": 12,
+      "start_byte": 1211600976,
+      "length": 2000000,
+      "sha256": "fee95e9102035e4652f36bcad6ed2550a9a865c817832f3ae9c6a2d566703e9a",
+      "source_rows": 16675,
+      "train_timestamps": 11000,
+      "paired_bins": 1409
+    },
+    {
+      "chunk": 13,
+      "start_byte": 1308609054,
+      "length": 2000000,
+      "sha256": "0fbb3d45c44761f7572e1c29a9ecfd0ddd3782aeb27d87075bf0d2594f8ade09",
+      "source_rows": 16616,
+      "train_timestamps": 9170,
+      "paired_bins": 1997
+    },
+    {
+      "chunk": 14,
+      "start_byte": 1405617132,
+      "length": 2000000,
+      "sha256": "4e81f6de95d54e9e5c819601f8f52ce570be0c6f993618f4ff778191deb9c4ff",
+      "source_rows": 16560,
+      "train_timestamps": 6252,
+      "paired_bins": 2505
+    },
+    {
+      "chunk": 15,
+      "start_byte": 1502625210,
+      "length": 2000000,
+      "sha256": "f6f710f87aa13e274dc097318b7e1d70cf5e89cbea7cbc317f7885ce70871962",
+      "source_rows": 16573,
+      "train_timestamps": 8880,
+      "paired_bins": 2395
+    },
+    {
+      "chunk": 16,
+      "start_byte": 1599633289,
+      "length": 2000000,
+      "sha256": "96d1d752c20624a072466c952101dcf5008c2d60ca9ded0f5bab801969a09281",
+      "source_rows": 16512,
+      "train_timestamps": 9335,
+      "paired_bins": 1992
+    },
+    {
+      "chunk": 17,
+      "start_byte": 1696641367,
+      "length": 2000000,
+      "sha256": "dd7e48483bddd413aaa11bc6cfa73a184f7a06cfbf69fbae3e4df9110845a199",
+      "source_rows": 16496,
+      "train_timestamps": 9096,
+      "paired_bins": 2115
+    },
+    {
+      "chunk": 18,
+      "start_byte": 1793649445,
+      "length": 2000000,
+      "sha256": "0dd330f293444f7d209aa4a28a9fd04f3478a1d6a97bd939fc96c6ecca1a710c",
+      "source_rows": 16674,
+      "train_timestamps": 8477,
+      "paired_bins": 2229
+    },
+    {
+      "chunk": 19,
+      "start_byte": 1890657523,
+      "length": 2000000,
+      "sha256": "a1e888536a348dadec3a0406200cd5b754c48262971fa9bb2c56d9f04a9609b4",
+      "source_rows": 16653,
+      "train_timestamps": 11638,
+      "paired_bins": 1359
+    },
+    {
+      "chunk": 20,
+      "start_byte": 1987665601,
+      "length": 2000000,
+      "sha256": "7f39f54dd3517a6a3c18edab08623706744ed2108fc55033e0c34a893ca6cd9b",
+      "source_rows": 16573,
+      "train_timestamps": 7406,
+      "paired_bins": 3063
+    },
+    {
+      "chunk": 21,
+      "start_byte": 2084673679,
+      "length": 2000000,
+      "sha256": "4e867f951bd87bd6b633b58c4e415b04eb572cba9b6fdd45356c7ffa05ed8306",
+      "source_rows": 16568,
+      "train_timestamps": 6141,
+      "paired_bins": 2865
+    },
+    {
+      "chunk": 22,
+      "start_byte": 2181681757,
+      "length": 2000000,
+      "sha256": "5f3b4c18a8875d77ef1d3a84b05c3f1fe1e4684b751d4fb68f6ede5cdfa2e8a7",
+      "source_rows": 16528,
+      "train_timestamps": 4066,
+      "paired_bins": 1464
+    },
+    {
+      "chunk": 23,
+      "start_byte": 2278689835,
+      "length": 2000000,
+      "sha256": "bfc07cb2b77fb8d09007da3ba9effae5b92891430b7ac5aec875f4eea4ed9fe2",
+      "source_rows": 16514,
+      "train_timestamps": 5311,
+      "paired_bins": 1602
+    }
+  ]
+}

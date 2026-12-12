@@ -1,0 +1,13 @@
+{
+  "training_budget": 251.2459677419355,
+  "weight_b": 0.8880780290058008,
+  "candidate_attempts": 251.2459677419355,
+  "baseline_attempts": 251.24671831702295,
+  "candidate_rate": 0.2630420589583059,
+  "baseline_rate": 0.2849434460923608,
+  "difference_pp": -2.190138713405487,
+  "descriptive_journey_bootstrap_95_pp": [
+    -2.485860452672667,
+    -1.9048372395886701
+  ]
+}

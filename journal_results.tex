@@ -1,0 +1,47 @@
+\paragraph{Sending cost and evidence age.} Table~\ref{tab:age} compares the nominal selective policy with an age-triggered full-capacity sender on the first confirmation batch. Under common outages the paired interval for age compliance spans zero. Overestimation of the local path produces the largest compliance loss. The audit-coverage column gives much smaller differences because a late checkpoint can still certify a receipt at many subsequent cutoffs.
+
+\begin{table}[htbp]\centering\small
+\caption{Selective transmission relative to age-triggered full capacity. Savings are the mean within-trace percentage reduction in attempts. Coverage differences are percentage points. Entries give paired means and 95\% Student-$t$ interval half-widths over 24 traces at age three and capacity three.}\label{tab:age}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Profile & Attempts saved (\%) & Audit coverage & Age compliance\\\midrule
+Reference & \(15.87\pm1.94\) & \(-0.32\pm0.08\) & \(-2.48\pm1.49\)\\
+Overlapping witnesses & \(14.57\pm1.54\) & \(-0.31\pm0.13\) & \(-2.42\pm1.54\)\\
+Common outages & \(10.97\pm2.53\) & \(-0.20\pm0.13\) & \(-0.67\pm1.33\)\\
+Alternative paths & \(14.56\pm2.03\) & \(-0.20\pm0.08\) & \(-1.48\pm1.40\)\\
+Local time source available & \(51.75\pm2.45\) & \(-0.08\pm0.04\) & \(-1.83\pm0.78\)\\
+Local reliability overestimated & \(41.96\pm2.66\) & \(-1.64\pm0.37\) & \(-17.97\pm2.43\)\\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[htbp]\centering\small
+\caption{Operating points on the same confirmation batch. Columns report mean attempt counts per trace and mean percentages of receipts certified by their due boundary in the reference and misestimated scenarios.}\label{tab:points}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Policy & Ref. attempts & Ref. due (\%) & Stress attempts & Stress due (\%)\\\midrule
+Every slot & 274.4 & 89.30 & 302.5 & 92.04\\
+Periodic & 92.5 & 45.42 & 102.5 & 47.68\\
+Age-triggered full capacity & 130.5 & 75.22 & 140.4 & 77.79\\
+Selective & 109.6 & 72.74 & 81.4 & 59.82\\
+Generator marginals, independent & 111.0 & 73.18 & 127.8 & 78.09\\
+Generator marginals, arbitrary dependence & 92.1 & 67.15 & 92.5 & 67.68\\
+\bottomrule\end{tabular}\end{table}
+
+Table~\ref{tab:points} shows why the communication and deadline outcomes must be reported together. Periodic transmission uses fewer attempts in the reference profile but certifies less than half the receipts by their due boundary. When local reliability is overstated, feeding generator marginals into the independent scheduler substantially changes both spending and timeliness. Modeling arbitrary dependence at those same marginals gives a different operating point. The lower bound applies to a selected action and does not optimize an entire trajectory.
+
+\paragraph{Online reliability updates.} After the first confirmation, we fixed a per-path update rule and evaluated it on a fresh set of 24 traces per profile. After each attempted transmission, the next estimate is 0.85 times the old estimate plus 0.15 times the observed delivery indicator. Idle paths keep their previous estimate. Both versions start from the same nominal probabilities. 
+
+In the misestimated profile the change raised on-time coverage from 60.82\% to 77.74\%, a paired gain of 16.92 percentage points (95\% interval half-width 2.93). Mean attempts rose from 82.1 to 115.9. In the reference profile the paired change was -0.48 points (half-width 1.07). The estimator uses only attempted paths and supplies point estimates, so this comparison gives no certified per-slot confidence level.
+
+\paragraph{Cost-matched policy comparison.} A final independent batch evaluates whether a tuned baseline can obtain similar compliance at a similar mean cost. For each profile, 24 training traces determine a separate attempt allowance for each candidate. A baseline may remain silent, send periodically, trigger at the same age, or send every slot. Each active strategy chooses the subset maximizing immediate expected prefix length and uses a capacity of one, two, or three. We select the mixture of at most two strategies maximizing training-set mean compliance within the candidate's mean attempt allowance. With one linear cost constraint, an optimum of the finite mixture problem has at most two positive weights. The weights are frozen before the 24 evaluation traces. Expectations over the initial random choice of strategy are computed exactly on each trace. The intervals describe between-trace variation conditional on the fitted mixture.
+
+\begin{table}[htbp]\centering\small
+\caption{Differences from the separately cost-matched baseline on held-out traces. Each policy pair gives the difference in mean attempts per trace and in on-time coverage (percentage points), with paired 95\% interval half-widths. Positive attempt differences denote higher spending by the candidate.}\label{tab:match}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Profile & Nom. attempts & Nom. due & Online attempts & Online due\\\midrule
+Reference & \(2.59\pm2.60\) & \(1.16\pm1.73\) & \(4.62\pm2.65\) & \(0.83\pm1.59\)\\
+Overlapping witnesses & \(1.49\pm2.81\) & \(4.26\pm2.10\) & \(1.59\pm2.36\) & \(3.73\pm2.21\)\\
+Common outages & \(-1.15\pm2.55\) & \(0.58\pm1.36\) & \(-0.92\pm2.64\) & \(0.38\pm1.46\)\\
+Alternative paths & \(1.64\pm2.67\) & \(4.21\pm1.42\) & \(0.26\pm2.98\) & \(3.32\pm1.21\)\\
+Local time source available & \(0.30\pm1.55\) & \(3.57\pm1.67\) & \(5.71\pm4.63\) & \(2.48\pm1.25\)\\
+Local reliability overestimated & \(-0.29\pm1.88\) & \(4.42\pm1.60\) & \(2.85\pm2.86\) & \(3.27\pm2.28\)\\
+\bottomrule\end{tabular}\end{table}
+
+Table~\ref{tab:match} shows that training-set cost matching transferred closely for the nominal policy in the local-source and misestimated profiles. Their on-time differences favored selective sending. The reference and common-outage nominal intervals for compliance both span zero. The adaptive policy exceeded its comparator's mean spending in several profiles. These are comparisons against a finite family of nominal myopic baselines. Intervals are descriptive per profile and are unadjusted for multiple comparisons.

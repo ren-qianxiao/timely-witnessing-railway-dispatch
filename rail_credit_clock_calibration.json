@@ -1,0 +1,67 @@
+{
+  "flow": {
+    "raw_rows": [
+      9220,
+      9221
+    ],
+    "exact_matches": 8854,
+    "included_runs": 31,
+    "segments": 186,
+    "included_blocks": 7455
+  },
+  "seed_offsets": [
+    550000,
+    560000
+  ],
+  "selected": 90,
+  "points": [
+    {
+      "refill_seconds": null,
+      "attempts_per_journey": 241.2258064516129
+    },
+    {
+      "refill_seconds": 60,
+      "attempts_per_journey": 308.06451612903226
+    },
+    {
+      "refill_seconds": 70,
+      "attempts_per_journey": 284.3709677419355
+    },
+    {
+      "refill_seconds": 80,
+      "attempts_per_journey": 259.7903225806452
+    },
+    {
+      "refill_seconds": 90,
+      "attempts_per_journey": 238.3548387096774
+    },
+    {
+      "refill_seconds": 100,
+      "attempts_per_journey": 218.69354838709677
+    },
+    {
+      "refill_seconds": 110,
+      "attempts_per_journey": 202.48387096774192
+    },
+    {
+      "refill_seconds": 120,
+      "attempts_per_journey": 188.6451612903226
+    },
+    {
+      "refill_seconds": 140,
+      "attempts_per_journey": 164.93548387096774
+    },
+    {
+      "refill_seconds": 160,
+      "attempts_per_journey": 147.56451612903226
+    },
+    {
+      "refill_seconds": 180,
+      "attempts_per_journey": 133.53225806451613
+    },
+    {
+      "refill_seconds": 210,
+      "attempts_per_journey": 117.51612903225806
+    }
+  ]
+}

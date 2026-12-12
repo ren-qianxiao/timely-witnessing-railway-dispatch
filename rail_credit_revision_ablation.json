@@ -1,0 +1,6486 @@
+{
+  "flow": {
+    "raw_rows": [
+      9220,
+      9221
+    ],
+    "exact_matches": 8854,
+    "included_runs": 31,
+    "segments": 186,
+    "included_blocks": 7455
+  },
+  "threshold": 0.5,
+  "swap": false,
+  "deadline": 120,
+  "include_zero_slack": false,
+  "batches": [
+    {
+      "offset": 700000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 58,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 57,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 102,
+              "met_closed": 58,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 95,
+              "met_closed": 62,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "fault_progress": {
+              "met_opened": 95,
+              "met_closed": 42,
+              "eligible": 229,
+              "attempts": 241
+            },
+            "all_receipts": {
+              "met_opened": 94,
+              "met_closed": 41,
+              "eligible": 229,
+              "attempts": 239
+            },
+            "isolated": {
+              "met_opened": 14,
+              "met_closed": 8,
+              "eligible": 229,
+              "attempts": 239
+            },
+            "isolated_all_receipts": {
+              "met_opened": 17,
+              "met_closed": 10,
+              "eligible": 229,
+              "attempts": 240
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 86,
+              "met_closed": 48,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "uniform": {
+              "met_opened": 84,
+              "met_closed": 46,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 86,
+              "met_closed": 48,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "on_time_full": {
+              "met_opened": 86,
+              "met_closed": 53,
+              "eligible": 179,
+              "attempts": 204
+            },
+            "fault_progress": {
+              "met_opened": 78,
+              "met_closed": 39,
+              "eligible": 179,
+              "attempts": 202
+            },
+            "all_receipts": {
+              "met_opened": 84,
+              "met_closed": 37,
+              "eligible": 179,
+              "attempts": 199
+            },
+            "isolated": {
+              "met_opened": 15,
+              "met_closed": 10,
+              "eligible": 179,
+              "attempts": 195
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 8,
+              "eligible": 179,
+              "attempts": 195
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 118,
+              "met_closed": 70,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 70,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 69,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 70,
+              "eligible": 251,
+              "attempts": 262
+            },
+            "fault_progress": {
+              "met_opened": 98,
+              "met_closed": 46,
+              "eligible": 251,
+              "attempts": 260
+            },
+            "all_receipts": {
+              "met_opened": 108,
+              "met_closed": 50,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "isolated": {
+              "met_opened": 24,
+              "met_closed": 14,
+              "eligible": 251,
+              "attempts": 260
+            },
+            "isolated_all_receipts": {
+              "met_opened": 22,
+              "met_closed": 11,
+              "eligible": 251,
+              "attempts": 260
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 130,
+              "met_closed": 75,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 71,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "earliest": {
+              "met_opened": 130,
+              "met_closed": 75,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "on_time_full": {
+              "met_opened": 124,
+              "met_closed": 71,
+              "eligible": 263,
+              "attempts": 272
+            },
+            "fault_progress": {
+              "met_opened": 109,
+              "met_closed": 57,
+              "eligible": 263,
+              "attempts": 273
+            },
+            "all_receipts": {
+              "met_opened": 114,
+              "met_closed": 56,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "isolated": {
+              "met_opened": 24,
+              "met_closed": 13,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "isolated_all_receipts": {
+              "met_opened": 23,
+              "met_closed": 11,
+              "eligible": 263,
+              "attempts": 267
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 80,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "on_time_full": {
+              "met_opened": 130,
+              "met_closed": 84,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "fault_progress": {
+              "met_opened": 103,
+              "met_closed": 59,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "all_receipts": {
+              "met_opened": 106,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 266
+            },
+            "isolated": {
+              "met_opened": 29,
+              "met_closed": 18,
+              "eligible": 250,
+              "attempts": 263
+            },
+            "isolated_all_receipts": {
+              "met_opened": 26,
+              "met_closed": 17,
+              "eligible": 250,
+              "attempts": 261
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 78,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 79,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 78,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 82,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "fault_progress": {
+              "met_opened": 120,
+              "met_closed": 71,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "all_receipts": {
+              "met_opened": 123,
+              "met_closed": 69,
+              "eligible": 250,
+              "attempts": 262
+            },
+            "isolated": {
+              "met_opened": 19,
+              "met_closed": 13,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "isolated_all_receipts": {
+              "met_opened": 25,
+              "met_closed": 17,
+              "eligible": 250,
+              "attempts": 260
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 122,
+              "met_closed": 80,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "uniform": {
+              "met_opened": 122,
+              "met_closed": 80,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 78,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 78,
+              "eligible": 254,
+              "attempts": 269
+            },
+            "fault_progress": {
+              "met_opened": 102,
+              "met_closed": 61,
+              "eligible": 254,
+              "attempts": 269
+            },
+            "all_receipts": {
+              "met_opened": 109,
+              "met_closed": 62,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "isolated": {
+              "met_opened": 17,
+              "met_closed": 11,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "isolated_all_receipts": {
+              "met_opened": 17,
+              "met_closed": 11,
+              "eligible": 254,
+              "attempts": 263
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 44,
+              "eligible": 223,
+              "attempts": 234
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 234
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 44,
+              "eligible": 223,
+              "attempts": 234
+            },
+            "on_time_full": {
+              "met_opened": 100,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 242
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 33,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "all_receipts": {
+              "met_opened": 93,
+              "met_closed": 38,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "isolated": {
+              "met_opened": 9,
+              "met_closed": 6,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "isolated_all_receipts": {
+              "met_opened": 10,
+              "met_closed": 6,
+              "eligible": 223,
+              "attempts": 238
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 83,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 83,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 83,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 85,
+              "met_closed": 35,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "fault_progress": {
+              "met_opened": 62,
+              "met_closed": 28,
+              "eligible": 223,
+              "attempts": 227
+            },
+            "all_receipts": {
+              "met_opened": 69,
+              "met_closed": 32,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "isolated": {
+              "met_opened": 10,
+              "met_closed": 5,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "isolated_all_receipts": {
+              "met_opened": 11,
+              "met_closed": 4,
+              "eligible": 223,
+              "attempts": 222
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 82,
+              "met_closed": 48,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "uniform": {
+              "met_opened": 82,
+              "met_closed": 49,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "earliest": {
+              "met_opened": 82,
+              "met_closed": 48,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "on_time_full": {
+              "met_opened": 82,
+              "met_closed": 44,
+              "eligible": 233,
+              "attempts": 247
+            },
+            "fault_progress": {
+              "met_opened": 80,
+              "met_closed": 40,
+              "eligible": 233,
+              "attempts": 246
+            },
+            "all_receipts": {
+              "met_opened": 73,
+              "met_closed": 35,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "isolated": {
+              "met_opened": 10,
+              "met_closed": 7,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "isolated_all_receipts": {
+              "met_opened": 8,
+              "met_closed": 3,
+              "eligible": 233,
+              "attempts": 244
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 96,
+              "met_closed": 52,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 54,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "earliest": {
+              "met_opened": 96,
+              "met_closed": 52,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 55,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "fault_progress": {
+              "met_opened": 79,
+              "met_closed": 37,
+              "eligible": 211,
+              "attempts": 234
+            },
+            "all_receipts": {
+              "met_opened": 84,
+              "met_closed": 39,
+              "eligible": 211,
+              "attempts": 229
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 7,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "isolated_all_receipts": {
+              "met_opened": 14,
+              "met_closed": 9,
+              "eligible": 211,
+              "attempts": 229
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 64,
+              "eligible": 241,
+              "attempts": 245
+            },
+            "uniform": {
+              "met_opened": 107,
+              "met_closed": 65,
+              "eligible": 241,
+              "attempts": 245
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 64,
+              "eligible": 241,
+              "attempts": 245
+            },
+            "on_time_full": {
+              "met_opened": 107,
+              "met_closed": 65,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "fault_progress": {
+              "met_opened": 90,
+              "met_closed": 49,
+              "eligible": 241,
+              "attempts": 251
+            },
+            "all_receipts": {
+              "met_opened": 91,
+              "met_closed": 47,
+              "eligible": 241,
+              "attempts": 250
+            },
+            "isolated": {
+              "met_opened": 16,
+              "met_closed": 10,
+              "eligible": 241,
+              "attempts": 248
+            },
+            "isolated_all_receipts": {
+              "met_opened": 20,
+              "met_closed": 12,
+              "eligible": 241,
+              "attempts": 250
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 87,
+              "met_closed": 39,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "uniform": {
+              "met_opened": 87,
+              "met_closed": 39,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 88,
+              "met_closed": 40,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "on_time_full": {
+              "met_opened": 95,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "fault_progress": {
+              "met_opened": 73,
+              "met_closed": 27,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "all_receipts": {
+              "met_opened": 73,
+              "met_closed": 29,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "isolated": {
+              "met_opened": 6,
+              "met_closed": 4,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "isolated_all_receipts": {
+              "met_opened": 3,
+              "met_closed": 2,
+              "eligible": 223,
+              "attempts": 236
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 121,
+              "met_closed": 75,
+              "eligible": 254,
+              "attempts": 260
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 112,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "fault_progress": {
+              "met_opened": 104,
+              "met_closed": 52,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "all_receipts": {
+              "met_opened": 111,
+              "met_closed": 62,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "isolated": {
+              "met_opened": 15,
+              "met_closed": 10,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "isolated_all_receipts": {
+              "met_opened": 19,
+              "met_closed": 12,
+              "eligible": 254,
+              "attempts": 264
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 113,
+              "met_closed": 71,
+              "eligible": 253,
+              "attempts": 254
+            },
+            "uniform": {
+              "met_opened": 114,
+              "met_closed": 71,
+              "eligible": 253,
+              "attempts": 254
+            },
+            "earliest": {
+              "met_opened": 113,
+              "met_closed": 71,
+              "eligible": 253,
+              "attempts": 254
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "fault_progress": {
+              "met_opened": 101,
+              "met_closed": 50,
+              "eligible": 253,
+              "attempts": 261
+            },
+            "all_receipts": {
+              "met_opened": 107,
+              "met_closed": 54,
+              "eligible": 253,
+              "attempts": 260
+            },
+            "isolated": {
+              "met_opened": 17,
+              "met_closed": 11,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "isolated_all_receipts": {
+              "met_opened": 16,
+              "met_closed": 10,
+              "eligible": 253,
+              "attempts": 257
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 62,
+              "eligible": 195,
+              "attempts": 210
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 65,
+              "eligible": 195,
+              "attempts": 210
+            },
+            "earliest": {
+              "met_opened": 101,
+              "met_closed": 62,
+              "eligible": 195,
+              "attempts": 210
+            },
+            "on_time_full": {
+              "met_opened": 106,
+              "met_closed": 66,
+              "eligible": 195,
+              "attempts": 210
+            },
+            "fault_progress": {
+              "met_opened": 76,
+              "met_closed": 41,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "all_receipts": {
+              "met_opened": 90,
+              "met_closed": 45,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 9,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "isolated_all_receipts": {
+              "met_opened": 14,
+              "met_closed": 11,
+              "eligible": 195,
+              "attempts": 211
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 111,
+              "met_closed": 57,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 109,
+              "met_closed": 56,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "earliest": {
+              "met_opened": 111,
+              "met_closed": 57,
+              "eligible": 248,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 68,
+              "eligible": 248,
+              "attempts": 266
+            },
+            "fault_progress": {
+              "met_opened": 101,
+              "met_closed": 52,
+              "eligible": 248,
+              "attempts": 266
+            },
+            "all_receipts": {
+              "met_opened": 111,
+              "met_closed": 56,
+              "eligible": 248,
+              "attempts": 265
+            },
+            "isolated": {
+              "met_opened": 19,
+              "met_closed": 12,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 8,
+              "eligible": 248,
+              "attempts": 264
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 61,
+              "eligible": 210,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 61,
+              "eligible": 210,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 61,
+              "eligible": 210,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 105,
+              "met_closed": 61,
+              "eligible": 210,
+              "attempts": 224
+            },
+            "fault_progress": {
+              "met_opened": 91,
+              "met_closed": 45,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "all_receipts": {
+              "met_opened": 92,
+              "met_closed": 46,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "isolated": {
+              "met_opened": 18,
+              "met_closed": 6,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "isolated_all_receipts": {
+              "met_opened": 14,
+              "met_closed": 3,
+              "eligible": 210,
+              "attempts": 225
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 125,
+              "met_closed": 65,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 65,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 125,
+              "met_closed": 65,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 66,
+              "eligible": 273,
+              "attempts": 266
+            },
+            "fault_progress": {
+              "met_opened": 117,
+              "met_closed": 56,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "all_receipts": {
+              "met_opened": 117,
+              "met_closed": 56,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "isolated": {
+              "met_opened": 25,
+              "met_closed": 13,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "isolated_all_receipts": {
+              "met_opened": 22,
+              "met_closed": 12,
+              "eligible": 273,
+              "attempts": 263
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 106,
+              "met_closed": 58,
+              "eligible": 215,
+              "attempts": 225
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 60,
+              "eligible": 215,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 106,
+              "met_closed": 58,
+              "eligible": 215,
+              "attempts": 225
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 67,
+              "eligible": 215,
+              "attempts": 222
+            },
+            "fault_progress": {
+              "met_opened": 99,
+              "met_closed": 43,
+              "eligible": 215,
+              "attempts": 225
+            },
+            "all_receipts": {
+              "met_opened": 100,
+              "met_closed": 43,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 8,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 6,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 67,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "uniform": {
+              "met_opened": 120,
+              "met_closed": 65,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 67,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 67,
+              "eligible": 266,
+              "attempts": 271
+            },
+            "fault_progress": {
+              "met_opened": 99,
+              "met_closed": 45,
+              "eligible": 266,
+              "attempts": 272
+            },
+            "all_receipts": {
+              "met_opened": 106,
+              "met_closed": 54,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "isolated": {
+              "met_opened": 18,
+              "met_closed": 9,
+              "eligible": 266,
+              "attempts": 271
+            },
+            "isolated_all_receipts": {
+              "met_opened": 18,
+              "met_closed": 9,
+              "eligible": 266,
+              "attempts": 270
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 95,
+              "met_closed": 55,
+              "eligible": 203,
+              "attempts": 215
+            },
+            "uniform": {
+              "met_opened": 93,
+              "met_closed": 58,
+              "eligible": 203,
+              "attempts": 215
+            },
+            "earliest": {
+              "met_opened": 97,
+              "met_closed": 57,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "on_time_full": {
+              "met_opened": 94,
+              "met_closed": 56,
+              "eligible": 203,
+              "attempts": 218
+            },
+            "fault_progress": {
+              "met_opened": 85,
+              "met_closed": 38,
+              "eligible": 203,
+              "attempts": 218
+            },
+            "all_receipts": {
+              "met_opened": 88,
+              "met_closed": 43,
+              "eligible": 203,
+              "attempts": 218
+            },
+            "isolated": {
+              "met_opened": 23,
+              "met_closed": 19,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "isolated_all_receipts": {
+              "met_opened": 19,
+              "met_closed": 16,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 59,
+              "eligible": 246,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 59,
+              "eligible": 246,
+              "attempts": 250
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 59,
+              "eligible": 246,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 122,
+              "met_closed": 63,
+              "eligible": 246,
+              "attempts": 251
+            },
+            "fault_progress": {
+              "met_opened": 93,
+              "met_closed": 44,
+              "eligible": 246,
+              "attempts": 251
+            },
+            "all_receipts": {
+              "met_opened": 110,
+              "met_closed": 56,
+              "eligible": 246,
+              "attempts": 250
+            },
+            "isolated": {
+              "met_opened": 17,
+              "met_closed": 6,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "isolated_all_receipts": {
+              "met_opened": 18,
+              "met_closed": 6,
+              "eligible": 246,
+              "attempts": 248
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 104,
+              "met_closed": 58,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "uniform": {
+              "met_opened": 104,
+              "met_closed": 58,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "earliest": {
+              "met_opened": 104,
+              "met_closed": 58,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "on_time_full": {
+              "met_opened": 106,
+              "met_closed": 61,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "fault_progress": {
+              "met_opened": 86,
+              "met_closed": 39,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "all_receipts": {
+              "met_opened": 92,
+              "met_closed": 38,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 4,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 6,
+              "eligible": 208,
+              "attempts": 215
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 67,
+              "eligible": 247,
+              "attempts": 259
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 69,
+              "eligible": 247,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 67,
+              "eligible": 247,
+              "attempts": 259
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 70,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "fault_progress": {
+              "met_opened": 82,
+              "met_closed": 43,
+              "eligible": 247,
+              "attempts": 260
+            },
+            "all_receipts": {
+              "met_opened": 91,
+              "met_closed": 50,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "isolated": {
+              "met_opened": 14,
+              "met_closed": 9,
+              "eligible": 247,
+              "attempts": 253
+            },
+            "isolated_all_receipts": {
+              "met_opened": 13,
+              "met_closed": 8,
+              "eligible": 247,
+              "attempts": 249
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 111,
+              "met_closed": 66,
+              "eligible": 259,
+              "attempts": 253
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 66,
+              "eligible": 259,
+              "attempts": 254
+            },
+            "earliest": {
+              "met_opened": 111,
+              "met_closed": 66,
+              "eligible": 259,
+              "attempts": 253
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 73,
+              "eligible": 259,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 98,
+              "met_closed": 54,
+              "eligible": 259,
+              "attempts": 257
+            },
+            "all_receipts": {
+              "met_opened": 116,
+              "met_closed": 59,
+              "eligible": 259,
+              "attempts": 255
+            },
+            "isolated": {
+              "met_opened": 18,
+              "met_closed": 8,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "isolated_all_receipts": {
+              "met_opened": 19,
+              "met_closed": 8,
+              "eligible": 259,
+              "attempts": 252
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 118,
+              "met_closed": 75,
+              "eligible": 243,
+              "attempts": 248
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 70,
+              "eligible": 243,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 118,
+              "met_closed": 75,
+              "eligible": 243,
+              "attempts": 248
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 66,
+              "eligible": 243,
+              "attempts": 253
+            },
+            "fault_progress": {
+              "met_opened": 106,
+              "met_closed": 54,
+              "eligible": 243,
+              "attempts": 255
+            },
+            "all_receipts": {
+              "met_opened": 107,
+              "met_closed": 52,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "isolated": {
+              "met_opened": 25,
+              "met_closed": 16,
+              "eligible": 243,
+              "attempts": 251
+            },
+            "isolated_all_receipts": {
+              "met_opened": 20,
+              "met_closed": 13,
+              "eligible": 243,
+              "attempts": 247
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 61,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 67,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 61,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 61,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "fault_progress": {
+              "met_opened": 84,
+              "met_closed": 47,
+              "eligible": 193,
+              "attempts": 212
+            },
+            "all_receipts": {
+              "met_opened": 107,
+              "met_closed": 60,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "isolated": {
+              "met_opened": 10,
+              "met_closed": 8,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "isolated_all_receipts": {
+              "met_opened": 11,
+              "met_closed": 6,
+              "eligible": 193,
+              "attempts": 207
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 111,
+              "met_closed": 60,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "uniform": {
+              "met_opened": 112,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 111,
+              "met_closed": 60,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "on_time_full": {
+              "met_opened": 106,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 251
+            },
+            "fault_progress": {
+              "met_opened": 98,
+              "met_closed": 52,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "all_receipts": {
+              "met_opened": 107,
+              "met_closed": 51,
+              "eligible": 255,
+              "attempts": 250
+            },
+            "isolated": {
+              "met_opened": 23,
+              "met_closed": 14,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "isolated_all_receipts": {
+              "met_opened": 22,
+              "met_closed": 12,
+              "eligible": 255,
+              "attempts": 249
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 93,
+              "met_closed": 51,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "uniform": {
+              "met_opened": 94,
+              "met_closed": 53,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "earliest": {
+              "met_opened": 93,
+              "met_closed": 51,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "on_time_full": {
+              "met_opened": 94,
+              "met_closed": 56,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "fault_progress": {
+              "met_opened": 78,
+              "met_closed": 40,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "all_receipts": {
+              "met_opened": 90,
+              "met_closed": 42,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "isolated": {
+              "met_opened": 15,
+              "met_closed": 9,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "isolated_all_receipts": {
+              "met_opened": 10,
+              "met_closed": 5,
+              "eligible": 182,
+              "attempts": 202
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 69,
+              "eligible": 255,
+              "attempts": 255
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 74,
+              "eligible": 255,
+              "attempts": 255
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 69,
+              "eligible": 255,
+              "attempts": 255
+            },
+            "on_time_full": {
+              "met_opened": 123,
+              "met_closed": 78,
+              "eligible": 255,
+              "attempts": 259
+            },
+            "fault_progress": {
+              "met_opened": 117,
+              "met_closed": 60,
+              "eligible": 255,
+              "attempts": 257
+            },
+            "all_receipts": {
+              "met_opened": 117,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "isolated": {
+              "met_opened": 26,
+              "met_closed": 14,
+              "eligible": 255,
+              "attempts": 257
+            },
+            "isolated_all_receipts": {
+              "met_opened": 35,
+              "met_closed": 19,
+              "eligible": 255,
+              "attempts": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 710000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 57,
+              "eligible": 229,
+              "attempts": 234
+            },
+            "uniform": {
+              "met_opened": 96,
+              "met_closed": 55,
+              "eligible": 229,
+              "attempts": 234
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 57,
+              "eligible": 229,
+              "attempts": 234
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 59,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 42,
+              "eligible": 229,
+              "attempts": 241
+            },
+            "all_receipts": {
+              "met_opened": 95,
+              "met_closed": 50,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "isolated": {
+              "met_opened": 16,
+              "met_closed": 8,
+              "eligible": 229,
+              "attempts": 239
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 8,
+              "eligible": 229,
+              "attempts": 238
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 85,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 198
+            },
+            "uniform": {
+              "met_opened": 87,
+              "met_closed": 53,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 85,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 198
+            },
+            "on_time_full": {
+              "met_opened": 84,
+              "met_closed": 46,
+              "eligible": 179,
+              "attempts": 203
+            },
+            "fault_progress": {
+              "met_opened": 78,
+              "met_closed": 43,
+              "eligible": 179,
+              "attempts": 202
+            },
+            "all_receipts": {
+              "met_opened": 78,
+              "met_closed": 43,
+              "eligible": 179,
+              "attempts": 199
+            },
+            "isolated": {
+              "met_opened": 15,
+              "met_closed": 8,
+              "eligible": 179,
+              "attempts": 198
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 9,
+              "eligible": 179,
+              "attempts": 196
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 132,
+              "met_closed": 80,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 133,
+              "met_closed": 82,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 130,
+              "met_closed": 79,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 128,
+              "met_closed": 79,
+              "eligible": 251,
+              "attempts": 260
+            },
+            "fault_progress": {
+              "met_opened": 115,
+              "met_closed": 58,
+              "eligible": 251,
+              "attempts": 261
+            },
+            "all_receipts": {
+              "met_opened": 118,
+              "met_closed": 60,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "isolated": {
+              "met_opened": 32,
+              "met_closed": 18,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "isolated_all_receipts": {
+              "met_opened": 25,
+              "met_closed": 13,
+              "eligible": 251,
+              "attempts": 260
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 125,
+              "met_closed": 68,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "uniform": {
+              "met_opened": 124,
+              "met_closed": 68,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 125,
+              "met_closed": 68,
+              "eligible": 263,
+              "attempts": 269
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 77,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "fault_progress": {
+              "met_opened": 115,
+              "met_closed": 61,
+              "eligible": 263,
+              "attempts": 272
+            },
+            "all_receipts": {
+              "met_opened": 121,
+              "met_closed": 65,
+              "eligible": 263,
+              "attempts": 265
+            },
+            "isolated": {
+              "met_opened": 22,
+              "met_closed": 11,
+              "eligible": 263,
+              "attempts": 267
+            },
+            "isolated_all_receipts": {
+              "met_opened": 25,
+              "met_closed": 14,
+              "eligible": 263,
+              "attempts": 267
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 125,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 266
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 73,
+              "eligible": 250,
+              "attempts": 266
+            },
+            "earliest": {
+              "met_opened": 125,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 266
+            },
+            "on_time_full": {
+              "met_opened": 128,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "fault_progress": {
+              "met_opened": 112,
+              "met_closed": 59,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "all_receipts": {
+              "met_opened": 115,
+              "met_closed": 61,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "isolated": {
+              "met_opened": 24,
+              "met_closed": 16,
+              "eligible": 250,
+              "attempts": 263
+            },
+            "isolated_all_receipts": {
+              "met_opened": 25,
+              "met_closed": 15,
+              "eligible": 250,
+              "attempts": 262
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 127,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "uniform": {
+              "met_opened": 131,
+              "met_closed": 79,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "earliest": {
+              "met_opened": 127,
+              "met_closed": 77,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "on_time_full": {
+              "met_opened": 130,
+              "met_closed": 90,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "fault_progress": {
+              "met_opened": 112,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "all_receipts": {
+              "met_opened": 113,
+              "met_closed": 70,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "isolated": {
+              "met_opened": 24,
+              "met_closed": 13,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "isolated_all_receipts": {
+              "met_opened": 22,
+              "met_closed": 12,
+              "eligible": 250,
+              "attempts": 259
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 128,
+              "met_closed": 75,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 134,
+              "met_closed": 83,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 128,
+              "met_closed": 75,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 126,
+              "met_closed": 81,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "fault_progress": {
+              "met_opened": 111,
+              "met_closed": 65,
+              "eligible": 254,
+              "attempts": 270
+            },
+            "all_receipts": {
+              "met_opened": 122,
+              "met_closed": 68,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "isolated": {
+              "met_opened": 15,
+              "met_closed": 9,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "isolated_all_receipts": {
+              "met_opened": 17,
+              "met_closed": 11,
+              "eligible": 254,
+              "attempts": 264
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "on_time_full": {
+              "met_opened": 104,
+              "met_closed": 62,
+              "eligible": 223,
+              "attempts": 241
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 40,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "all_receipts": {
+              "met_opened": 93,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "isolated": {
+              "met_opened": 10,
+              "met_closed": 7,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "isolated_all_receipts": {
+              "met_opened": 9,
+              "met_closed": 6,
+              "eligible": 223,
+              "attempts": 239
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 89,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 222
+            },
+            "uniform": {
+              "met_opened": 84,
+              "met_closed": 43,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "earliest": {
+              "met_opened": 89,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 222
+            },
+            "on_time_full": {
+              "met_opened": 83,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "fault_progress": {
+              "met_opened": 75,
+              "met_closed": 35,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "all_receipts": {
+              "met_opened": 81,
+              "met_closed": 32,
+              "eligible": 223,
+              "attempts": 222
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 7,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "isolated_all_receipts": {
+              "met_opened": 12,
+              "met_closed": 8,
+              "eligible": 223,
+              "attempts": 217
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 51,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 51,
+              "eligible": 233,
+              "attempts": 246
+            },
+            "earliest": {
+              "met_opened": 97,
+              "met_closed": 51,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 62,
+              "eligible": 233,
+              "attempts": 247
+            },
+            "fault_progress": {
+              "met_opened": 85,
+              "met_closed": 38,
+              "eligible": 233,
+              "attempts": 248
+            },
+            "all_receipts": {
+              "met_opened": 96,
+              "met_closed": 46,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "isolated": {
+              "met_opened": 15,
+              "met_closed": 8,
+              "eligible": 233,
+              "attempts": 246
+            },
+            "isolated_all_receipts": {
+              "met_opened": 11,
+              "met_closed": 8,
+              "eligible": 233,
+              "attempts": 247
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 104,
+              "met_closed": 53,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 52,
+              "eligible": 211,
+              "attempts": 232
+            },
+            "earliest": {
+              "met_opened": 104,
+              "met_closed": 53,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 52,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "fault_progress": {
+              "met_opened": 85,
+              "met_closed": 38,
+              "eligible": 211,
+              "attempts": 235
+            },
+            "all_receipts": {
+              "met_opened": 87,
+              "met_closed": 42,
+              "eligible": 211,
+              "attempts": 234
+            },
+            "isolated": {
+              "met_opened": 5,
+              "met_closed": 3,
+              "eligible": 211,
+              "attempts": 232
+            },
+            "isolated_all_receipts": {
+              "met_opened": 8,
+              "met_closed": 4,
+              "eligible": 211,
+              "attempts": 229
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 57,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 58,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 57,
+              "eligible": 241,
+              "attempts": 246
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 59,
+              "eligible": 241,
+              "attempts": 245
+            },
+            "fault_progress": {
+              "met_opened": 94,
+              "met_closed": 39,
+              "eligible": 241,
+              "attempts": 250
+            },
+            "all_receipts": {
+              "met_opened": 109,
+              "met_closed": 46,
+              "eligible": 241,
+              "attempts": 247
+            },
+            "isolated": {
+              "met_opened": 27,
+              "met_closed": 15,
+              "eligible": 241,
+              "attempts": 247
+            },
+            "isolated_all_receipts": {
+              "met_opened": 30,
+              "met_closed": 15,
+              "eligible": 241,
+              "attempts": 248
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 61,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 61,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "earliest": {
+              "met_opened": 101,
+              "met_closed": 61,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "on_time_full": {
+              "met_opened": 94,
+              "met_closed": 60,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "fault_progress": {
+              "met_opened": 82,
+              "met_closed": 41,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "all_receipts": {
+              "met_opened": 93,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "isolated": {
+              "met_opened": 5,
+              "met_closed": 3,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "isolated_all_receipts": {
+              "met_opened": 5,
+              "met_closed": 3,
+              "eligible": 223,
+              "attempts": 238
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 129,
+              "met_closed": 84,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 132,
+              "met_closed": 87,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 129,
+              "met_closed": 84,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 84,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "fault_progress": {
+              "met_opened": 106,
+              "met_closed": 57,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "all_receipts": {
+              "met_opened": 117,
+              "met_closed": 65,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "isolated": {
+              "met_opened": 25,
+              "met_closed": 15,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "isolated_all_receipts": {
+              "met_opened": 26,
+              "met_closed": 16,
+              "eligible": 254,
+              "attempts": 263
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 104,
+              "met_closed": 56,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 106,
+              "met_closed": 58,
+              "eligible": 253,
+              "attempts": 259
+            },
+            "earliest": {
+              "met_opened": 104,
+              "met_closed": 56,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 68,
+              "eligible": 253,
+              "attempts": 260
+            },
+            "fault_progress": {
+              "met_opened": 96,
+              "met_closed": 46,
+              "eligible": 253,
+              "attempts": 260
+            },
+            "all_receipts": {
+              "met_opened": 101,
+              "met_closed": 54,
+              "eligible": 253,
+              "attempts": 255
+            },
+            "isolated": {
+              "met_opened": 11,
+              "met_closed": 4,
+              "eligible": 253,
+              "attempts": 259
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 6,
+              "eligible": 253,
+              "attempts": 256
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 96,
+              "met_closed": 56,
+              "eligible": 195,
+              "attempts": 208
+            },
+            "uniform": {
+              "met_opened": 95,
+              "met_closed": 56,
+              "eligible": 195,
+              "attempts": 208
+            },
+            "earliest": {
+              "met_opened": 96,
+              "met_closed": 56,
+              "eligible": 195,
+              "attempts": 208
+            },
+            "on_time_full": {
+              "met_opened": 100,
+              "met_closed": 59,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "fault_progress": {
+              "met_opened": 87,
+              "met_closed": 42,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "all_receipts": {
+              "met_opened": 91,
+              "met_closed": 47,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "isolated": {
+              "met_opened": 7,
+              "met_closed": 4,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "isolated_all_receipts": {
+              "met_opened": 10,
+              "met_closed": 6,
+              "eligible": 195,
+              "attempts": 212
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 68,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 69,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 120,
+              "met_closed": 68,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 78,
+              "eligible": 248,
+              "attempts": 266
+            },
+            "fault_progress": {
+              "met_opened": 99,
+              "met_closed": 53,
+              "eligible": 248,
+              "attempts": 267
+            },
+            "all_receipts": {
+              "met_opened": 111,
+              "met_closed": 60,
+              "eligible": 248,
+              "attempts": 263
+            },
+            "isolated": {
+              "met_opened": 22,
+              "met_closed": 12,
+              "eligible": 248,
+              "attempts": 263
+            },
+            "isolated_all_receipts": {
+              "met_opened": 20,
+              "met_closed": 11,
+              "eligible": 248,
+              "attempts": 265
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 104,
+              "met_closed": 55,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 54,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "earliest": {
+              "met_opened": 104,
+              "met_closed": 55,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 63,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "fault_progress": {
+              "met_opened": 91,
+              "met_closed": 42,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "all_receipts": {
+              "met_opened": 92,
+              "met_closed": 39,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "isolated": {
+              "met_opened": 14,
+              "met_closed": 7,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "isolated_all_receipts": {
+              "met_opened": 12,
+              "met_closed": 2,
+              "eligible": 210,
+              "attempts": 226
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 137,
+              "met_closed": 81,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "uniform": {
+              "met_opened": 137,
+              "met_closed": 83,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 137,
+              "met_closed": 81,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "on_time_full": {
+              "met_opened": 140,
+              "met_closed": 84,
+              "eligible": 273,
+              "attempts": 265
+            },
+            "fault_progress": {
+              "met_opened": 109,
+              "met_closed": 52,
+              "eligible": 273,
+              "attempts": 266
+            },
+            "all_receipts": {
+              "met_opened": 120,
+              "met_closed": 65,
+              "eligible": 273,
+              "attempts": 265
+            },
+            "isolated": {
+              "met_opened": 28,
+              "met_closed": 15,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "isolated_all_receipts": {
+              "met_opened": 27,
+              "met_closed": 16,
+              "eligible": 273,
+              "attempts": 266
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 51,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 52,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 51,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 105,
+              "met_closed": 54,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "fault_progress": {
+              "met_opened": 93,
+              "met_closed": 41,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "all_receipts": {
+              "met_opened": 110,
+              "met_closed": 44,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 4,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "isolated_all_receipts": {
+              "met_opened": 10,
+              "met_closed": 6,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 64,
+              "eligible": 266,
+              "attempts": 266
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 64,
+              "eligible": 266,
+              "attempts": 266
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 64,
+              "eligible": 266,
+              "attempts": 266
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 72,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "fault_progress": {
+              "met_opened": 101,
+              "met_closed": 53,
+              "eligible": 266,
+              "attempts": 271
+            },
+            "all_receipts": {
+              "met_opened": 112,
+              "met_closed": 62,
+              "eligible": 266,
+              "attempts": 261
+            },
+            "isolated": {
+              "met_opened": 10,
+              "met_closed": 4,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "isolated_all_receipts": {
+              "met_opened": 11,
+              "met_closed": 5,
+              "eligible": 266,
+              "attempts": 268
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 46,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "uniform": {
+              "met_opened": 100,
+              "met_closed": 49,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "earliest": {
+              "met_opened": 97,
+              "met_closed": 46,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 50,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "fault_progress": {
+              "met_opened": 84,
+              "met_closed": 35,
+              "eligible": 203,
+              "attempts": 218
+            },
+            "all_receipts": {
+              "met_opened": 90,
+              "met_closed": 35,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "isolated": {
+              "met_opened": 21,
+              "met_closed": 12,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "isolated_all_receipts": {
+              "met_opened": 18,
+              "met_closed": 7,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 66,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "uniform": {
+              "met_opened": 107,
+              "met_closed": 66,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 66,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "on_time_full": {
+              "met_opened": 104,
+              "met_closed": 67,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "fault_progress": {
+              "met_opened": 90,
+              "met_closed": 43,
+              "eligible": 246,
+              "attempts": 251
+            },
+            "all_receipts": {
+              "met_opened": 99,
+              "met_closed": 47,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "isolated": {
+              "met_opened": 21,
+              "met_closed": 10,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "isolated_all_receipts": {
+              "met_opened": 19,
+              "met_closed": 10,
+              "eligible": 246,
+              "attempts": 247
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 70,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 70,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "earliest": {
+              "met_opened": 101,
+              "met_closed": 70,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "on_time_full": {
+              "met_opened": 89,
+              "met_closed": 63,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 46,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "all_receipts": {
+              "met_opened": 84,
+              "met_closed": 47,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "isolated": {
+              "met_opened": 8,
+              "met_closed": 4,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "isolated_all_receipts": {
+              "met_opened": 9,
+              "met_closed": 5,
+              "eligible": 208,
+              "attempts": 215
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 69,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 72,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 69,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 120,
+              "met_closed": 73,
+              "eligible": 247,
+              "attempts": 258
+            },
+            "fault_progress": {
+              "met_opened": 92,
+              "met_closed": 49,
+              "eligible": 247,
+              "attempts": 259
+            },
+            "all_receipts": {
+              "met_opened": 109,
+              "met_closed": 62,
+              "eligible": 247,
+              "attempts": 255
+            },
+            "isolated": {
+              "met_opened": 14,
+              "met_closed": 8,
+              "eligible": 247,
+              "attempts": 254
+            },
+            "isolated_all_receipts": {
+              "met_opened": 11,
+              "met_closed": 7,
+              "eligible": 247,
+              "attempts": 249
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 72,
+              "eligible": 259,
+              "attempts": 248
+            },
+            "uniform": {
+              "met_opened": 119,
+              "met_closed": 72,
+              "eligible": 259,
+              "attempts": 248
+            },
+            "earliest": {
+              "met_opened": 120,
+              "met_closed": 72,
+              "eligible": 259,
+              "attempts": 248
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 71,
+              "eligible": 259,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 102,
+              "met_closed": 50,
+              "eligible": 259,
+              "attempts": 253
+            },
+            "all_receipts": {
+              "met_opened": 107,
+              "met_closed": 61,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "isolated": {
+              "met_opened": 26,
+              "met_closed": 16,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "isolated_all_receipts": {
+              "met_opened": 26,
+              "met_closed": 13,
+              "eligible": 259,
+              "attempts": 254
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 65,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 66,
+              "eligible": 243,
+              "attempts": 251
+            },
+            "earliest": {
+              "met_opened": 116,
+              "met_closed": 65,
+              "eligible": 243,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 65,
+              "eligible": 243,
+              "attempts": 254
+            },
+            "fault_progress": {
+              "met_opened": 114,
+              "met_closed": 63,
+              "eligible": 243,
+              "attempts": 254
+            },
+            "all_receipts": {
+              "met_opened": 103,
+              "met_closed": 52,
+              "eligible": 243,
+              "attempts": 248
+            },
+            "isolated": {
+              "met_opened": 21,
+              "met_closed": 15,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "isolated_all_receipts": {
+              "met_opened": 19,
+              "met_closed": 12,
+              "eligible": 243,
+              "attempts": 251
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 70,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 70,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 70,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 69,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "fault_progress": {
+              "met_opened": 75,
+              "met_closed": 52,
+              "eligible": 193,
+              "attempts": 212
+            },
+            "all_receipts": {
+              "met_opened": 84,
+              "met_closed": 62,
+              "eligible": 193,
+              "attempts": 213
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 12,
+              "eligible": 193,
+              "attempts": 213
+            },
+            "isolated_all_receipts": {
+              "met_opened": 14,
+              "met_closed": 13,
+              "eligible": 193,
+              "attempts": 209
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 66,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 65,
+              "eligible": 255,
+              "attempts": 250
+            },
+            "earliest": {
+              "met_opened": 106,
+              "met_closed": 63,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 251
+            },
+            "fault_progress": {
+              "met_opened": 93,
+              "met_closed": 53,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "all_receipts": {
+              "met_opened": 93,
+              "met_closed": 50,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "isolated": {
+              "met_opened": 18,
+              "met_closed": 10,
+              "eligible": 255,
+              "attempts": 249
+            },
+            "isolated_all_receipts": {
+              "met_opened": 20,
+              "met_closed": 9,
+              "eligible": 255,
+              "attempts": 251
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 55,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "uniform": {
+              "met_opened": 85,
+              "met_closed": 54,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 88,
+              "met_closed": 55,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "on_time_full": {
+              "met_opened": 83,
+              "met_closed": 54,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "fault_progress": {
+              "met_opened": 79,
+              "met_closed": 37,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "all_receipts": {
+              "met_opened": 83,
+              "met_closed": 44,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "isolated": {
+              "met_opened": 18,
+              "met_closed": 10,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "isolated_all_receipts": {
+              "met_opened": 17,
+              "met_closed": 8,
+              "eligible": 182,
+              "attempts": 202
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 73,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 81,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 73,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 129,
+              "met_closed": 80,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 103,
+              "met_closed": 57,
+              "eligible": 255,
+              "attempts": 259
+            },
+            "all_receipts": {
+              "met_opened": 116,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 257
+            },
+            "isolated": {
+              "met_opened": 29,
+              "met_closed": 20,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "isolated_all_receipts": {
+              "met_opened": 22,
+              "met_closed": 11,
+              "eligible": 255,
+              "attempts": 258
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 720000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 63,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 65,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 63,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 54,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "fault_progress": {
+              "met_opened": 88,
+              "met_closed": 41,
+              "eligible": 229,
+              "attempts": 241
+            },
+            "all_receipts": {
+              "met_opened": 92,
+              "met_closed": 43,
+              "eligible": 229,
+              "attempts": 237
+            },
+            "isolated": {
+              "met_opened": 20,
+              "met_closed": 10,
+              "eligible": 229,
+              "attempts": 239
+            },
+            "isolated_all_receipts": {
+              "met_opened": 18,
+              "met_closed": 9,
+              "eligible": 229,
+              "attempts": 239
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 96,
+              "met_closed": 56,
+              "eligible": 179,
+              "attempts": 202
+            },
+            "uniform": {
+              "met_opened": 89,
+              "met_closed": 55,
+              "eligible": 179,
+              "attempts": 202
+            },
+            "earliest": {
+              "met_opened": 96,
+              "met_closed": 56,
+              "eligible": 179,
+              "attempts": 202
+            },
+            "on_time_full": {
+              "met_opened": 79,
+              "met_closed": 50,
+              "eligible": 179,
+              "attempts": 203
+            },
+            "fault_progress": {
+              "met_opened": 80,
+              "met_closed": 46,
+              "eligible": 179,
+              "attempts": 205
+            },
+            "all_receipts": {
+              "met_opened": 86,
+              "met_closed": 51,
+              "eligible": 179,
+              "attempts": 199
+            },
+            "isolated": {
+              "met_opened": 20,
+              "met_closed": 14,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "isolated_all_receipts": {
+              "met_opened": 19,
+              "met_closed": 14,
+              "eligible": 179,
+              "attempts": 199
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 69,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 122,
+              "met_closed": 72,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 68,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 73,
+              "eligible": 251,
+              "attempts": 261
+            },
+            "fault_progress": {
+              "met_opened": 108,
+              "met_closed": 47,
+              "eligible": 251,
+              "attempts": 261
+            },
+            "all_receipts": {
+              "met_opened": 126,
+              "met_closed": 62,
+              "eligible": 251,
+              "attempts": 257
+            },
+            "isolated": {
+              "met_opened": 26,
+              "met_closed": 17,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "isolated_all_receipts": {
+              "met_opened": 29,
+              "met_closed": 18,
+              "eligible": 251,
+              "attempts": 259
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 66,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "uniform": {
+              "met_opened": 116,
+              "met_closed": 65,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 66,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "fault_progress": {
+              "met_opened": 103,
+              "met_closed": 53,
+              "eligible": 263,
+              "attempts": 274
+            },
+            "all_receipts": {
+              "met_opened": 108,
+              "met_closed": 54,
+              "eligible": 263,
+              "attempts": 266
+            },
+            "isolated": {
+              "met_opened": 24,
+              "met_closed": 12,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "isolated_all_receipts": {
+              "met_opened": 28,
+              "met_closed": 14,
+              "eligible": 263,
+              "attempts": 272
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 122,
+              "met_closed": 67,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 70,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 122,
+              "met_closed": 67,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 129,
+              "met_closed": 75,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "fault_progress": {
+              "met_opened": 106,
+              "met_closed": 57,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "all_receipts": {
+              "met_opened": 111,
+              "met_closed": 63,
+              "eligible": 250,
+              "attempts": 266
+            },
+            "isolated": {
+              "met_opened": 24,
+              "met_closed": 13,
+              "eligible": 250,
+              "attempts": 262
+            },
+            "isolated_all_receipts": {
+              "met_opened": 20,
+              "met_closed": 10,
+              "eligible": 250,
+              "attempts": 263
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 122,
+              "met_closed": 71,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 78,
+              "eligible": 250,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 122,
+              "met_closed": 71,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 72,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "fault_progress": {
+              "met_opened": 105,
+              "met_closed": 50,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "all_receipts": {
+              "met_opened": 110,
+              "met_closed": 58,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "isolated": {
+              "met_opened": 19,
+              "met_closed": 11,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "isolated_all_receipts": {
+              "met_opened": 23,
+              "met_closed": 13,
+              "eligible": 250,
+              "attempts": 258
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 115,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 114,
+              "met_closed": 73,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 118,
+              "met_closed": 75,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "fault_progress": {
+              "met_opened": 104,
+              "met_closed": 56,
+              "eligible": 254,
+              "attempts": 268
+            },
+            "all_receipts": {
+              "met_opened": 115,
+              "met_closed": 61,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "isolated": {
+              "met_opened": 15,
+              "met_closed": 8,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "isolated_all_receipts": {
+              "met_opened": 16,
+              "met_closed": 8,
+              "eligible": 254,
+              "attempts": 263
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 234
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 58,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 234
+            },
+            "on_time_full": {
+              "met_opened": 91,
+              "met_closed": 52,
+              "eligible": 223,
+              "attempts": 242
+            },
+            "fault_progress": {
+              "met_opened": 87,
+              "met_closed": 40,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "all_receipts": {
+              "met_opened": 92,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "isolated": {
+              "met_opened": 14,
+              "met_closed": 8,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 8,
+              "eligible": 223,
+              "attempts": 238
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 65,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 111,
+              "met_closed": 69,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 65,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 102,
+              "met_closed": 60,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "fault_progress": {
+              "met_opened": 91,
+              "met_closed": 49,
+              "eligible": 223,
+              "attempts": 227
+            },
+            "all_receipts": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "isolated": {
+              "met_opened": 17,
+              "met_closed": 12,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 7,
+              "eligible": 223,
+              "attempts": 226
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 57,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 58,
+              "eligible": 233,
+              "attempts": 246
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 57,
+              "eligible": 233,
+              "attempts": 245
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 60,
+              "eligible": 233,
+              "attempts": 249
+            },
+            "fault_progress": {
+              "met_opened": 85,
+              "met_closed": 44,
+              "eligible": 233,
+              "attempts": 246
+            },
+            "all_receipts": {
+              "met_opened": 104,
+              "met_closed": 54,
+              "eligible": 233,
+              "attempts": 242
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 4,
+              "eligible": 233,
+              "attempts": 243
+            },
+            "isolated_all_receipts": {
+              "met_opened": 10,
+              "met_closed": 2,
+              "eligible": 233,
+              "attempts": 241
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 95,
+              "met_closed": 54,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "uniform": {
+              "met_opened": 97,
+              "met_closed": 57,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "earliest": {
+              "met_opened": 95,
+              "met_closed": 54,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "on_time_full": {
+              "met_opened": 91,
+              "met_closed": 52,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 45,
+              "eligible": 211,
+              "attempts": 235
+            },
+            "all_receipts": {
+              "met_opened": 90,
+              "met_closed": 45,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "isolated": {
+              "met_opened": 8,
+              "met_closed": 4,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "isolated_all_receipts": {
+              "met_opened": 9,
+              "met_closed": 4,
+              "eligible": 211,
+              "attempts": 229
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 62,
+              "eligible": 241,
+              "attempts": 242
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 60,
+              "eligible": 241,
+              "attempts": 242
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 62,
+              "eligible": 241,
+              "attempts": 242
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 66,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "fault_progress": {
+              "met_opened": 85,
+              "met_closed": 46,
+              "eligible": 241,
+              "attempts": 250
+            },
+            "all_receipts": {
+              "met_opened": 102,
+              "met_closed": 50,
+              "eligible": 241,
+              "attempts": 249
+            },
+            "isolated": {
+              "met_opened": 26,
+              "met_closed": 13,
+              "eligible": 241,
+              "attempts": 249
+            },
+            "isolated_all_receipts": {
+              "met_opened": 27,
+              "met_closed": 11,
+              "eligible": 241,
+              "attempts": 249
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 56,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "uniform": {
+              "met_opened": 108,
+              "met_closed": 56,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 56,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "on_time_full": {
+              "met_opened": 108,
+              "met_closed": 58,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "fault_progress": {
+              "met_opened": 82,
+              "met_closed": 35,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "all_receipts": {
+              "met_opened": 97,
+              "met_closed": 36,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "isolated": {
+              "met_opened": 4,
+              "met_closed": 3,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "isolated_all_receipts": {
+              "met_opened": 4,
+              "met_closed": 3,
+              "eligible": 223,
+              "attempts": 238
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 140,
+              "met_closed": 81,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "uniform": {
+              "met_opened": 143,
+              "met_closed": 85,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "earliest": {
+              "met_opened": 140,
+              "met_closed": 81,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 72,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "fault_progress": {
+              "met_opened": 113,
+              "met_closed": 55,
+              "eligible": 254,
+              "attempts": 269
+            },
+            "all_receipts": {
+              "met_opened": 126,
+              "met_closed": 69,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "isolated": {
+              "met_opened": 30,
+              "met_closed": 18,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "isolated_all_receipts": {
+              "met_opened": 34,
+              "met_closed": 22,
+              "eligible": 254,
+              "attempts": 268
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 64,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 64,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 64,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "on_time_full": {
+              "met_opened": 119,
+              "met_closed": 70,
+              "eligible": 253,
+              "attempts": 260
+            },
+            "fault_progress": {
+              "met_opened": 100,
+              "met_closed": 45,
+              "eligible": 253,
+              "attempts": 260
+            },
+            "all_receipts": {
+              "met_opened": 111,
+              "met_closed": 56,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "isolated": {
+              "met_opened": 8,
+              "met_closed": 1,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "isolated_all_receipts": {
+              "met_opened": 7,
+              "met_closed": 2,
+              "eligible": 253,
+              "attempts": 259
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 51,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 51,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 51,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "on_time_full": {
+              "met_opened": 101,
+              "met_closed": 65,
+              "eligible": 195,
+              "attempts": 210
+            },
+            "fault_progress": {
+              "met_opened": 84,
+              "met_closed": 42,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "all_receipts": {
+              "met_opened": 89,
+              "met_closed": 41,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 8,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "isolated_all_receipts": {
+              "met_opened": 12,
+              "met_closed": 9,
+              "eligible": 195,
+              "attempts": 213
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 96,
+              "met_closed": 54,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "uniform": {
+              "met_opened": 90,
+              "met_closed": 54,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "earliest": {
+              "met_opened": 96,
+              "met_closed": 54,
+              "eligible": 248,
+              "attempts": 262
+            },
+            "on_time_full": {
+              "met_opened": 107,
+              "met_closed": 65,
+              "eligible": 248,
+              "attempts": 266
+            },
+            "fault_progress": {
+              "met_opened": 85,
+              "met_closed": 41,
+              "eligible": 248,
+              "attempts": 266
+            },
+            "all_receipts": {
+              "met_opened": 90,
+              "met_closed": 37,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 5,
+              "eligible": 248,
+              "attempts": 260
+            },
+            "isolated_all_receipts": {
+              "met_opened": 13,
+              "met_closed": 5,
+              "eligible": 248,
+              "attempts": 257
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 58,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "on_time_full": {
+              "met_opened": 104,
+              "met_closed": 56,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "fault_progress": {
+              "met_opened": 88,
+              "met_closed": 43,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "all_receipts": {
+              "met_opened": 92,
+              "met_closed": 43,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "isolated": {
+              "met_opened": 15,
+              "met_closed": 8,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "isolated_all_receipts": {
+              "met_opened": 16,
+              "met_closed": 8,
+              "eligible": 210,
+              "attempts": 227
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 112,
+              "met_closed": 67,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "uniform": {
+              "met_opened": 112,
+              "met_closed": 71,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 67,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 72,
+              "eligible": 273,
+              "attempts": 266
+            },
+            "fault_progress": {
+              "met_opened": 103,
+              "met_closed": 51,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "all_receipts": {
+              "met_opened": 105,
+              "met_closed": 55,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "isolated": {
+              "met_opened": 20,
+              "met_closed": 14,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "isolated_all_receipts": {
+              "met_opened": 20,
+              "met_closed": 14,
+              "eligible": 273,
+              "attempts": 264
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 66,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 69,
+              "eligible": 215,
+              "attempts": 222
+            },
+            "earliest": {
+              "met_opened": 120,
+              "met_closed": 66,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "on_time_full": {
+              "met_opened": 122,
+              "met_closed": 75,
+              "eligible": 215,
+              "attempts": 222
+            },
+            "fault_progress": {
+              "met_opened": 100,
+              "met_closed": 41,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "all_receipts": {
+              "met_opened": 109,
+              "met_closed": 51,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "isolated": {
+              "met_opened": 19,
+              "met_closed": 11,
+              "eligible": 215,
+              "attempts": 221
+            },
+            "isolated_all_receipts": {
+              "met_opened": 16,
+              "met_closed": 8,
+              "eligible": 215,
+              "attempts": 222
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 76,
+              "eligible": 266,
+              "attempts": 267
+            },
+            "uniform": {
+              "met_opened": 124,
+              "met_closed": 76,
+              "eligible": 266,
+              "attempts": 267
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 76,
+              "eligible": 266,
+              "attempts": 267
+            },
+            "on_time_full": {
+              "met_opened": 126,
+              "met_closed": 82,
+              "eligible": 266,
+              "attempts": 270
+            },
+            "fault_progress": {
+              "met_opened": 109,
+              "met_closed": 59,
+              "eligible": 266,
+              "attempts": 271
+            },
+            "all_receipts": {
+              "met_opened": 113,
+              "met_closed": 61,
+              "eligible": 266,
+              "attempts": 265
+            },
+            "isolated": {
+              "met_opened": 23,
+              "met_closed": 15,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "isolated_all_receipts": {
+              "met_opened": 22,
+              "met_closed": 12,
+              "eligible": 266,
+              "attempts": 268
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 106,
+              "met_closed": 63,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "uniform": {
+              "met_opened": 105,
+              "met_closed": 61,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "earliest": {
+              "met_opened": 106,
+              "met_closed": 63,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "on_time_full": {
+              "met_opened": 103,
+              "met_closed": 59,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "fault_progress": {
+              "met_opened": 87,
+              "met_closed": 39,
+              "eligible": 203,
+              "attempts": 218
+            },
+            "all_receipts": {
+              "met_opened": 103,
+              "met_closed": 47,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "isolated": {
+              "met_opened": 22,
+              "met_closed": 17,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "isolated_all_receipts": {
+              "met_opened": 19,
+              "met_closed": 13,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 63,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 63,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 118,
+              "met_closed": 63,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 59,
+              "eligible": 246,
+              "attempts": 249
+            },
+            "fault_progress": {
+              "met_opened": 95,
+              "met_closed": 39,
+              "eligible": 246,
+              "attempts": 251
+            },
+            "all_receipts": {
+              "met_opened": 102,
+              "met_closed": 46,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "isolated": {
+              "met_opened": 14,
+              "met_closed": 5,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 6,
+              "eligible": 246,
+              "attempts": 247
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 90,
+              "met_closed": 53,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "uniform": {
+              "met_opened": 90,
+              "met_closed": 53,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "earliest": {
+              "met_opened": 90,
+              "met_closed": 53,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "on_time_full": {
+              "met_opened": 86,
+              "met_closed": 48,
+              "eligible": 208,
+              "attempts": 214
+            },
+            "fault_progress": {
+              "met_opened": 84,
+              "met_closed": 42,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "all_receipts": {
+              "met_opened": 90,
+              "met_closed": 40,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "isolated": {
+              "met_opened": 5,
+              "met_closed": 2,
+              "eligible": 208,
+              "attempts": 212
+            },
+            "isolated_all_receipts": {
+              "met_opened": 6,
+              "met_closed": 4,
+              "eligible": 208,
+              "attempts": 215
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 110,
+              "met_closed": 70,
+              "eligible": 247,
+              "attempts": 258
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 69,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 110,
+              "met_closed": 70,
+              "eligible": 247,
+              "attempts": 258
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 70,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "fault_progress": {
+              "met_opened": 86,
+              "met_closed": 55,
+              "eligible": 247,
+              "attempts": 260
+            },
+            "all_receipts": {
+              "met_opened": 97,
+              "met_closed": 61,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "isolated": {
+              "met_opened": 20,
+              "met_closed": 16,
+              "eligible": 247,
+              "attempts": 255
+            },
+            "isolated_all_receipts": {
+              "met_opened": 22,
+              "met_closed": 16,
+              "eligible": 247,
+              "attempts": 255
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 69,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "uniform": {
+              "met_opened": 121,
+              "met_closed": 69,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 69,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "on_time_full": {
+              "met_opened": 127,
+              "met_closed": 78,
+              "eligible": 259,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 104,
+              "met_closed": 50,
+              "eligible": 259,
+              "attempts": 254
+            },
+            "all_receipts": {
+              "met_opened": 117,
+              "met_closed": 66,
+              "eligible": 259,
+              "attempts": 250
+            },
+            "isolated": {
+              "met_opened": 25,
+              "met_closed": 12,
+              "eligible": 259,
+              "attempts": 255
+            },
+            "isolated_all_receipts": {
+              "met_opened": 26,
+              "met_closed": 9,
+              "eligible": 259,
+              "attempts": 255
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 78,
+              "eligible": 243,
+              "attempts": 248
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 79,
+              "eligible": 243,
+              "attempts": 249
+            },
+            "earliest": {
+              "met_opened": 117,
+              "met_closed": 78,
+              "eligible": 243,
+              "attempts": 248
+            },
+            "on_time_full": {
+              "met_opened": 118,
+              "met_closed": 78,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "fault_progress": {
+              "met_opened": 105,
+              "met_closed": 58,
+              "eligible": 243,
+              "attempts": 254
+            },
+            "all_receipts": {
+              "met_opened": 118,
+              "met_closed": 73,
+              "eligible": 243,
+              "attempts": 248
+            },
+            "isolated": {
+              "met_opened": 21,
+              "met_closed": 16,
+              "eligible": 243,
+              "attempts": 254
+            },
+            "isolated_all_receipts": {
+              "met_opened": 19,
+              "met_closed": 15,
+              "eligible": 243,
+              "attempts": 255
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 91,
+              "met_closed": 59,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "uniform": {
+              "met_opened": 93,
+              "met_closed": 58,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "earliest": {
+              "met_opened": 91,
+              "met_closed": 59,
+              "eligible": 193,
+              "attempts": 209
+            },
+            "on_time_full": {
+              "met_opened": 83,
+              "met_closed": 55,
+              "eligible": 193,
+              "attempts": 206
+            },
+            "fault_progress": {
+              "met_opened": 78,
+              "met_closed": 40,
+              "eligible": 193,
+              "attempts": 213
+            },
+            "all_receipts": {
+              "met_opened": 86,
+              "met_closed": 43,
+              "eligible": 193,
+              "attempts": 213
+            },
+            "isolated": {
+              "met_opened": 11,
+              "met_closed": 6,
+              "eligible": 193,
+              "attempts": 207
+            },
+            "isolated_all_receipts": {
+              "met_opened": 11,
+              "met_closed": 5,
+              "eligible": 193,
+              "attempts": 208
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 117,
+              "met_closed": 69,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "uniform": {
+              "met_opened": 115,
+              "met_closed": 67,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "earliest": {
+              "met_opened": 115,
+              "met_closed": 68,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "on_time_full": {
+              "met_opened": 111,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "fault_progress": {
+              "met_opened": 102,
+              "met_closed": 49,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "all_receipts": {
+              "met_opened": 115,
+              "met_closed": 61,
+              "eligible": 255,
+              "attempts": 251
+            },
+            "isolated": {
+              "met_opened": 20,
+              "met_closed": 12,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "isolated_all_receipts": {
+              "met_opened": 24,
+              "met_closed": 14,
+              "eligible": 255,
+              "attempts": 248
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 78,
+              "met_closed": 43,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "uniform": {
+              "met_opened": 77,
+              "met_closed": 43,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "earliest": {
+              "met_opened": 78,
+              "met_closed": 43,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "on_time_full": {
+              "met_opened": 76,
+              "met_closed": 45,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "fault_progress": {
+              "met_opened": 61,
+              "met_closed": 29,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "all_receipts": {
+              "met_opened": 72,
+              "met_closed": 39,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "isolated": {
+              "met_opened": 8,
+              "met_closed": 4,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "isolated_all_receipts": {
+              "met_opened": 7,
+              "met_closed": 4,
+              "eligible": 182,
+              "attempts": 202
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 123,
+              "met_closed": 78,
+              "eligible": 255,
+              "attempts": 255
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 78,
+              "eligible": 255,
+              "attempts": 255
+            },
+            "earliest": {
+              "met_opened": 123,
+              "met_closed": 78,
+              "eligible": 255,
+              "attempts": 255
+            },
+            "on_time_full": {
+              "met_opened": 129,
+              "met_closed": 87,
+              "eligible": 255,
+              "attempts": 255
+            },
+            "fault_progress": {
+              "met_opened": 105,
+              "met_closed": 65,
+              "eligible": 255,
+              "attempts": 259
+            },
+            "all_receipts": {
+              "met_opened": 112,
+              "met_closed": 66,
+              "eligible": 255,
+              "attempts": 257
+            },
+            "isolated": {
+              "met_opened": 26,
+              "met_closed": 12,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "isolated_all_receipts": {
+              "met_opened": 28,
+              "met_closed": 15,
+              "eligible": 255,
+              "attempts": 255
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 730000,
+      "journeys": {
+        "1": {
+          "2": {
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 55,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 56,
+              "eligible": 229,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 99,
+              "met_closed": 55,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 92,
+              "met_closed": 54,
+              "eligible": 229,
+              "attempts": 237
+            },
+            "fault_progress": {
+              "met_opened": 87,
+              "met_closed": 36,
+              "eligible": 229,
+              "attempts": 242
+            },
+            "all_receipts": {
+              "met_opened": 91,
+              "met_closed": 44,
+              "eligible": 229,
+              "attempts": 238
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 7,
+              "eligible": 229,
+              "attempts": 241
+            },
+            "isolated_all_receipts": {
+              "met_opened": 12,
+              "met_closed": 6,
+              "eligible": 229,
+              "attempts": 242
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "on_time": {
+              "met_opened": 79,
+              "met_closed": 47,
+              "eligible": 179,
+              "attempts": 199
+            },
+            "uniform": {
+              "met_opened": 84,
+              "met_closed": 54,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "earliest": {
+              "met_opened": 79,
+              "met_closed": 47,
+              "eligible": 179,
+              "attempts": 199
+            },
+            "on_time_full": {
+              "met_opened": 82,
+              "met_closed": 53,
+              "eligible": 179,
+              "attempts": 202
+            },
+            "fault_progress": {
+              "met_opened": 70,
+              "met_closed": 39,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "all_receipts": {
+              "met_opened": 80,
+              "met_closed": 46,
+              "eligible": 179,
+              "attempts": 197
+            },
+            "isolated": {
+              "met_opened": 19,
+              "met_closed": 14,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "isolated_all_receipts": {
+              "met_opened": 16,
+              "met_closed": 13,
+              "eligible": 179,
+              "attempts": 201
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 72,
+              "eligible": 251,
+              "attempts": 255
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 71,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 72,
+              "eligible": 251,
+              "attempts": 255
+            },
+            "on_time_full": {
+              "met_opened": 109,
+              "met_closed": 61,
+              "eligible": 251,
+              "attempts": 261
+            },
+            "fault_progress": {
+              "met_opened": 106,
+              "met_closed": 50,
+              "eligible": 251,
+              "attempts": 260
+            },
+            "all_receipts": {
+              "met_opened": 109,
+              "met_closed": 54,
+              "eligible": 251,
+              "attempts": 259
+            },
+            "isolated": {
+              "met_opened": 16,
+              "met_closed": 6,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "isolated_all_receipts": {
+              "met_opened": 23,
+              "met_closed": 11,
+              "eligible": 251,
+              "attempts": 258
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "on_time": {
+              "met_opened": 130,
+              "met_closed": 71,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "uniform": {
+              "met_opened": 121,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "earliest": {
+              "met_opened": 130,
+              "met_closed": 71,
+              "eligible": 263,
+              "attempts": 271
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 71,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "fault_progress": {
+              "met_opened": 115,
+              "met_closed": 59,
+              "eligible": 263,
+              "attempts": 274
+            },
+            "all_receipts": {
+              "met_opened": 116,
+              "met_closed": 57,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "isolated": {
+              "met_opened": 29,
+              "met_closed": 19,
+              "eligible": 263,
+              "attempts": 270
+            },
+            "isolated_all_receipts": {
+              "met_opened": 24,
+              "met_closed": 17,
+              "eligible": 263,
+              "attempts": 270
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 52,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "uniform": {
+              "met_opened": 107,
+              "met_closed": 60,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "earliest": {
+              "met_opened": 107,
+              "met_closed": 52,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "on_time_full": {
+              "met_opened": 121,
+              "met_closed": 71,
+              "eligible": 250,
+              "attempts": 267
+            },
+            "fault_progress": {
+              "met_opened": 99,
+              "met_closed": 43,
+              "eligible": 250,
+              "attempts": 268
+            },
+            "all_receipts": {
+              "met_opened": 101,
+              "met_closed": 46,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "isolated": {
+              "met_opened": 19,
+              "met_closed": 11,
+              "eligible": 250,
+              "attempts": 265
+            },
+            "isolated_all_receipts": {
+              "met_opened": 18,
+              "met_closed": 9,
+              "eligible": 250,
+              "attempts": 259
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "on_time": {
+              "met_opened": 125,
+              "met_closed": 79,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 81,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "earliest": {
+              "met_opened": 125,
+              "met_closed": 79,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "on_time_full": {
+              "met_opened": 132,
+              "met_closed": 87,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "fault_progress": {
+              "met_opened": 113,
+              "met_closed": 58,
+              "eligible": 250,
+              "attempts": 264
+            },
+            "all_receipts": {
+              "met_opened": 120,
+              "met_closed": 65,
+              "eligible": 250,
+              "attempts": 262
+            },
+            "isolated": {
+              "met_opened": 22,
+              "met_closed": 12,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "isolated_all_receipts": {
+              "met_opened": 26,
+              "met_closed": 15,
+              "eligible": 250,
+              "attempts": 261
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "on_time": {
+              "met_opened": 127,
+              "met_closed": 84,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 125,
+              "met_closed": 75,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 128,
+              "met_closed": 82,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 71,
+              "eligible": 254,
+              "attempts": 269
+            },
+            "fault_progress": {
+              "met_opened": 104,
+              "met_closed": 61,
+              "eligible": 254,
+              "attempts": 269
+            },
+            "all_receipts": {
+              "met_opened": 121,
+              "met_closed": 74,
+              "eligible": 254,
+              "attempts": 261
+            },
+            "isolated": {
+              "met_opened": 18,
+              "met_closed": 9,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 7,
+              "eligible": 254,
+              "attempts": 263
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 57,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "uniform": {
+              "met_opened": 113,
+              "met_closed": 58,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "earliest": {
+              "met_opened": 114,
+              "met_closed": 57,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 66,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "fault_progress": {
+              "met_opened": 94,
+              "met_closed": 43,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "all_receipts": {
+              "met_opened": 99,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "isolated": {
+              "met_opened": 7,
+              "met_closed": 4,
+              "eligible": 223,
+              "attempts": 240
+            },
+            "isolated_all_receipts": {
+              "met_opened": 7,
+              "met_closed": 4,
+              "eligible": 223,
+              "attempts": 241
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "on_time": {
+              "met_opened": 93,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 93,
+              "met_closed": 49,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 93,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "on_time_full": {
+              "met_opened": 87,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "fault_progress": {
+              "met_opened": 79,
+              "met_closed": 40,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "all_receipts": {
+              "met_opened": 87,
+              "met_closed": 43,
+              "eligible": 223,
+              "attempts": 222
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 3,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "isolated_all_receipts": {
+              "met_opened": 10,
+              "met_closed": 3,
+              "eligible": 223,
+              "attempts": 220
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 59,
+              "eligible": 233,
+              "attempts": 241
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 58,
+              "eligible": 233,
+              "attempts": 242
+            },
+            "earliest": {
+              "met_opened": 100,
+              "met_closed": 59,
+              "eligible": 233,
+              "attempts": 241
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 57,
+              "eligible": 233,
+              "attempts": 249
+            },
+            "fault_progress": {
+              "met_opened": 69,
+              "met_closed": 31,
+              "eligible": 233,
+              "attempts": 244
+            },
+            "all_receipts": {
+              "met_opened": 82,
+              "met_closed": 38,
+              "eligible": 233,
+              "attempts": 242
+            },
+            "isolated": {
+              "met_opened": 16,
+              "met_closed": 6,
+              "eligible": 233,
+              "attempts": 241
+            },
+            "isolated_all_receipts": {
+              "met_opened": 10,
+              "met_closed": 6,
+              "eligible": 233,
+              "attempts": 241
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 64,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "uniform": {
+              "met_opened": 97,
+              "met_closed": 60,
+              "eligible": 211,
+              "attempts": 232
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 64,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 59,
+              "eligible": 211,
+              "attempts": 231
+            },
+            "fault_progress": {
+              "met_opened": 79,
+              "met_closed": 40,
+              "eligible": 211,
+              "attempts": 236
+            },
+            "all_receipts": {
+              "met_opened": 86,
+              "met_closed": 42,
+              "eligible": 211,
+              "attempts": 232
+            },
+            "isolated": {
+              "met_opened": 6,
+              "met_closed": 4,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "isolated_all_receipts": {
+              "met_opened": 11,
+              "met_closed": 6,
+              "eligible": 211,
+              "attempts": 231
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 62,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "uniform": {
+              "met_opened": 102,
+              "met_closed": 57,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "earliest": {
+              "met_opened": 109,
+              "met_closed": 62,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 65,
+              "eligible": 241,
+              "attempts": 245
+            },
+            "fault_progress": {
+              "met_opened": 101,
+              "met_closed": 48,
+              "eligible": 241,
+              "attempts": 250
+            },
+            "all_receipts": {
+              "met_opened": 107,
+              "met_closed": 55,
+              "eligible": 241,
+              "attempts": 248
+            },
+            "isolated": {
+              "met_opened": 21,
+              "met_closed": 15,
+              "eligible": 241,
+              "attempts": 247
+            },
+            "isolated_all_receipts": {
+              "met_opened": 26,
+              "met_closed": 15,
+              "eligible": 241,
+              "attempts": 249
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "uniform": {
+              "met_opened": 101,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 53,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "fault_progress": {
+              "met_opened": 89,
+              "met_closed": 38,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "all_receipts": {
+              "met_opened": 104,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 9,
+              "eligible": 223,
+              "attempts": 237
+            },
+            "isolated_all_receipts": {
+              "met_opened": 12,
+              "met_closed": 9,
+              "eligible": 223,
+              "attempts": 239
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "on_time": {
+              "met_opened": 113,
+              "met_closed": 69,
+              "eligible": 254,
+              "attempts": 260
+            },
+            "uniform": {
+              "met_opened": 112,
+              "met_closed": 65,
+              "eligible": 254,
+              "attempts": 260
+            },
+            "earliest": {
+              "met_opened": 113,
+              "met_closed": 69,
+              "eligible": 254,
+              "attempts": 260
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 67,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "fault_progress": {
+              "met_opened": 97,
+              "met_closed": 49,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "all_receipts": {
+              "met_opened": 106,
+              "met_closed": 52,
+              "eligible": 254,
+              "attempts": 266
+            },
+            "isolated": {
+              "met_opened": 21,
+              "met_closed": 13,
+              "eligible": 254,
+              "attempts": 265
+            },
+            "isolated_all_receipts": {
+              "met_opened": 24,
+              "met_closed": 13,
+              "eligible": 254,
+              "attempts": 265
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 74,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 124,
+              "met_closed": 79,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "earliest": {
+              "met_opened": 121,
+              "met_closed": 74,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 69,
+              "eligible": 253,
+              "attempts": 258
+            },
+            "fault_progress": {
+              "met_opened": 91,
+              "met_closed": 53,
+              "eligible": 253,
+              "attempts": 260
+            },
+            "all_receipts": {
+              "met_opened": 96,
+              "met_closed": 55,
+              "eligible": 253,
+              "attempts": 257
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 7,
+              "eligible": 253,
+              "attempts": 259
+            },
+            "isolated_all_receipts": {
+              "met_opened": 13,
+              "met_closed": 7,
+              "eligible": 253,
+              "attempts": 259
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 61,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "uniform": {
+              "met_opened": 104,
+              "met_closed": 64,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "earliest": {
+              "met_opened": 103,
+              "met_closed": 61,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "on_time_full": {
+              "met_opened": 106,
+              "met_closed": 62,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "fault_progress": {
+              "met_opened": 95,
+              "met_closed": 44,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "all_receipts": {
+              "met_opened": 93,
+              "met_closed": 41,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "isolated": {
+              "met_opened": 11,
+              "met_closed": 8,
+              "eligible": 195,
+              "attempts": 211
+            },
+            "isolated_all_receipts": {
+              "met_opened": 12,
+              "met_closed": 9,
+              "eligible": 195,
+              "attempts": 212
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "on_time": {
+              "met_opened": 127,
+              "met_closed": 81,
+              "eligible": 248,
+              "attempts": 264
+            },
+            "uniform": {
+              "met_opened": 128,
+              "met_closed": 82,
+              "eligible": 248,
+              "attempts": 264
+            },
+            "earliest": {
+              "met_opened": 126,
+              "met_closed": 81,
+              "eligible": 248,
+              "attempts": 264
+            },
+            "on_time_full": {
+              "met_opened": 134,
+              "met_closed": 79,
+              "eligible": 248,
+              "attempts": 266
+            },
+            "fault_progress": {
+              "met_opened": 111,
+              "met_closed": 60,
+              "eligible": 248,
+              "attempts": 268
+            },
+            "all_receipts": {
+              "met_opened": 125,
+              "met_closed": 69,
+              "eligible": 248,
+              "attempts": 266
+            },
+            "isolated": {
+              "met_opened": 22,
+              "met_closed": 13,
+              "eligible": 248,
+              "attempts": 263
+            },
+            "isolated_all_receipts": {
+              "met_opened": 24,
+              "met_closed": 15,
+              "eligible": 248,
+              "attempts": 261
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 55,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "uniform": {
+              "met_opened": 106,
+              "met_closed": 56,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "earliest": {
+              "met_opened": 108,
+              "met_closed": 55,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "on_time_full": {
+              "met_opened": 110,
+              "met_closed": 57,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "fault_progress": {
+              "met_opened": 95,
+              "met_closed": 42,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "all_receipts": {
+              "met_opened": 99,
+              "met_closed": 43,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "isolated": {
+              "met_opened": 11,
+              "met_closed": 7,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "isolated_all_receipts": {
+              "met_opened": 11,
+              "met_closed": 6,
+              "eligible": 210,
+              "attempts": 227
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 58,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 58,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 58,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "on_time_full": {
+              "met_opened": 123,
+              "met_closed": 63,
+              "eligible": 273,
+              "attempts": 266
+            },
+            "fault_progress": {
+              "met_opened": 99,
+              "met_closed": 42,
+              "eligible": 273,
+              "attempts": 265
+            },
+            "all_receipts": {
+              "met_opened": 101,
+              "met_closed": 50,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "isolated": {
+              "met_opened": 19,
+              "met_closed": 14,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 12,
+              "eligible": 273,
+              "attempts": 264
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 60,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "uniform": {
+              "met_opened": 118,
+              "met_closed": 62,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "earliest": {
+              "met_opened": 116,
+              "met_closed": 60,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "on_time_full": {
+              "met_opened": 116,
+              "met_closed": 63,
+              "eligible": 215,
+              "attempts": 225
+            },
+            "fault_progress": {
+              "met_opened": 97,
+              "met_closed": 38,
+              "eligible": 215,
+              "attempts": 225
+            },
+            "all_receipts": {
+              "met_opened": 106,
+              "met_closed": 49,
+              "eligible": 215,
+              "attempts": 225
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 6,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "isolated_all_receipts": {
+              "met_opened": 12,
+              "met_closed": 6,
+              "eligible": 215,
+              "attempts": 224
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "on_time": {
+              "met_opened": 102,
+              "met_closed": 52,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "uniform": {
+              "met_opened": 110,
+              "met_closed": 62,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "earliest": {
+              "met_opened": 102,
+              "met_closed": 52,
+              "eligible": 266,
+              "attempts": 268
+            },
+            "on_time_full": {
+              "met_opened": 113,
+              "met_closed": 63,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "fault_progress": {
+              "met_opened": 88,
+              "met_closed": 39,
+              "eligible": 266,
+              "attempts": 272
+            },
+            "all_receipts": {
+              "met_opened": 98,
+              "met_closed": 43,
+              "eligible": 266,
+              "attempts": 269
+            },
+            "isolated": {
+              "met_opened": 27,
+              "met_closed": 14,
+              "eligible": 266,
+              "attempts": 267
+            },
+            "isolated_all_receipts": {
+              "met_opened": 26,
+              "met_closed": 12,
+              "eligible": 266,
+              "attempts": 266
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "on_time": {
+              "met_opened": 102,
+              "met_closed": 61,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "uniform": {
+              "met_opened": 103,
+              "met_closed": 62,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "earliest": {
+              "met_opened": 102,
+              "met_closed": 61,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "on_time_full": {
+              "met_opened": 99,
+              "met_closed": 58,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "fault_progress": {
+              "met_opened": 82,
+              "met_closed": 37,
+              "eligible": 203,
+              "attempts": 218
+            },
+            "all_receipts": {
+              "met_opened": 93,
+              "met_closed": 50,
+              "eligible": 203,
+              "attempts": 216
+            },
+            "isolated": {
+              "met_opened": 18,
+              "met_closed": 12,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "isolated_all_receipts": {
+              "met_opened": 16,
+              "met_closed": 11,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 51,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "uniform": {
+              "met_opened": 98,
+              "met_closed": 50,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "earliest": {
+              "met_opened": 98,
+              "met_closed": 51,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "on_time_full": {
+              "met_opened": 97,
+              "met_closed": 51,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "fault_progress": {
+              "met_opened": 79,
+              "met_closed": 38,
+              "eligible": 246,
+              "attempts": 251
+            },
+            "all_receipts": {
+              "met_opened": 89,
+              "met_closed": 36,
+              "eligible": 246,
+              "attempts": 251
+            },
+            "isolated": {
+              "met_opened": 16,
+              "met_closed": 5,
+              "eligible": 246,
+              "attempts": 251
+            },
+            "isolated_all_receipts": {
+              "met_opened": 17,
+              "met_closed": 6,
+              "eligible": 246,
+              "attempts": 251
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 57,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "uniform": {
+              "met_opened": 105,
+              "met_closed": 57,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "earliest": {
+              "met_opened": 105,
+              "met_closed": 57,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "on_time_full": {
+              "met_opened": 106,
+              "met_closed": 60,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "fault_progress": {
+              "met_opened": 79,
+              "met_closed": 37,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "all_receipts": {
+              "met_opened": 97,
+              "met_closed": 52,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "isolated": {
+              "met_opened": 12,
+              "met_closed": 5,
+              "eligible": 208,
+              "attempts": 215
+            },
+            "isolated_all_receipts": {
+              "met_opened": 15,
+              "met_closed": 6,
+              "eligible": 208,
+              "attempts": 215
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "on_time": {
+              "met_opened": 118,
+              "met_closed": 62,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 124,
+              "met_closed": 66,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "earliest": {
+              "met_opened": 118,
+              "met_closed": 62,
+              "eligible": 247,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 117,
+              "met_closed": 72,
+              "eligible": 247,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 98,
+              "met_closed": 53,
+              "eligible": 247,
+              "attempts": 260
+            },
+            "all_receipts": {
+              "met_opened": 99,
+              "met_closed": 50,
+              "eligible": 247,
+              "attempts": 260
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 9,
+              "eligible": 247,
+              "attempts": 255
+            },
+            "isolated_all_receipts": {
+              "met_opened": 16,
+              "met_closed": 12,
+              "eligible": 247,
+              "attempts": 256
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "on_time": {
+              "met_opened": 124,
+              "met_closed": 76,
+              "eligible": 259,
+              "attempts": 250
+            },
+            "uniform": {
+              "met_opened": 123,
+              "met_closed": 77,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "earliest": {
+              "met_opened": 124,
+              "met_closed": 76,
+              "eligible": 259,
+              "attempts": 250
+            },
+            "on_time_full": {
+              "met_opened": 124,
+              "met_closed": 82,
+              "eligible": 259,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 99,
+              "met_closed": 55,
+              "eligible": 259,
+              "attempts": 254
+            },
+            "all_receipts": {
+              "met_opened": 116,
+              "met_closed": 67,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "isolated": {
+              "met_opened": 23,
+              "met_closed": 13,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "isolated_all_receipts": {
+              "met_opened": 29,
+              "met_closed": 16,
+              "eligible": 259,
+              "attempts": 253
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 71,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "uniform": {
+              "met_opened": 121,
+              "met_closed": 79,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 116,
+              "met_closed": 71,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "on_time_full": {
+              "met_opened": 125,
+              "met_closed": 83,
+              "eligible": 243,
+              "attempts": 253
+            },
+            "fault_progress": {
+              "met_opened": 110,
+              "met_closed": 63,
+              "eligible": 243,
+              "attempts": 257
+            },
+            "all_receipts": {
+              "met_opened": 117,
+              "met_closed": 68,
+              "eligible": 243,
+              "attempts": 251
+            },
+            "isolated": {
+              "met_opened": 23,
+              "met_closed": 12,
+              "eligible": 243,
+              "attempts": 253
+            },
+            "isolated_all_receipts": {
+              "met_opened": 23,
+              "met_closed": 11,
+              "eligible": 243,
+              "attempts": 251
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 57,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "uniform": {
+              "met_opened": 99,
+              "met_closed": 55,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "earliest": {
+              "met_opened": 97,
+              "met_closed": 57,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "on_time_full": {
+              "met_opened": 102,
+              "met_closed": 63,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "fault_progress": {
+              "met_opened": 82,
+              "met_closed": 46,
+              "eligible": 193,
+              "attempts": 213
+            },
+            "all_receipts": {
+              "met_opened": 94,
+              "met_closed": 53,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 10,
+              "eligible": 193,
+              "attempts": 211
+            },
+            "isolated_all_receipts": {
+              "met_opened": 12,
+              "met_closed": 6,
+              "eligible": 193,
+              "attempts": 209
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "on_time": {
+              "met_opened": 112,
+              "met_closed": 70,
+              "eligible": 255,
+              "attempts": 251
+            },
+            "uniform": {
+              "met_opened": 114,
+              "met_closed": 71,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "earliest": {
+              "met_opened": 112,
+              "met_closed": 70,
+              "eligible": 255,
+              "attempts": 251
+            },
+            "on_time_full": {
+              "met_opened": 114,
+              "met_closed": 72,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "fault_progress": {
+              "met_opened": 92,
+              "met_closed": 47,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "all_receipts": {
+              "met_opened": 117,
+              "met_closed": 65,
+              "eligible": 255,
+              "attempts": 253
+            },
+            "isolated": {
+              "met_opened": 25,
+              "met_closed": 16,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "isolated_all_receipts": {
+              "met_opened": 28,
+              "met_closed": 13,
+              "eligible": 255,
+              "attempts": 249
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "on_time": {
+              "met_opened": 90,
+              "met_closed": 52,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "uniform": {
+              "met_opened": 96,
+              "met_closed": 53,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "earliest": {
+              "met_opened": 91,
+              "met_closed": 52,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "on_time_full": {
+              "met_opened": 98,
+              "met_closed": 54,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "fault_progress": {
+              "met_opened": 77,
+              "met_closed": 40,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "all_receipts": {
+              "met_opened": 86,
+              "met_closed": 43,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "isolated": {
+              "met_opened": 13,
+              "met_closed": 6,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "isolated_all_receipts": {
+              "met_opened": 10,
+              "met_closed": 4,
+              "eligible": 182,
+              "attempts": 200
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "on_time": {
+              "met_opened": 119,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 257
+            },
+            "uniform": {
+              "met_opened": 117,
+              "met_closed": 68,
+              "eligible": 255,
+              "attempts": 257
+            },
+            "earliest": {
+              "met_opened": 119,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 257
+            },
+            "on_time_full": {
+              "met_opened": 115,
+              "met_closed": 71,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 109,
+              "met_closed": 47,
+              "eligible": 255,
+              "attempts": 259
+            },
+            "all_receipts": {
+              "met_opened": 120,
+              "met_closed": 59,
+              "eligible": 255,
+              "attempts": 256
+            },
+            "isolated": {
+              "met_opened": 28,
+              "met_closed": 14,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "isolated_all_receipts": {
+              "met_opened": 25,
+              "met_closed": 13,
+              "eligible": 255,
+              "attempts": 253
+            }
+          }
+        }
+      }
+    }
+  ]
+}

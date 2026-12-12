@@ -1,0 +1,4367 @@
+{
+  "flow": {
+    "raw_rows": [
+      9220,
+      9221
+    ],
+    "exact_matches": 8854,
+    "included_runs": 31,
+    "segments": 186,
+    "included_blocks": 7455
+  },
+  "threshold": 0.75,
+  "swap": false,
+  "deadline": 120,
+  "batches": [
+    {
+      "offset": 240000,
+      "journeys": {
+        "1": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 76,
+              "met_closed": 30,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "age3": {
+              "met_opened": 80,
+              "met_closed": 46,
+              "eligible": 229,
+              "attempts": 226
+            },
+            "guard0": {
+              "met_opened": 27,
+              "met_closed": 14,
+              "eligible": 229,
+              "attempts": 76
+            },
+            "guard30": {
+              "met_opened": 85,
+              "met_closed": 39,
+              "eligible": 229,
+              "attempts": 205
+            },
+            "guard45": {
+              "met_opened": 92,
+              "met_closed": 44,
+              "eligible": 229,
+              "attempts": 213
+            },
+            "guard60": {
+              "met_opened": 92,
+              "met_closed": 38,
+              "eligible": 229,
+              "attempts": 229
+            },
+            "guard90": {
+              "met_opened": 80,
+              "met_closed": 39,
+              "eligible": 229,
+              "attempts": 230
+            },
+            "guard120": {
+              "met_opened": 76,
+              "met_closed": 30,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "on_time": {
+              "met_opened": 96,
+              "met_closed": 46,
+              "eligible": 229,
+              "attempts": 231
+            },
+            "fault_progress": {
+              "met_opened": 80,
+              "met_closed": 31,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "forecast": {
+              "met_opened": 60,
+              "met_closed": 28,
+              "eligible": 229,
+              "attempts": 233
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 60,
+              "met_closed": 31,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "age3": {
+              "met_opened": 62,
+              "met_closed": 35,
+              "eligible": 179,
+              "attempts": 191
+            },
+            "guard0": {
+              "met_opened": 29,
+              "met_closed": 14,
+              "eligible": 179,
+              "attempts": 41
+            },
+            "guard30": {
+              "met_opened": 64,
+              "met_closed": 32,
+              "eligible": 179,
+              "attempts": 159
+            },
+            "guard45": {
+              "met_opened": 64,
+              "met_closed": 31,
+              "eligible": 179,
+              "attempts": 170
+            },
+            "guard60": {
+              "met_opened": 65,
+              "met_closed": 40,
+              "eligible": 179,
+              "attempts": 191
+            },
+            "guard90": {
+              "met_opened": 63,
+              "met_closed": 34,
+              "eligible": 179,
+              "attempts": 196
+            },
+            "guard120": {
+              "met_opened": 60,
+              "met_closed": 31,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "on_time": {
+              "met_opened": 69,
+              "met_closed": 49,
+              "eligible": 179,
+              "attempts": 193
+            },
+            "fault_progress": {
+              "met_opened": 66,
+              "met_closed": 41,
+              "eligible": 179,
+              "attempts": 195
+            },
+            "forecast": {
+              "met_opened": 51,
+              "met_closed": 35,
+              "eligible": 179,
+              "attempts": 193
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 86,
+              "met_closed": 41,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "age3": {
+              "met_opened": 104,
+              "met_closed": 61,
+              "eligible": 251,
+              "attempts": 252
+            },
+            "guard0": {
+              "met_opened": 44,
+              "met_closed": 24,
+              "eligible": 251,
+              "attempts": 72
+            },
+            "guard30": {
+              "met_opened": 103,
+              "met_closed": 55,
+              "eligible": 251,
+              "attempts": 228
+            },
+            "guard45": {
+              "met_opened": 111,
+              "met_closed": 60,
+              "eligible": 251,
+              "attempts": 243
+            },
+            "guard60": {
+              "met_opened": 99,
+              "met_closed": 56,
+              "eligible": 251,
+              "attempts": 253
+            },
+            "guard90": {
+              "met_opened": 87,
+              "met_closed": 50,
+              "eligible": 251,
+              "attempts": 255
+            },
+            "guard120": {
+              "met_opened": 86,
+              "met_closed": 41,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 56,
+              "eligible": 251,
+              "attempts": 252
+            },
+            "fault_progress": {
+              "met_opened": 90,
+              "met_closed": 44,
+              "eligible": 251,
+              "attempts": 256
+            },
+            "forecast": {
+              "met_opened": 77,
+              "met_closed": 48,
+              "eligible": 251,
+              "attempts": 257
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 109,
+              "met_closed": 58,
+              "eligible": 263,
+              "attempts": 263
+            },
+            "age3": {
+              "met_opened": 114,
+              "met_closed": 70,
+              "eligible": 263,
+              "attempts": 252
+            },
+            "guard0": {
+              "met_opened": 44,
+              "met_closed": 24,
+              "eligible": 263,
+              "attempts": 80
+            },
+            "guard30": {
+              "met_opened": 122,
+              "met_closed": 66,
+              "eligible": 263,
+              "attempts": 217
+            },
+            "guard45": {
+              "met_opened": 123,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 230
+            },
+            "guard60": {
+              "met_opened": 120,
+              "met_closed": 67,
+              "eligible": 263,
+              "attempts": 247
+            },
+            "guard90": {
+              "met_opened": 120,
+              "met_closed": 65,
+              "eligible": 263,
+              "attempts": 251
+            },
+            "guard120": {
+              "met_opened": 109,
+              "met_closed": 58,
+              "eligible": 263,
+              "attempts": 263
+            },
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 67,
+              "eligible": 263,
+              "attempts": 258
+            },
+            "fault_progress": {
+              "met_opened": 99,
+              "met_closed": 55,
+              "eligible": 263,
+              "attempts": 263
+            },
+            "forecast": {
+              "met_opened": 92,
+              "met_closed": 55,
+              "eligible": 263,
+              "attempts": 255
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 86,
+              "met_closed": 44,
+              "eligible": 250,
+              "attempts": 262
+            },
+            "age3": {
+              "met_opened": 94,
+              "met_closed": 54,
+              "eligible": 250,
+              "attempts": 238
+            },
+            "guard0": {
+              "met_opened": 45,
+              "met_closed": 21,
+              "eligible": 250,
+              "attempts": 93
+            },
+            "guard30": {
+              "met_opened": 81,
+              "met_closed": 36,
+              "eligible": 250,
+              "attempts": 224
+            },
+            "guard45": {
+              "met_opened": 97,
+              "met_closed": 50,
+              "eligible": 250,
+              "attempts": 241
+            },
+            "guard60": {
+              "met_opened": 108,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 254
+            },
+            "guard90": {
+              "met_opened": 108,
+              "met_closed": 64,
+              "eligible": 250,
+              "attempts": 255
+            },
+            "guard120": {
+              "met_opened": 86,
+              "met_closed": 44,
+              "eligible": 250,
+              "attempts": 262
+            },
+            "on_time": {
+              "met_opened": 121,
+              "met_closed": 69,
+              "eligible": 250,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 96,
+              "met_closed": 51,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "forecast": {
+              "met_opened": 92,
+              "met_closed": 54,
+              "eligible": 250,
+              "attempts": 259
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 106,
+              "met_closed": 56,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "age3": {
+              "met_opened": 113,
+              "met_closed": 67,
+              "eligible": 250,
+              "attempts": 248
+            },
+            "guard0": {
+              "met_opened": 50,
+              "met_closed": 27,
+              "eligible": 250,
+              "attempts": 82
+            },
+            "guard30": {
+              "met_opened": 108,
+              "met_closed": 58,
+              "eligible": 250,
+              "attempts": 221
+            },
+            "guard45": {
+              "met_opened": 115,
+              "met_closed": 56,
+              "eligible": 250,
+              "attempts": 233
+            },
+            "guard60": {
+              "met_opened": 118,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 250
+            },
+            "guard90": {
+              "met_opened": 107,
+              "met_closed": 65,
+              "eligible": 250,
+              "attempts": 251
+            },
+            "guard120": {
+              "met_opened": 106,
+              "met_closed": 56,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "on_time": {
+              "met_opened": 106,
+              "met_closed": 64,
+              "eligible": 250,
+              "attempts": 259
+            },
+            "fault_progress": {
+              "met_opened": 93,
+              "met_closed": 48,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "forecast": {
+              "met_opened": 88,
+              "met_closed": 54,
+              "eligible": 250,
+              "attempts": 256
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 89,
+              "met_closed": 50,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "age3": {
+              "met_opened": 102,
+              "met_closed": 61,
+              "eligible": 254,
+              "attempts": 236
+            },
+            "guard0": {
+              "met_opened": 36,
+              "met_closed": 19,
+              "eligible": 254,
+              "attempts": 70
+            },
+            "guard30": {
+              "met_opened": 95,
+              "met_closed": 53,
+              "eligible": 254,
+              "attempts": 219
+            },
+            "guard45": {
+              "met_opened": 107,
+              "met_closed": 57,
+              "eligible": 254,
+              "attempts": 246
+            },
+            "guard60": {
+              "met_opened": 104,
+              "met_closed": 63,
+              "eligible": 254,
+              "attempts": 253
+            },
+            "guard90": {
+              "met_opened": 90,
+              "met_closed": 53,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "guard120": {
+              "met_opened": 89,
+              "met_closed": 50,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "on_time": {
+              "met_opened": 109,
+              "met_closed": 68,
+              "eligible": 254,
+              "attempts": 262
+            },
+            "fault_progress": {
+              "met_opened": 95,
+              "met_closed": 53,
+              "eligible": 254,
+              "attempts": 264
+            },
+            "forecast": {
+              "met_opened": 82,
+              "met_closed": 52,
+              "eligible": 254,
+              "attempts": 263
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 66,
+              "met_closed": 28,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "age3": {
+              "met_opened": 73,
+              "met_closed": 41,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "guard0": {
+              "met_opened": 33,
+              "met_closed": 13,
+              "eligible": 223,
+              "attempts": 79
+            },
+            "guard30": {
+              "met_opened": 65,
+              "met_closed": 28,
+              "eligible": 223,
+              "attempts": 196
+            },
+            "guard45": {
+              "met_opened": 71,
+              "met_closed": 32,
+              "eligible": 223,
+              "attempts": 215
+            },
+            "guard60": {
+              "met_opened": 79,
+              "met_closed": 33,
+              "eligible": 223,
+              "attempts": 225
+            },
+            "guard90": {
+              "met_opened": 71,
+              "met_closed": 34,
+              "eligible": 223,
+              "attempts": 231
+            },
+            "guard120": {
+              "met_opened": 66,
+              "met_closed": 28,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "on_time": {
+              "met_opened": 83,
+              "met_closed": 44,
+              "eligible": 223,
+              "attempts": 233
+            },
+            "fault_progress": {
+              "met_opened": 68,
+              "met_closed": 31,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "forecast": {
+              "met_opened": 61,
+              "met_closed": 39,
+              "eligible": 223,
+              "attempts": 234
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 46,
+              "met_closed": 20,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "age3": {
+              "met_opened": 61,
+              "met_closed": 34,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "guard0": {
+              "met_opened": 20,
+              "met_closed": 10,
+              "eligible": 223,
+              "attempts": 57
+            },
+            "guard30": {
+              "met_opened": 77,
+              "met_closed": 39,
+              "eligible": 223,
+              "attempts": 172
+            },
+            "guard45": {
+              "met_opened": 77,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 190
+            },
+            "guard60": {
+              "met_opened": 71,
+              "met_closed": 32,
+              "eligible": 223,
+              "attempts": 208
+            },
+            "guard90": {
+              "met_opened": 65,
+              "met_closed": 34,
+              "eligible": 223,
+              "attempts": 214
+            },
+            "guard120": {
+              "met_opened": 46,
+              "met_closed": 20,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "on_time": {
+              "met_opened": 75,
+              "met_closed": 50,
+              "eligible": 223,
+              "attempts": 218
+            },
+            "fault_progress": {
+              "met_opened": 63,
+              "met_closed": 37,
+              "eligible": 223,
+              "attempts": 221
+            },
+            "forecast": {
+              "met_opened": 68,
+              "met_closed": 45,
+              "eligible": 223,
+              "attempts": 217
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 69,
+              "met_closed": 37,
+              "eligible": 233,
+              "attempts": 240
+            },
+            "age3": {
+              "met_opened": 83,
+              "met_closed": 40,
+              "eligible": 233,
+              "attempts": 228
+            },
+            "guard0": {
+              "met_opened": 25,
+              "met_closed": 11,
+              "eligible": 233,
+              "attempts": 54
+            },
+            "guard30": {
+              "met_opened": 76,
+              "met_closed": 39,
+              "eligible": 233,
+              "attempts": 201
+            },
+            "guard45": {
+              "met_opened": 79,
+              "met_closed": 41,
+              "eligible": 233,
+              "attempts": 211
+            },
+            "guard60": {
+              "met_opened": 78,
+              "met_closed": 39,
+              "eligible": 233,
+              "attempts": 226
+            },
+            "guard90": {
+              "met_opened": 80,
+              "met_closed": 43,
+              "eligible": 233,
+              "attempts": 229
+            },
+            "guard120": {
+              "met_opened": 69,
+              "met_closed": 37,
+              "eligible": 233,
+              "attempts": 240
+            },
+            "on_time": {
+              "met_opened": 80,
+              "met_closed": 50,
+              "eligible": 233,
+              "attempts": 234
+            },
+            "fault_progress": {
+              "met_opened": 69,
+              "met_closed": 38,
+              "eligible": 233,
+              "attempts": 236
+            },
+            "forecast": {
+              "met_opened": 65,
+              "met_closed": 39,
+              "eligible": 233,
+              "attempts": 233
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 61,
+              "met_closed": 31,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "age3": {
+              "met_opened": 84,
+              "met_closed": 47,
+              "eligible": 211,
+              "attempts": 208
+            },
+            "guard0": {
+              "met_opened": 33,
+              "met_closed": 14,
+              "eligible": 211,
+              "attempts": 62
+            },
+            "guard30": {
+              "met_opened": 70,
+              "met_closed": 31,
+              "eligible": 211,
+              "attempts": 181
+            },
+            "guard45": {
+              "met_opened": 74,
+              "met_closed": 38,
+              "eligible": 211,
+              "attempts": 202
+            },
+            "guard60": {
+              "met_opened": 77,
+              "met_closed": 36,
+              "eligible": 211,
+              "attempts": 218
+            },
+            "guard90": {
+              "met_opened": 81,
+              "met_closed": 40,
+              "eligible": 211,
+              "attempts": 224
+            },
+            "guard120": {
+              "met_opened": 61,
+              "met_closed": 31,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 42,
+              "eligible": 211,
+              "attempts": 226
+            },
+            "fault_progress": {
+              "met_opened": 73,
+              "met_closed": 35,
+              "eligible": 211,
+              "attempts": 230
+            },
+            "forecast": {
+              "met_opened": 64,
+              "met_closed": 34,
+              "eligible": 211,
+              "attempts": 228
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 97,
+              "met_closed": 47,
+              "eligible": 241,
+              "attempts": 251
+            },
+            "age3": {
+              "met_opened": 85,
+              "met_closed": 55,
+              "eligible": 241,
+              "attempts": 231
+            },
+            "guard0": {
+              "met_opened": 21,
+              "met_closed": 10,
+              "eligible": 241,
+              "attempts": 59
+            },
+            "guard30": {
+              "met_opened": 96,
+              "met_closed": 49,
+              "eligible": 241,
+              "attempts": 202
+            },
+            "guard45": {
+              "met_opened": 93,
+              "met_closed": 52,
+              "eligible": 241,
+              "attempts": 217
+            },
+            "guard60": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 241,
+              "attempts": 235
+            },
+            "guard90": {
+              "met_opened": 115,
+              "met_closed": 63,
+              "eligible": 241,
+              "attempts": 237
+            },
+            "guard120": {
+              "met_opened": 97,
+              "met_closed": 47,
+              "eligible": 241,
+              "attempts": 251
+            },
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 58,
+              "eligible": 241,
+              "attempts": 243
+            },
+            "fault_progress": {
+              "met_opened": 98,
+              "met_closed": 50,
+              "eligible": 241,
+              "attempts": 250
+            },
+            "forecast": {
+              "met_opened": 79,
+              "met_closed": 44,
+              "eligible": 241,
+              "attempts": 242
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 60,
+              "met_closed": 25,
+              "eligible": 223,
+              "attempts": 241
+            },
+            "age3": {
+              "met_opened": 67,
+              "met_closed": 30,
+              "eligible": 223,
+              "attempts": 235
+            },
+            "guard0": {
+              "met_opened": 30,
+              "met_closed": 16,
+              "eligible": 223,
+              "attempts": 86
+            },
+            "guard30": {
+              "met_opened": 57,
+              "met_closed": 26,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "guard45": {
+              "met_opened": 60,
+              "met_closed": 26,
+              "eligible": 223,
+              "attempts": 232
+            },
+            "guard60": {
+              "met_opened": 62,
+              "met_closed": 28,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "guard90": {
+              "met_opened": 65,
+              "met_closed": 32,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "guard120": {
+              "met_opened": 60,
+              "met_closed": 25,
+              "eligible": 223,
+              "attempts": 241
+            },
+            "on_time": {
+              "met_opened": 84,
+              "met_closed": 40,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "fault_progress": {
+              "met_opened": 77,
+              "met_closed": 28,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "forecast": {
+              "met_opened": 62,
+              "met_closed": 35,
+              "eligible": 223,
+              "attempts": 236
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 94,
+              "met_closed": 46,
+              "eligible": 254,
+              "attempts": 259
+            },
+            "age3": {
+              "met_opened": 93,
+              "met_closed": 52,
+              "eligible": 254,
+              "attempts": 239
+            },
+            "guard0": {
+              "met_opened": 20,
+              "met_closed": 8,
+              "eligible": 254,
+              "attempts": 57
+            },
+            "guard30": {
+              "met_opened": 101,
+              "met_closed": 55,
+              "eligible": 254,
+              "attempts": 194
+            },
+            "guard45": {
+              "met_opened": 111,
+              "met_closed": 58,
+              "eligible": 254,
+              "attempts": 234
+            },
+            "guard60": {
+              "met_opened": 106,
+              "met_closed": 57,
+              "eligible": 254,
+              "attempts": 250
+            },
+            "guard90": {
+              "met_opened": 111,
+              "met_closed": 61,
+              "eligible": 254,
+              "attempts": 252
+            },
+            "guard120": {
+              "met_opened": 94,
+              "met_closed": 46,
+              "eligible": 254,
+              "attempts": 259
+            },
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 61,
+              "eligible": 254,
+              "attempts": 252
+            },
+            "fault_progress": {
+              "met_opened": 98,
+              "met_closed": 56,
+              "eligible": 254,
+              "attempts": 259
+            },
+            "forecast": {
+              "met_opened": 87,
+              "met_closed": 52,
+              "eligible": 254,
+              "attempts": 258
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 93,
+              "met_closed": 46,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "age3": {
+              "met_opened": 94,
+              "met_closed": 47,
+              "eligible": 253,
+              "attempts": 247
+            },
+            "guard0": {
+              "met_opened": 40,
+              "met_closed": 20,
+              "eligible": 253,
+              "attempts": 76
+            },
+            "guard30": {
+              "met_opened": 84,
+              "met_closed": 40,
+              "eligible": 253,
+              "attempts": 223
+            },
+            "guard45": {
+              "met_opened": 86,
+              "met_closed": 43,
+              "eligible": 253,
+              "attempts": 238
+            },
+            "guard60": {
+              "met_opened": 94,
+              "met_closed": 53,
+              "eligible": 253,
+              "attempts": 246
+            },
+            "guard90": {
+              "met_opened": 102,
+              "met_closed": 61,
+              "eligible": 253,
+              "attempts": 253
+            },
+            "guard120": {
+              "met_opened": 93,
+              "met_closed": 46,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "on_time": {
+              "met_opened": 92,
+              "met_closed": 56,
+              "eligible": 253,
+              "attempts": 253
+            },
+            "fault_progress": {
+              "met_opened": 95,
+              "met_closed": 45,
+              "eligible": 253,
+              "attempts": 254
+            },
+            "forecast": {
+              "met_opened": 77,
+              "met_closed": 51,
+              "eligible": 253,
+              "attempts": 253
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 67,
+              "met_closed": 29,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "age3": {
+              "met_opened": 76,
+              "met_closed": 39,
+              "eligible": 195,
+              "attempts": 203
+            },
+            "guard0": {
+              "met_opened": 30,
+              "met_closed": 15,
+              "eligible": 195,
+              "attempts": 62
+            },
+            "guard30": {
+              "met_opened": 88,
+              "met_closed": 44,
+              "eligible": 195,
+              "attempts": 184
+            },
+            "guard45": {
+              "met_opened": 94,
+              "met_closed": 49,
+              "eligible": 195,
+              "attempts": 194
+            },
+            "guard60": {
+              "met_opened": 93,
+              "met_closed": 51,
+              "eligible": 195,
+              "attempts": 200
+            },
+            "guard90": {
+              "met_opened": 84,
+              "met_closed": 42,
+              "eligible": 195,
+              "attempts": 210
+            },
+            "guard120": {
+              "met_opened": 67,
+              "met_closed": 29,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "on_time": {
+              "met_opened": 80,
+              "met_closed": 43,
+              "eligible": 195,
+              "attempts": 209
+            },
+            "fault_progress": {
+              "met_opened": 70,
+              "met_closed": 29,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "forecast": {
+              "met_opened": 71,
+              "met_closed": 34,
+              "eligible": 195,
+              "attempts": 211
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 84,
+              "met_closed": 39,
+              "eligible": 248,
+              "attempts": 259
+            },
+            "age3": {
+              "met_opened": 90,
+              "met_closed": 54,
+              "eligible": 248,
+              "attempts": 249
+            },
+            "guard0": {
+              "met_opened": 39,
+              "met_closed": 19,
+              "eligible": 248,
+              "attempts": 71
+            },
+            "guard30": {
+              "met_opened": 94,
+              "met_closed": 46,
+              "eligible": 248,
+              "attempts": 209
+            },
+            "guard45": {
+              "met_opened": 98,
+              "met_closed": 47,
+              "eligible": 248,
+              "attempts": 227
+            },
+            "guard60": {
+              "met_opened": 100,
+              "met_closed": 55,
+              "eligible": 248,
+              "attempts": 246
+            },
+            "guard90": {
+              "met_opened": 98,
+              "met_closed": 60,
+              "eligible": 248,
+              "attempts": 253
+            },
+            "guard120": {
+              "met_opened": 84,
+              "met_closed": 39,
+              "eligible": 248,
+              "attempts": 259
+            },
+            "on_time": {
+              "met_opened": 98,
+              "met_closed": 51,
+              "eligible": 248,
+              "attempts": 243
+            },
+            "fault_progress": {
+              "met_opened": 74,
+              "met_closed": 32,
+              "eligible": 248,
+              "attempts": 251
+            },
+            "forecast": {
+              "met_opened": 64,
+              "met_closed": 40,
+              "eligible": 248,
+              "attempts": 253
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 83,
+              "met_closed": 32,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "age3": {
+              "met_opened": 71,
+              "met_closed": 35,
+              "eligible": 210,
+              "attempts": 220
+            },
+            "guard0": {
+              "met_opened": 33,
+              "met_closed": 15,
+              "eligible": 210,
+              "attempts": 72
+            },
+            "guard30": {
+              "met_opened": 98,
+              "met_closed": 47,
+              "eligible": 210,
+              "attempts": 213
+            },
+            "guard45": {
+              "met_opened": 95,
+              "met_closed": 42,
+              "eligible": 210,
+              "attempts": 222
+            },
+            "guard60": {
+              "met_opened": 91,
+              "met_closed": 38,
+              "eligible": 210,
+              "attempts": 223
+            },
+            "guard90": {
+              "met_opened": 96,
+              "met_closed": 41,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "guard120": {
+              "met_opened": 83,
+              "met_closed": 32,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "on_time": {
+              "met_opened": 93,
+              "met_closed": 45,
+              "eligible": 210,
+              "attempts": 226
+            },
+            "fault_progress": {
+              "met_opened": 69,
+              "met_closed": 25,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "forecast": {
+              "met_opened": 56,
+              "met_closed": 30,
+              "eligible": 210,
+              "attempts": 226
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 93,
+              "met_closed": 46,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "age3": {
+              "met_opened": 90,
+              "met_closed": 56,
+              "eligible": 273,
+              "attempts": 258
+            },
+            "guard0": {
+              "met_opened": 38,
+              "met_closed": 21,
+              "eligible": 273,
+              "attempts": 76
+            },
+            "guard30": {
+              "met_opened": 101,
+              "met_closed": 53,
+              "eligible": 273,
+              "attempts": 232
+            },
+            "guard45": {
+              "met_opened": 101,
+              "met_closed": 54,
+              "eligible": 273,
+              "attempts": 245
+            },
+            "guard60": {
+              "met_opened": 99,
+              "met_closed": 56,
+              "eligible": 273,
+              "attempts": 257
+            },
+            "guard90": {
+              "met_opened": 105,
+              "met_closed": 61,
+              "eligible": 273,
+              "attempts": 261
+            },
+            "guard120": {
+              "met_opened": 93,
+              "met_closed": 46,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "on_time": {
+              "met_opened": 120,
+              "met_closed": 69,
+              "eligible": 273,
+              "attempts": 259
+            },
+            "fault_progress": {
+              "met_opened": 104,
+              "met_closed": 48,
+              "eligible": 273,
+              "attempts": 262
+            },
+            "forecast": {
+              "met_opened": 90,
+              "met_closed": 53,
+              "eligible": 273,
+              "attempts": 262
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 79,
+              "met_closed": 35,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "age3": {
+              "met_opened": 93,
+              "met_closed": 45,
+              "eligible": 215,
+              "attempts": 220
+            },
+            "guard0": {
+              "met_opened": 34,
+              "met_closed": 16,
+              "eligible": 215,
+              "attempts": 65
+            },
+            "guard30": {
+              "met_opened": 98,
+              "met_closed": 48,
+              "eligible": 215,
+              "attempts": 206
+            },
+            "guard45": {
+              "met_opened": 107,
+              "met_closed": 56,
+              "eligible": 215,
+              "attempts": 219
+            },
+            "guard60": {
+              "met_opened": 106,
+              "met_closed": 54,
+              "eligible": 215,
+              "attempts": 222
+            },
+            "guard90": {
+              "met_opened": 99,
+              "met_closed": 54,
+              "eligible": 215,
+              "attempts": 222
+            },
+            "guard120": {
+              "met_opened": 79,
+              "met_closed": 35,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 54,
+              "eligible": 215,
+              "attempts": 221
+            },
+            "fault_progress": {
+              "met_opened": 77,
+              "met_closed": 38,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "forecast": {
+              "met_opened": 66,
+              "met_closed": 42,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 83,
+              "met_closed": 43,
+              "eligible": 266,
+              "attempts": 265
+            },
+            "age3": {
+              "met_opened": 85,
+              "met_closed": 52,
+              "eligible": 266,
+              "attempts": 245
+            },
+            "guard0": {
+              "met_opened": 31,
+              "met_closed": 17,
+              "eligible": 266,
+              "attempts": 74
+            },
+            "guard30": {
+              "met_opened": 91,
+              "met_closed": 48,
+              "eligible": 266,
+              "attempts": 214
+            },
+            "guard45": {
+              "met_opened": 99,
+              "met_closed": 51,
+              "eligible": 266,
+              "attempts": 236
+            },
+            "guard60": {
+              "met_opened": 104,
+              "met_closed": 54,
+              "eligible": 266,
+              "attempts": 254
+            },
+            "guard90": {
+              "met_opened": 101,
+              "met_closed": 52,
+              "eligible": 266,
+              "attempts": 255
+            },
+            "guard120": {
+              "met_opened": 83,
+              "met_closed": 43,
+              "eligible": 266,
+              "attempts": 265
+            },
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 57,
+              "eligible": 266,
+              "attempts": 256
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 40,
+              "eligible": 266,
+              "attempts": 259
+            },
+            "forecast": {
+              "met_opened": 83,
+              "met_closed": 48,
+              "eligible": 266,
+              "attempts": 259
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 71,
+              "met_closed": 29,
+              "eligible": 203,
+              "attempts": 219
+            },
+            "age3": {
+              "met_opened": 87,
+              "met_closed": 50,
+              "eligible": 203,
+              "attempts": 214
+            },
+            "guard0": {
+              "met_opened": 34,
+              "met_closed": 16,
+              "eligible": 203,
+              "attempts": 65
+            },
+            "guard30": {
+              "met_opened": 82,
+              "met_closed": 32,
+              "eligible": 203,
+              "attempts": 196
+            },
+            "guard45": {
+              "met_opened": 91,
+              "met_closed": 36,
+              "eligible": 203,
+              "attempts": 206
+            },
+            "guard60": {
+              "met_opened": 93,
+              "met_closed": 44,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "guard90": {
+              "met_opened": 87,
+              "met_closed": 45,
+              "eligible": 203,
+              "attempts": 219
+            },
+            "guard120": {
+              "met_opened": 71,
+              "met_closed": 29,
+              "eligible": 203,
+              "attempts": 219
+            },
+            "on_time": {
+              "met_opened": 89,
+              "met_closed": 53,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "fault_progress": {
+              "met_opened": 77,
+              "met_closed": 32,
+              "eligible": 203,
+              "attempts": 218
+            },
+            "forecast": {
+              "met_opened": 71,
+              "met_closed": 36,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 59,
+              "met_closed": 29,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "age3": {
+              "met_opened": 91,
+              "met_closed": 47,
+              "eligible": 246,
+              "attempts": 237
+            },
+            "guard0": {
+              "met_opened": 40,
+              "met_closed": 22,
+              "eligible": 246,
+              "attempts": 76
+            },
+            "guard30": {
+              "met_opened": 100,
+              "met_closed": 53,
+              "eligible": 246,
+              "attempts": 210
+            },
+            "guard45": {
+              "met_opened": 111,
+              "met_closed": 57,
+              "eligible": 246,
+              "attempts": 225
+            },
+            "guard60": {
+              "met_opened": 94,
+              "met_closed": 48,
+              "eligible": 246,
+              "attempts": 230
+            },
+            "guard90": {
+              "met_opened": 81,
+              "met_closed": 43,
+              "eligible": 246,
+              "attempts": 237
+            },
+            "guard120": {
+              "met_opened": 59,
+              "met_closed": 29,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "on_time": {
+              "met_opened": 82,
+              "met_closed": 41,
+              "eligible": 246,
+              "attempts": 244
+            },
+            "fault_progress": {
+              "met_opened": 60,
+              "met_closed": 26,
+              "eligible": 246,
+              "attempts": 247
+            },
+            "forecast": {
+              "met_opened": 55,
+              "met_closed": 30,
+              "eligible": 246,
+              "attempts": 245
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 70,
+              "met_closed": 31,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "age3": {
+              "met_opened": 74,
+              "met_closed": 37,
+              "eligible": 208,
+              "attempts": 208
+            },
+            "guard0": {
+              "met_opened": 38,
+              "met_closed": 20,
+              "eligible": 208,
+              "attempts": 71
+            },
+            "guard30": {
+              "met_opened": 87,
+              "met_closed": 44,
+              "eligible": 208,
+              "attempts": 192
+            },
+            "guard45": {
+              "met_opened": 84,
+              "met_closed": 43,
+              "eligible": 208,
+              "attempts": 201
+            },
+            "guard60": {
+              "met_opened": 90,
+              "met_closed": 48,
+              "eligible": 208,
+              "attempts": 212
+            },
+            "guard90": {
+              "met_opened": 86,
+              "met_closed": 47,
+              "eligible": 208,
+              "attempts": 212
+            },
+            "guard120": {
+              "met_opened": 70,
+              "met_closed": 31,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "on_time": {
+              "met_opened": 81,
+              "met_closed": 47,
+              "eligible": 208,
+              "attempts": 210
+            },
+            "fault_progress": {
+              "met_opened": 77,
+              "met_closed": 33,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "forecast": {
+              "met_opened": 69,
+              "met_closed": 39,
+              "eligible": 208,
+              "attempts": 213
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 86,
+              "met_closed": 41,
+              "eligible": 247,
+              "attempts": 250
+            },
+            "age3": {
+              "met_opened": 93,
+              "met_closed": 53,
+              "eligible": 247,
+              "attempts": 237
+            },
+            "guard0": {
+              "met_opened": 39,
+              "met_closed": 17,
+              "eligible": 247,
+              "attempts": 74
+            },
+            "guard30": {
+              "met_opened": 88,
+              "met_closed": 43,
+              "eligible": 247,
+              "attempts": 197
+            },
+            "guard45": {
+              "met_opened": 86,
+              "met_closed": 43,
+              "eligible": 247,
+              "attempts": 209
+            },
+            "guard60": {
+              "met_opened": 101,
+              "met_closed": 53,
+              "eligible": 247,
+              "attempts": 236
+            },
+            "guard90": {
+              "met_opened": 93,
+              "met_closed": 44,
+              "eligible": 247,
+              "attempts": 243
+            },
+            "guard120": {
+              "met_opened": 86,
+              "met_closed": 41,
+              "eligible": 247,
+              "attempts": 250
+            },
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 52,
+              "eligible": 247,
+              "attempts": 243
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 42,
+              "eligible": 247,
+              "attempts": 249
+            },
+            "forecast": {
+              "met_opened": 83,
+              "met_closed": 50,
+              "eligible": 247,
+              "attempts": 246
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 88,
+              "met_closed": 46,
+              "eligible": 259,
+              "attempts": 259
+            },
+            "age3": {
+              "met_opened": 99,
+              "met_closed": 58,
+              "eligible": 259,
+              "attempts": 241
+            },
+            "guard0": {
+              "met_opened": 38,
+              "met_closed": 21,
+              "eligible": 259,
+              "attempts": 81
+            },
+            "guard30": {
+              "met_opened": 101,
+              "met_closed": 54,
+              "eligible": 259,
+              "attempts": 215
+            },
+            "guard45": {
+              "met_opened": 110,
+              "met_closed": 61,
+              "eligible": 259,
+              "attempts": 233
+            },
+            "guard60": {
+              "met_opened": 115,
+              "met_closed": 64,
+              "eligible": 259,
+              "attempts": 245
+            },
+            "guard90": {
+              "met_opened": 99,
+              "met_closed": 55,
+              "eligible": 259,
+              "attempts": 249
+            },
+            "guard120": {
+              "met_opened": 88,
+              "met_closed": 46,
+              "eligible": 259,
+              "attempts": 259
+            },
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 61,
+              "eligible": 259,
+              "attempts": 253
+            },
+            "fault_progress": {
+              "met_opened": 90,
+              "met_closed": 48,
+              "eligible": 259,
+              "attempts": 256
+            },
+            "forecast": {
+              "met_opened": 86,
+              "met_closed": 47,
+              "eligible": 259,
+              "attempts": 255
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 90,
+              "met_closed": 58,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "age3": {
+              "met_opened": 91,
+              "met_closed": 60,
+              "eligible": 243,
+              "attempts": 228
+            },
+            "guard0": {
+              "met_opened": 25,
+              "met_closed": 12,
+              "eligible": 243,
+              "attempts": 50
+            },
+            "guard30": {
+              "met_opened": 107,
+              "met_closed": 62,
+              "eligible": 243,
+              "attempts": 214
+            },
+            "guard45": {
+              "met_opened": 108,
+              "met_closed": 66,
+              "eligible": 243,
+              "attempts": 225
+            },
+            "guard60": {
+              "met_opened": 114,
+              "met_closed": 69,
+              "eligible": 243,
+              "attempts": 232
+            },
+            "guard90": {
+              "met_opened": 95,
+              "met_closed": 62,
+              "eligible": 243,
+              "attempts": 245
+            },
+            "guard120": {
+              "met_opened": 90,
+              "met_closed": 58,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 66,
+              "eligible": 243,
+              "attempts": 242
+            },
+            "fault_progress": {
+              "met_opened": 102,
+              "met_closed": 62,
+              "eligible": 243,
+              "attempts": 248
+            },
+            "forecast": {
+              "met_opened": 84,
+              "met_closed": 53,
+              "eligible": 243,
+              "attempts": 247
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 78,
+              "met_closed": 40,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "age3": {
+              "met_opened": 75,
+              "met_closed": 40,
+              "eligible": 193,
+              "attempts": 195
+            },
+            "guard0": {
+              "met_opened": 38,
+              "met_closed": 21,
+              "eligible": 193,
+              "attempts": 65
+            },
+            "guard30": {
+              "met_opened": 83,
+              "met_closed": 44,
+              "eligible": 193,
+              "attempts": 179
+            },
+            "guard45": {
+              "met_opened": 79,
+              "met_closed": 37,
+              "eligible": 193,
+              "attempts": 189
+            },
+            "guard60": {
+              "met_opened": 89,
+              "met_closed": 48,
+              "eligible": 193,
+              "attempts": 200
+            },
+            "guard90": {
+              "met_opened": 93,
+              "met_closed": 54,
+              "eligible": 193,
+              "attempts": 202
+            },
+            "guard120": {
+              "met_opened": 78,
+              "met_closed": 40,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "on_time": {
+              "met_opened": 86,
+              "met_closed": 47,
+              "eligible": 193,
+              "attempts": 202
+            },
+            "fault_progress": {
+              "met_opened": 79,
+              "met_closed": 39,
+              "eligible": 193,
+              "attempts": 206
+            },
+            "forecast": {
+              "met_opened": 74,
+              "met_closed": 46,
+              "eligible": 193,
+              "attempts": 208
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 87,
+              "met_closed": 42,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "age3": {
+              "met_opened": 96,
+              "met_closed": 55,
+              "eligible": 255,
+              "attempts": 241
+            },
+            "guard0": {
+              "met_opened": 48,
+              "met_closed": 26,
+              "eligible": 255,
+              "attempts": 70
+            },
+            "guard30": {
+              "met_opened": 97,
+              "met_closed": 53,
+              "eligible": 255,
+              "attempts": 205
+            },
+            "guard45": {
+              "met_opened": 111,
+              "met_closed": 61,
+              "eligible": 255,
+              "attempts": 222
+            },
+            "guard60": {
+              "met_opened": 108,
+              "met_closed": 60,
+              "eligible": 255,
+              "attempts": 236
+            },
+            "guard90": {
+              "met_opened": 94,
+              "met_closed": 54,
+              "eligible": 255,
+              "attempts": 238
+            },
+            "guard120": {
+              "met_opened": 87,
+              "met_closed": 42,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "on_time": {
+              "met_opened": 102,
+              "met_closed": 63,
+              "eligible": 255,
+              "attempts": 246
+            },
+            "fault_progress": {
+              "met_opened": 93,
+              "met_closed": 44,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "forecast": {
+              "met_opened": 80,
+              "met_closed": 48,
+              "eligible": 255,
+              "attempts": 244
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 67,
+              "met_closed": 34,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "age3": {
+              "met_opened": 72,
+              "met_closed": 48,
+              "eligible": 182,
+              "attempts": 193
+            },
+            "guard0": {
+              "met_opened": 35,
+              "met_closed": 15,
+              "eligible": 182,
+              "attempts": 66
+            },
+            "guard30": {
+              "met_opened": 75,
+              "met_closed": 35,
+              "eligible": 182,
+              "attempts": 168
+            },
+            "guard45": {
+              "met_opened": 83,
+              "met_closed": 45,
+              "eligible": 182,
+              "attempts": 180
+            },
+            "guard60": {
+              "met_opened": 81,
+              "met_closed": 41,
+              "eligible": 182,
+              "attempts": 194
+            },
+            "guard90": {
+              "met_opened": 81,
+              "met_closed": 47,
+              "eligible": 182,
+              "attempts": 199
+            },
+            "guard120": {
+              "met_opened": 67,
+              "met_closed": 34,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "on_time": {
+              "met_opened": 89,
+              "met_closed": 56,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "fault_progress": {
+              "met_opened": 74,
+              "met_closed": 36,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "forecast": {
+              "met_opened": 64,
+              "met_closed": 42,
+              "eligible": 182,
+              "attempts": 202
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 84,
+              "met_closed": 42,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "age3": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 255,
+              "attempts": 240
+            },
+            "guard0": {
+              "met_opened": 34,
+              "met_closed": 16,
+              "eligible": 255,
+              "attempts": 81
+            },
+            "guard30": {
+              "met_opened": 82,
+              "met_closed": 38,
+              "eligible": 255,
+              "attempts": 211
+            },
+            "guard45": {
+              "met_opened": 98,
+              "met_closed": 48,
+              "eligible": 255,
+              "attempts": 233
+            },
+            "guard60": {
+              "met_opened": 95,
+              "met_closed": 54,
+              "eligible": 255,
+              "attempts": 238
+            },
+            "guard90": {
+              "met_opened": 103,
+              "met_closed": 59,
+              "eligible": 255,
+              "attempts": 245
+            },
+            "guard120": {
+              "met_opened": 84,
+              "met_closed": 42,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 65,
+              "eligible": 255,
+              "attempts": 251
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 46,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "forecast": {
+              "met_opened": 81,
+              "met_closed": 51,
+              "eligible": 255,
+              "attempts": 246
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 250000,
+      "journeys": {
+        "1": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 61,
+              "met_closed": 23,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "age3": {
+              "met_opened": 78,
+              "met_closed": 46,
+              "eligible": 229,
+              "attempts": 225
+            },
+            "guard0": {
+              "met_opened": 31,
+              "met_closed": 17,
+              "eligible": 229,
+              "attempts": 70
+            },
+            "guard30": {
+              "met_opened": 74,
+              "met_closed": 36,
+              "eligible": 229,
+              "attempts": 202
+            },
+            "guard45": {
+              "met_opened": 71,
+              "met_closed": 39,
+              "eligible": 229,
+              "attempts": 215
+            },
+            "guard60": {
+              "met_opened": 97,
+              "met_closed": 52,
+              "eligible": 229,
+              "attempts": 227
+            },
+            "guard90": {
+              "met_opened": 97,
+              "met_closed": 47,
+              "eligible": 229,
+              "attempts": 231
+            },
+            "guard120": {
+              "met_opened": 61,
+              "met_closed": 23,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 56,
+              "eligible": 229,
+              "attempts": 229
+            },
+            "fault_progress": {
+              "met_opened": 93,
+              "met_closed": 37,
+              "eligible": 229,
+              "attempts": 235
+            },
+            "forecast": {
+              "met_opened": 86,
+              "met_closed": 45,
+              "eligible": 229,
+              "attempts": 230
+            }
+          }
+        },
+        "2": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 70,
+              "met_closed": 34,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "age3": {
+              "met_opened": 86,
+              "met_closed": 47,
+              "eligible": 179,
+              "attempts": 179
+            },
+            "guard0": {
+              "met_opened": 27,
+              "met_closed": 14,
+              "eligible": 179,
+              "attempts": 44
+            },
+            "guard30": {
+              "met_opened": 71,
+              "met_closed": 36,
+              "eligible": 179,
+              "attempts": 159
+            },
+            "guard45": {
+              "met_opened": 76,
+              "met_closed": 39,
+              "eligible": 179,
+              "attempts": 165
+            },
+            "guard60": {
+              "met_opened": 82,
+              "met_closed": 44,
+              "eligible": 179,
+              "attempts": 180
+            },
+            "guard90": {
+              "met_opened": 75,
+              "met_closed": 47,
+              "eligible": 179,
+              "attempts": 186
+            },
+            "guard120": {
+              "met_opened": 70,
+              "met_closed": 34,
+              "eligible": 179,
+              "attempts": 200
+            },
+            "on_time": {
+              "met_opened": 75,
+              "met_closed": 37,
+              "eligible": 179,
+              "attempts": 196
+            },
+            "fault_progress": {
+              "met_opened": 68,
+              "met_closed": 29,
+              "eligible": 179,
+              "attempts": 198
+            },
+            "forecast": {
+              "met_opened": 63,
+              "met_closed": 38,
+              "eligible": 179,
+              "attempts": 195
+            }
+          }
+        },
+        "3": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 100,
+              "met_closed": 59,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "age3": {
+              "met_opened": 102,
+              "met_closed": 66,
+              "eligible": 251,
+              "attempts": 245
+            },
+            "guard0": {
+              "met_opened": 48,
+              "met_closed": 24,
+              "eligible": 251,
+              "attempts": 72
+            },
+            "guard30": {
+              "met_opened": 96,
+              "met_closed": 51,
+              "eligible": 251,
+              "attempts": 220
+            },
+            "guard45": {
+              "met_opened": 96,
+              "met_closed": 57,
+              "eligible": 251,
+              "attempts": 237
+            },
+            "guard60": {
+              "met_opened": 108,
+              "met_closed": 64,
+              "eligible": 251,
+              "attempts": 249
+            },
+            "guard90": {
+              "met_opened": 111,
+              "met_closed": 72,
+              "eligible": 251,
+              "attempts": 254
+            },
+            "guard120": {
+              "met_opened": 100,
+              "met_closed": 59,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 71,
+              "eligible": 251,
+              "attempts": 255
+            },
+            "fault_progress": {
+              "met_opened": 116,
+              "met_closed": 65,
+              "eligible": 251,
+              "attempts": 258
+            },
+            "forecast": {
+              "met_opened": 89,
+              "met_closed": 58,
+              "eligible": 251,
+              "attempts": 257
+            }
+          }
+        },
+        "4": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 99,
+              "met_closed": 47,
+              "eligible": 263,
+              "attempts": 263
+            },
+            "age3": {
+              "met_opened": 104,
+              "met_closed": 59,
+              "eligible": 263,
+              "attempts": 248
+            },
+            "guard0": {
+              "met_opened": 45,
+              "met_closed": 23,
+              "eligible": 263,
+              "attempts": 82
+            },
+            "guard30": {
+              "met_opened": 115,
+              "met_closed": 62,
+              "eligible": 263,
+              "attempts": 222
+            },
+            "guard45": {
+              "met_opened": 111,
+              "met_closed": 63,
+              "eligible": 263,
+              "attempts": 233
+            },
+            "guard60": {
+              "met_opened": 118,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 248
+            },
+            "guard90": {
+              "met_opened": 112,
+              "met_closed": 69,
+              "eligible": 263,
+              "attempts": 248
+            },
+            "guard120": {
+              "met_opened": 99,
+              "met_closed": 47,
+              "eligible": 263,
+              "attempts": 263
+            },
+            "on_time": {
+              "met_opened": 113,
+              "met_closed": 64,
+              "eligible": 263,
+              "attempts": 258
+            },
+            "fault_progress": {
+              "met_opened": 101,
+              "met_closed": 56,
+              "eligible": 263,
+              "attempts": 263
+            },
+            "forecast": {
+              "met_opened": 88,
+              "met_closed": 62,
+              "eligible": 263,
+              "attempts": 253
+            }
+          }
+        },
+        "5": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 91,
+              "met_closed": 49,
+              "eligible": 250,
+              "attempts": 262
+            },
+            "age3": {
+              "met_opened": 103,
+              "met_closed": 65,
+              "eligible": 250,
+              "attempts": 236
+            },
+            "guard0": {
+              "met_opened": 42,
+              "met_closed": 21,
+              "eligible": 250,
+              "attempts": 90
+            },
+            "guard30": {
+              "met_opened": 94,
+              "met_closed": 49,
+              "eligible": 250,
+              "attempts": 219
+            },
+            "guard45": {
+              "met_opened": 108,
+              "met_closed": 64,
+              "eligible": 250,
+              "attempts": 233
+            },
+            "guard60": {
+              "met_opened": 104,
+              "met_closed": 60,
+              "eligible": 250,
+              "attempts": 252
+            },
+            "guard90": {
+              "met_opened": 103,
+              "met_closed": 57,
+              "eligible": 250,
+              "attempts": 256
+            },
+            "guard120": {
+              "met_opened": 91,
+              "met_closed": 49,
+              "eligible": 250,
+              "attempts": 262
+            },
+            "on_time": {
+              "met_opened": 111,
+              "met_closed": 59,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "fault_progress": {
+              "met_opened": 95,
+              "met_closed": 50,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "forecast": {
+              "met_opened": 91,
+              "met_closed": 56,
+              "eligible": 250,
+              "attempts": 259
+            }
+          }
+        },
+        "6": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 96,
+              "met_closed": 53,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "age3": {
+              "met_opened": 99,
+              "met_closed": 69,
+              "eligible": 250,
+              "attempts": 250
+            },
+            "guard0": {
+              "met_opened": 54,
+              "met_closed": 28,
+              "eligible": 250,
+              "attempts": 87
+            },
+            "guard30": {
+              "met_opened": 112,
+              "met_closed": 64,
+              "eligible": 250,
+              "attempts": 214
+            },
+            "guard45": {
+              "met_opened": 117,
+              "met_closed": 65,
+              "eligible": 250,
+              "attempts": 223
+            },
+            "guard60": {
+              "met_opened": 106,
+              "met_closed": 61,
+              "eligible": 250,
+              "attempts": 253
+            },
+            "guard90": {
+              "met_opened": 99,
+              "met_closed": 62,
+              "eligible": 250,
+              "attempts": 254
+            },
+            "guard120": {
+              "met_opened": 96,
+              "met_closed": 53,
+              "eligible": 250,
+              "attempts": 261
+            },
+            "on_time": {
+              "met_opened": 114,
+              "met_closed": 60,
+              "eligible": 250,
+              "attempts": 258
+            },
+            "fault_progress": {
+              "met_opened": 102,
+              "met_closed": 55,
+              "eligible": 250,
+              "attempts": 260
+            },
+            "forecast": {
+              "met_opened": 93,
+              "met_closed": 59,
+              "eligible": 250,
+              "attempts": 257
+            }
+          }
+        },
+        "7": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 84,
+              "met_closed": 46,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "age3": {
+              "met_opened": 95,
+              "met_closed": 51,
+              "eligible": 254,
+              "attempts": 254
+            },
+            "guard0": {
+              "met_opened": 42,
+              "met_closed": 21,
+              "eligible": 254,
+              "attempts": 73
+            },
+            "guard30": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 254,
+              "attempts": 218
+            },
+            "guard45": {
+              "met_opened": 102,
+              "met_closed": 51,
+              "eligible": 254,
+              "attempts": 247
+            },
+            "guard60": {
+              "met_opened": 97,
+              "met_closed": 44,
+              "eligible": 254,
+              "attempts": 257
+            },
+            "guard90": {
+              "met_opened": 85,
+              "met_closed": 50,
+              "eligible": 254,
+              "attempts": 260
+            },
+            "guard120": {
+              "met_opened": 84,
+              "met_closed": 46,
+              "eligible": 254,
+              "attempts": 267
+            },
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 53,
+              "eligible": 254,
+              "attempts": 257
+            },
+            "fault_progress": {
+              "met_opened": 101,
+              "met_closed": 52,
+              "eligible": 254,
+              "attempts": 263
+            },
+            "forecast": {
+              "met_opened": 76,
+              "met_closed": 48,
+              "eligible": 254,
+              "attempts": 261
+            }
+          }
+        },
+        "8": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 67,
+              "met_closed": 31,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "age3": {
+              "met_opened": 68,
+              "met_closed": 35,
+              "eligible": 223,
+              "attempts": 226
+            },
+            "guard0": {
+              "met_opened": 32,
+              "met_closed": 15,
+              "eligible": 223,
+              "attempts": 76
+            },
+            "guard30": {
+              "met_opened": 63,
+              "met_closed": 30,
+              "eligible": 223,
+              "attempts": 201
+            },
+            "guard45": {
+              "met_opened": 71,
+              "met_closed": 31,
+              "eligible": 223,
+              "attempts": 214
+            },
+            "guard60": {
+              "met_opened": 76,
+              "met_closed": 30,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "guard90": {
+              "met_opened": 75,
+              "met_closed": 38,
+              "eligible": 223,
+              "attempts": 231
+            },
+            "guard120": {
+              "met_opened": 67,
+              "met_closed": 31,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 43,
+              "eligible": 223,
+              "attempts": 230
+            },
+            "fault_progress": {
+              "met_opened": 76,
+              "met_closed": 33,
+              "eligible": 223,
+              "attempts": 233
+            },
+            "forecast": {
+              "met_opened": 63,
+              "met_closed": 34,
+              "eligible": 223,
+              "attempts": 229
+            }
+          }
+        },
+        "9": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 65,
+              "met_closed": 29,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "age3": {
+              "met_opened": 75,
+              "met_closed": 39,
+              "eligible": 223,
+              "attempts": 222
+            },
+            "guard0": {
+              "met_opened": 15,
+              "met_closed": 9,
+              "eligible": 223,
+              "attempts": 55
+            },
+            "guard30": {
+              "met_opened": 72,
+              "met_closed": 35,
+              "eligible": 223,
+              "attempts": 178
+            },
+            "guard45": {
+              "met_opened": 79,
+              "met_closed": 43,
+              "eligible": 223,
+              "attempts": 195
+            },
+            "guard60": {
+              "met_opened": 78,
+              "met_closed": 40,
+              "eligible": 223,
+              "attempts": 207
+            },
+            "guard90": {
+              "met_opened": 79,
+              "met_closed": 38,
+              "eligible": 223,
+              "attempts": 215
+            },
+            "guard120": {
+              "met_opened": 65,
+              "met_closed": 29,
+              "eligible": 223,
+              "attempts": 224
+            },
+            "on_time": {
+              "met_opened": 86,
+              "met_closed": 42,
+              "eligible": 223,
+              "attempts": 220
+            },
+            "fault_progress": {
+              "met_opened": 71,
+              "met_closed": 33,
+              "eligible": 223,
+              "attempts": 223
+            },
+            "forecast": {
+              "met_opened": 64,
+              "met_closed": 37,
+              "eligible": 223,
+              "attempts": 217
+            }
+          }
+        },
+        "10": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 69,
+              "met_closed": 27,
+              "eligible": 233,
+              "attempts": 240
+            },
+            "age3": {
+              "met_opened": 58,
+              "met_closed": 29,
+              "eligible": 233,
+              "attempts": 232
+            },
+            "guard0": {
+              "met_opened": 19,
+              "met_closed": 9,
+              "eligible": 233,
+              "attempts": 56
+            },
+            "guard30": {
+              "met_opened": 70,
+              "met_closed": 33,
+              "eligible": 233,
+              "attempts": 206
+            },
+            "guard45": {
+              "met_opened": 80,
+              "met_closed": 43,
+              "eligible": 233,
+              "attempts": 218
+            },
+            "guard60": {
+              "met_opened": 76,
+              "met_closed": 38,
+              "eligible": 233,
+              "attempts": 229
+            },
+            "guard90": {
+              "met_opened": 79,
+              "met_closed": 43,
+              "eligible": 233,
+              "attempts": 232
+            },
+            "guard120": {
+              "met_opened": 69,
+              "met_closed": 27,
+              "eligible": 233,
+              "attempts": 240
+            },
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 58,
+              "eligible": 233,
+              "attempts": 232
+            },
+            "fault_progress": {
+              "met_opened": 67,
+              "met_closed": 29,
+              "eligible": 233,
+              "attempts": 233
+            },
+            "forecast": {
+              "met_opened": 63,
+              "met_closed": 39,
+              "eligible": 233,
+              "attempts": 232
+            }
+          }
+        },
+        "11": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 60,
+              "met_closed": 26,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "age3": {
+              "met_opened": 80,
+              "met_closed": 41,
+              "eligible": 211,
+              "attempts": 208
+            },
+            "guard0": {
+              "met_opened": 35,
+              "met_closed": 16,
+              "eligible": 211,
+              "attempts": 65
+            },
+            "guard30": {
+              "met_opened": 72,
+              "met_closed": 33,
+              "eligible": 211,
+              "attempts": 182
+            },
+            "guard45": {
+              "met_opened": 79,
+              "met_closed": 37,
+              "eligible": 211,
+              "attempts": 200
+            },
+            "guard60": {
+              "met_opened": 82,
+              "met_closed": 39,
+              "eligible": 211,
+              "attempts": 217
+            },
+            "guard90": {
+              "met_opened": 74,
+              "met_closed": 34,
+              "eligible": 211,
+              "attempts": 223
+            },
+            "guard120": {
+              "met_opened": 60,
+              "met_closed": 26,
+              "eligible": 211,
+              "attempts": 233
+            },
+            "on_time": {
+              "met_opened": 70,
+              "met_closed": 33,
+              "eligible": 211,
+              "attempts": 228
+            },
+            "fault_progress": {
+              "met_opened": 66,
+              "met_closed": 25,
+              "eligible": 211,
+              "attempts": 228
+            },
+            "forecast": {
+              "met_opened": 54,
+              "met_closed": 29,
+              "eligible": 211,
+              "attempts": 228
+            }
+          }
+        },
+        "12": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 90,
+              "met_closed": 38,
+              "eligible": 241,
+              "attempts": 251
+            },
+            "age3": {
+              "met_opened": 116,
+              "met_closed": 73,
+              "eligible": 241,
+              "attempts": 232
+            },
+            "guard0": {
+              "met_opened": 25,
+              "met_closed": 12,
+              "eligible": 241,
+              "attempts": 59
+            },
+            "guard30": {
+              "met_opened": 96,
+              "met_closed": 42,
+              "eligible": 241,
+              "attempts": 204
+            },
+            "guard45": {
+              "met_opened": 97,
+              "met_closed": 45,
+              "eligible": 241,
+              "attempts": 225
+            },
+            "guard60": {
+              "met_opened": 106,
+              "met_closed": 49,
+              "eligible": 241,
+              "attempts": 238
+            },
+            "guard90": {
+              "met_opened": 100,
+              "met_closed": 47,
+              "eligible": 241,
+              "attempts": 240
+            },
+            "guard120": {
+              "met_opened": 90,
+              "met_closed": 38,
+              "eligible": 241,
+              "attempts": 251
+            },
+            "on_time": {
+              "met_opened": 116,
+              "met_closed": 56,
+              "eligible": 241,
+              "attempts": 244
+            },
+            "fault_progress": {
+              "met_opened": 98,
+              "met_closed": 42,
+              "eligible": 241,
+              "attempts": 250
+            },
+            "forecast": {
+              "met_opened": 76,
+              "met_closed": 41,
+              "eligible": 241,
+              "attempts": 243
+            }
+          }
+        },
+        "13": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 74,
+              "met_closed": 29,
+              "eligible": 223,
+              "attempts": 241
+            },
+            "age3": {
+              "met_opened": 98,
+              "met_closed": 54,
+              "eligible": 223,
+              "attempts": 228
+            },
+            "guard0": {
+              "met_opened": 40,
+              "met_closed": 20,
+              "eligible": 223,
+              "attempts": 85
+            },
+            "guard30": {
+              "met_opened": 96,
+              "met_closed": 47,
+              "eligible": 223,
+              "attempts": 217
+            },
+            "guard45": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 223,
+              "attempts": 228
+            },
+            "guard60": {
+              "met_opened": 92,
+              "met_closed": 52,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "guard90": {
+              "met_opened": 96,
+              "met_closed": 46,
+              "eligible": 223,
+              "attempts": 238
+            },
+            "guard120": {
+              "met_opened": 74,
+              "met_closed": 29,
+              "eligible": 223,
+              "attempts": 241
+            },
+            "on_time": {
+              "met_opened": 95,
+              "met_closed": 48,
+              "eligible": 223,
+              "attempts": 236
+            },
+            "fault_progress": {
+              "met_opened": 81,
+              "met_closed": 32,
+              "eligible": 223,
+              "attempts": 239
+            },
+            "forecast": {
+              "met_opened": 65,
+              "met_closed": 39,
+              "eligible": 223,
+              "attempts": 235
+            }
+          }
+        },
+        "14": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 93,
+              "met_closed": 44,
+              "eligible": 254,
+              "attempts": 259
+            },
+            "age3": {
+              "met_opened": 101,
+              "met_closed": 63,
+              "eligible": 254,
+              "attempts": 240
+            },
+            "guard0": {
+              "met_opened": 34,
+              "met_closed": 17,
+              "eligible": 254,
+              "attempts": 57
+            },
+            "guard30": {
+              "met_opened": 108,
+              "met_closed": 57,
+              "eligible": 254,
+              "attempts": 203
+            },
+            "guard45": {
+              "met_opened": 113,
+              "met_closed": 60,
+              "eligible": 254,
+              "attempts": 230
+            },
+            "guard60": {
+              "met_opened": 113,
+              "met_closed": 61,
+              "eligible": 254,
+              "attempts": 245
+            },
+            "guard90": {
+              "met_opened": 109,
+              "met_closed": 58,
+              "eligible": 254,
+              "attempts": 249
+            },
+            "guard120": {
+              "met_opened": 93,
+              "met_closed": 44,
+              "eligible": 254,
+              "attempts": 259
+            },
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 63,
+              "eligible": 254,
+              "attempts": 253
+            },
+            "fault_progress": {
+              "met_opened": 100,
+              "met_closed": 50,
+              "eligible": 254,
+              "attempts": 259
+            },
+            "forecast": {
+              "met_opened": 91,
+              "met_closed": 54,
+              "eligible": 254,
+              "attempts": 258
+            }
+          }
+        },
+        "15": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 80,
+              "met_closed": 33,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "age3": {
+              "met_opened": 110,
+              "met_closed": 66,
+              "eligible": 253,
+              "attempts": 233
+            },
+            "guard0": {
+              "met_opened": 45,
+              "met_closed": 20,
+              "eligible": 253,
+              "attempts": 73
+            },
+            "guard30": {
+              "met_opened": 97,
+              "met_closed": 51,
+              "eligible": 253,
+              "attempts": 217
+            },
+            "guard45": {
+              "met_opened": 104,
+              "met_closed": 52,
+              "eligible": 253,
+              "attempts": 238
+            },
+            "guard60": {
+              "met_opened": 104,
+              "met_closed": 56,
+              "eligible": 253,
+              "attempts": 240
+            },
+            "guard90": {
+              "met_opened": 95,
+              "met_closed": 50,
+              "eligible": 253,
+              "attempts": 249
+            },
+            "guard120": {
+              "met_opened": 80,
+              "met_closed": 33,
+              "eligible": 253,
+              "attempts": 256
+            },
+            "on_time": {
+              "met_opened": 102,
+              "met_closed": 56,
+              "eligible": 253,
+              "attempts": 249
+            },
+            "fault_progress": {
+              "met_opened": 88,
+              "met_closed": 42,
+              "eligible": 253,
+              "attempts": 254
+            },
+            "forecast": {
+              "met_opened": 74,
+              "met_closed": 50,
+              "eligible": 253,
+              "attempts": 251
+            }
+          }
+        },
+        "16": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 75,
+              "met_closed": 27,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "age3": {
+              "met_opened": 86,
+              "met_closed": 46,
+              "eligible": 195,
+              "attempts": 202
+            },
+            "guard0": {
+              "met_opened": 21,
+              "met_closed": 8,
+              "eligible": 195,
+              "attempts": 68
+            },
+            "guard30": {
+              "met_opened": 90,
+              "met_closed": 43,
+              "eligible": 195,
+              "attempts": 185
+            },
+            "guard45": {
+              "met_opened": 87,
+              "met_closed": 43,
+              "eligible": 195,
+              "attempts": 193
+            },
+            "guard60": {
+              "met_opened": 88,
+              "met_closed": 43,
+              "eligible": 195,
+              "attempts": 199
+            },
+            "guard90": {
+              "met_opened": 80,
+              "met_closed": 40,
+              "eligible": 195,
+              "attempts": 207
+            },
+            "guard120": {
+              "met_opened": 75,
+              "met_closed": 27,
+              "eligible": 195,
+              "attempts": 213
+            },
+            "on_time": {
+              "met_opened": 87,
+              "met_closed": 46,
+              "eligible": 195,
+              "attempts": 210
+            },
+            "fault_progress": {
+              "met_opened": 76,
+              "met_closed": 32,
+              "eligible": 195,
+              "attempts": 212
+            },
+            "forecast": {
+              "met_opened": 65,
+              "met_closed": 36,
+              "eligible": 195,
+              "attempts": 210
+            }
+          }
+        },
+        "17": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 102,
+              "met_closed": 49,
+              "eligible": 248,
+              "attempts": 259
+            },
+            "age3": {
+              "met_opened": 105,
+              "met_closed": 62,
+              "eligible": 248,
+              "attempts": 240
+            },
+            "guard0": {
+              "met_opened": 44,
+              "met_closed": 22,
+              "eligible": 248,
+              "attempts": 72
+            },
+            "guard30": {
+              "met_opened": 121,
+              "met_closed": 61,
+              "eligible": 248,
+              "attempts": 202
+            },
+            "guard45": {
+              "met_opened": 118,
+              "met_closed": 59,
+              "eligible": 248,
+              "attempts": 221
+            },
+            "guard60": {
+              "met_opened": 116,
+              "met_closed": 57,
+              "eligible": 248,
+              "attempts": 241
+            },
+            "guard90": {
+              "met_opened": 113,
+              "met_closed": 57,
+              "eligible": 248,
+              "attempts": 250
+            },
+            "guard120": {
+              "met_opened": 102,
+              "met_closed": 49,
+              "eligible": 248,
+              "attempts": 259
+            },
+            "on_time": {
+              "met_opened": 105,
+              "met_closed": 51,
+              "eligible": 248,
+              "attempts": 242
+            },
+            "fault_progress": {
+              "met_opened": 93,
+              "met_closed": 43,
+              "eligible": 248,
+              "attempts": 249
+            },
+            "forecast": {
+              "met_opened": 81,
+              "met_closed": 46,
+              "eligible": 248,
+              "attempts": 252
+            }
+          }
+        },
+        "18": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 78,
+              "met_closed": 31,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "age3": {
+              "met_opened": 86,
+              "met_closed": 48,
+              "eligible": 210,
+              "attempts": 218
+            },
+            "guard0": {
+              "met_opened": 27,
+              "met_closed": 14,
+              "eligible": 210,
+              "attempts": 67
+            },
+            "guard30": {
+              "met_opened": 91,
+              "met_closed": 40,
+              "eligible": 210,
+              "attempts": 219
+            },
+            "guard45": {
+              "met_opened": 93,
+              "met_closed": 38,
+              "eligible": 210,
+              "attempts": 223
+            },
+            "guard60": {
+              "met_opened": 102,
+              "met_closed": 47,
+              "eligible": 210,
+              "attempts": 222
+            },
+            "guard90": {
+              "met_opened": 92,
+              "met_closed": 45,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "guard120": {
+              "met_opened": 78,
+              "met_closed": 31,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 62,
+              "eligible": 210,
+              "attempts": 225
+            },
+            "fault_progress": {
+              "met_opened": 77,
+              "met_closed": 35,
+              "eligible": 210,
+              "attempts": 227
+            },
+            "forecast": {
+              "met_opened": 64,
+              "met_closed": 41,
+              "eligible": 210,
+              "attempts": 226
+            }
+          }
+        },
+        "19": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 94,
+              "met_closed": 48,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "age3": {
+              "met_opened": 74,
+              "met_closed": 44,
+              "eligible": 273,
+              "attempts": 253
+            },
+            "guard0": {
+              "met_opened": 51,
+              "met_closed": 25,
+              "eligible": 273,
+              "attempts": 76
+            },
+            "guard30": {
+              "met_opened": 120,
+              "met_closed": 62,
+              "eligible": 273,
+              "attempts": 237
+            },
+            "guard45": {
+              "met_opened": 112,
+              "met_closed": 55,
+              "eligible": 273,
+              "attempts": 249
+            },
+            "guard60": {
+              "met_opened": 107,
+              "met_closed": 55,
+              "eligible": 273,
+              "attempts": 256
+            },
+            "guard90": {
+              "met_opened": 105,
+              "met_closed": 56,
+              "eligible": 273,
+              "attempts": 259
+            },
+            "guard120": {
+              "met_opened": 94,
+              "met_closed": 48,
+              "eligible": 273,
+              "attempts": 264
+            },
+            "on_time": {
+              "met_opened": 108,
+              "met_closed": 68,
+              "eligible": 273,
+              "attempts": 259
+            },
+            "fault_progress": {
+              "met_opened": 90,
+              "met_closed": 49,
+              "eligible": 273,
+              "attempts": 263
+            },
+            "forecast": {
+              "met_opened": 78,
+              "met_closed": 54,
+              "eligible": 273,
+              "attempts": 263
+            }
+          }
+        },
+        "20": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 73,
+              "met_closed": 36,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "age3": {
+              "met_opened": 88,
+              "met_closed": 44,
+              "eligible": 215,
+              "attempts": 216
+            },
+            "guard0": {
+              "met_opened": 38,
+              "met_closed": 20,
+              "eligible": 215,
+              "attempts": 65
+            },
+            "guard30": {
+              "met_opened": 102,
+              "met_closed": 55,
+              "eligible": 215,
+              "attempts": 203
+            },
+            "guard45": {
+              "met_opened": 89,
+              "met_closed": 43,
+              "eligible": 215,
+              "attempts": 215
+            },
+            "guard60": {
+              "met_opened": 88,
+              "met_closed": 45,
+              "eligible": 215,
+              "attempts": 221
+            },
+            "guard90": {
+              "met_opened": 88,
+              "met_closed": 51,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "guard120": {
+              "met_opened": 73,
+              "met_closed": 36,
+              "eligible": 215,
+              "attempts": 224
+            },
+            "on_time": {
+              "met_opened": 97,
+              "met_closed": 51,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "fault_progress": {
+              "met_opened": 78,
+              "met_closed": 34,
+              "eligible": 215,
+              "attempts": 223
+            },
+            "forecast": {
+              "met_opened": 66,
+              "met_closed": 40,
+              "eligible": 215,
+              "attempts": 223
+            }
+          }
+        },
+        "21": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 86,
+              "met_closed": 38,
+              "eligible": 266,
+              "attempts": 265
+            },
+            "age3": {
+              "met_opened": 87,
+              "met_closed": 50,
+              "eligible": 266,
+              "attempts": 246
+            },
+            "guard0": {
+              "met_opened": 38,
+              "met_closed": 19,
+              "eligible": 266,
+              "attempts": 71
+            },
+            "guard30": {
+              "met_opened": 92,
+              "met_closed": 51,
+              "eligible": 266,
+              "attempts": 213
+            },
+            "guard45": {
+              "met_opened": 96,
+              "met_closed": 52,
+              "eligible": 266,
+              "attempts": 231
+            },
+            "guard60": {
+              "met_opened": 96,
+              "met_closed": 52,
+              "eligible": 266,
+              "attempts": 247
+            },
+            "guard90": {
+              "met_opened": 95,
+              "met_closed": 56,
+              "eligible": 266,
+              "attempts": 248
+            },
+            "guard120": {
+              "met_opened": 86,
+              "met_closed": 38,
+              "eligible": 266,
+              "attempts": 265
+            },
+            "on_time": {
+              "met_opened": 94,
+              "met_closed": 51,
+              "eligible": 266,
+              "attempts": 254
+            },
+            "fault_progress": {
+              "met_opened": 84,
+              "met_closed": 40,
+              "eligible": 266,
+              "attempts": 258
+            },
+            "forecast": {
+              "met_opened": 75,
+              "met_closed": 44,
+              "eligible": 266,
+              "attempts": 260
+            }
+          }
+        },
+        "22": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 76,
+              "met_closed": 31,
+              "eligible": 203,
+              "attempts": 219
+            },
+            "age3": {
+              "met_opened": 84,
+              "met_closed": 48,
+              "eligible": 203,
+              "attempts": 210
+            },
+            "guard0": {
+              "met_opened": 27,
+              "met_closed": 14,
+              "eligible": 203,
+              "attempts": 67
+            },
+            "guard30": {
+              "met_opened": 89,
+              "met_closed": 37,
+              "eligible": 203,
+              "attempts": 189
+            },
+            "guard45": {
+              "met_opened": 92,
+              "met_closed": 40,
+              "eligible": 203,
+              "attempts": 201
+            },
+            "guard60": {
+              "met_opened": 97,
+              "met_closed": 52,
+              "eligible": 203,
+              "attempts": 212
+            },
+            "guard90": {
+              "met_opened": 90,
+              "met_closed": 50,
+              "eligible": 203,
+              "attempts": 217
+            },
+            "guard120": {
+              "met_opened": 76,
+              "met_closed": 31,
+              "eligible": 203,
+              "attempts": 219
+            },
+            "on_time": {
+              "met_opened": 100,
+              "met_closed": 57,
+              "eligible": 203,
+              "attempts": 215
+            },
+            "fault_progress": {
+              "met_opened": 89,
+              "met_closed": 43,
+              "eligible": 203,
+              "attempts": 218
+            },
+            "forecast": {
+              "met_opened": 67,
+              "met_closed": 42,
+              "eligible": 203,
+              "attempts": 218
+            }
+          }
+        },
+        "23": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 75,
+              "met_closed": 37,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "age3": {
+              "met_opened": 97,
+              "met_closed": 57,
+              "eligible": 246,
+              "attempts": 235
+            },
+            "guard0": {
+              "met_opened": 42,
+              "met_closed": 23,
+              "eligible": 246,
+              "attempts": 76
+            },
+            "guard30": {
+              "met_opened": 98,
+              "met_closed": 54,
+              "eligible": 246,
+              "attempts": 214
+            },
+            "guard45": {
+              "met_opened": 101,
+              "met_closed": 56,
+              "eligible": 246,
+              "attempts": 229
+            },
+            "guard60": {
+              "met_opened": 101,
+              "met_closed": 61,
+              "eligible": 246,
+              "attempts": 237
+            },
+            "guard90": {
+              "met_opened": 102,
+              "met_closed": 64,
+              "eligible": 246,
+              "attempts": 240
+            },
+            "guard120": {
+              "met_opened": 75,
+              "met_closed": 37,
+              "eligible": 246,
+              "attempts": 248
+            },
+            "on_time": {
+              "met_opened": 101,
+              "met_closed": 59,
+              "eligible": 246,
+              "attempts": 240
+            },
+            "fault_progress": {
+              "met_opened": 83,
+              "met_closed": 39,
+              "eligible": 246,
+              "attempts": 244
+            },
+            "forecast": {
+              "met_opened": 70,
+              "met_closed": 40,
+              "eligible": 246,
+              "attempts": 244
+            }
+          }
+        },
+        "24": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 62,
+              "met_closed": 23,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "age3": {
+              "met_opened": 78,
+              "met_closed": 38,
+              "eligible": 208,
+              "attempts": 208
+            },
+            "guard0": {
+              "met_opened": 37,
+              "met_closed": 19,
+              "eligible": 208,
+              "attempts": 69
+            },
+            "guard30": {
+              "met_opened": 86,
+              "met_closed": 43,
+              "eligible": 208,
+              "attempts": 199
+            },
+            "guard45": {
+              "met_opened": 91,
+              "met_closed": 46,
+              "eligible": 208,
+              "attempts": 205
+            },
+            "guard60": {
+              "met_opened": 86,
+              "met_closed": 39,
+              "eligible": 208,
+              "attempts": 212
+            },
+            "guard90": {
+              "met_opened": 83,
+              "met_closed": 42,
+              "eligible": 208,
+              "attempts": 212
+            },
+            "guard120": {
+              "met_opened": 62,
+              "met_closed": 23,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "on_time": {
+              "met_opened": 88,
+              "met_closed": 54,
+              "eligible": 208,
+              "attempts": 210
+            },
+            "fault_progress": {
+              "met_opened": 68,
+              "met_closed": 32,
+              "eligible": 208,
+              "attempts": 213
+            },
+            "forecast": {
+              "met_opened": 65,
+              "met_closed": 37,
+              "eligible": 208,
+              "attempts": 213
+            }
+          }
+        },
+        "25": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 69,
+              "met_closed": 38,
+              "eligible": 247,
+              "attempts": 250
+            },
+            "age3": {
+              "met_opened": 83,
+              "met_closed": 49,
+              "eligible": 247,
+              "attempts": 234
+            },
+            "guard0": {
+              "met_opened": 46,
+              "met_closed": 23,
+              "eligible": 247,
+              "attempts": 75
+            },
+            "guard30": {
+              "met_opened": 85,
+              "met_closed": 45,
+              "eligible": 247,
+              "attempts": 192
+            },
+            "guard45": {
+              "met_opened": 83,
+              "met_closed": 42,
+              "eligible": 247,
+              "attempts": 201
+            },
+            "guard60": {
+              "met_opened": 84,
+              "met_closed": 45,
+              "eligible": 247,
+              "attempts": 233
+            },
+            "guard90": {
+              "met_opened": 80,
+              "met_closed": 38,
+              "eligible": 247,
+              "attempts": 243
+            },
+            "guard120": {
+              "met_opened": 69,
+              "met_closed": 38,
+              "eligible": 247,
+              "attempts": 250
+            },
+            "on_time": {
+              "met_opened": 85,
+              "met_closed": 50,
+              "eligible": 247,
+              "attempts": 246
+            },
+            "fault_progress": {
+              "met_opened": 79,
+              "met_closed": 42,
+              "eligible": 247,
+              "attempts": 247
+            },
+            "forecast": {
+              "met_opened": 75,
+              "met_closed": 46,
+              "eligible": 247,
+              "attempts": 247
+            }
+          }
+        },
+        "26": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 95,
+              "met_closed": 45,
+              "eligible": 259,
+              "attempts": 259
+            },
+            "age3": {
+              "met_opened": 96,
+              "met_closed": 50,
+              "eligible": 259,
+              "attempts": 242
+            },
+            "guard0": {
+              "met_opened": 51,
+              "met_closed": 27,
+              "eligible": 259,
+              "attempts": 83
+            },
+            "guard30": {
+              "met_opened": 118,
+              "met_closed": 63,
+              "eligible": 259,
+              "attempts": 214
+            },
+            "guard45": {
+              "met_opened": 126,
+              "met_closed": 68,
+              "eligible": 259,
+              "attempts": 237
+            },
+            "guard60": {
+              "met_opened": 118,
+              "met_closed": 62,
+              "eligible": 259,
+              "attempts": 252
+            },
+            "guard90": {
+              "met_opened": 102,
+              "met_closed": 62,
+              "eligible": 259,
+              "attempts": 251
+            },
+            "guard120": {
+              "met_opened": 95,
+              "met_closed": 45,
+              "eligible": 259,
+              "attempts": 259
+            },
+            "on_time": {
+              "met_opened": 103,
+              "met_closed": 64,
+              "eligible": 259,
+              "attempts": 253
+            },
+            "fault_progress": {
+              "met_opened": 89,
+              "met_closed": 48,
+              "eligible": 259,
+              "attempts": 255
+            },
+            "forecast": {
+              "met_opened": 85,
+              "met_closed": 51,
+              "eligible": 259,
+              "attempts": 254
+            }
+          }
+        },
+        "27": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 95,
+              "met_closed": 52,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "age3": {
+              "met_opened": 101,
+              "met_closed": 65,
+              "eligible": 243,
+              "attempts": 233
+            },
+            "guard0": {
+              "met_opened": 27,
+              "met_closed": 14,
+              "eligible": 243,
+              "attempts": 50
+            },
+            "guard30": {
+              "met_opened": 93,
+              "met_closed": 55,
+              "eligible": 243,
+              "attempts": 221
+            },
+            "guard45": {
+              "met_opened": 99,
+              "met_closed": 60,
+              "eligible": 243,
+              "attempts": 231
+            },
+            "guard60": {
+              "met_opened": 100,
+              "met_closed": 64,
+              "eligible": 243,
+              "attempts": 244
+            },
+            "guard90": {
+              "met_opened": 92,
+              "met_closed": 63,
+              "eligible": 243,
+              "attempts": 249
+            },
+            "guard120": {
+              "met_opened": 95,
+              "met_closed": 52,
+              "eligible": 243,
+              "attempts": 252
+            },
+            "on_time": {
+              "met_opened": 99,
+              "met_closed": 59,
+              "eligible": 243,
+              "attempts": 244
+            },
+            "fault_progress": {
+              "met_opened": 98,
+              "met_closed": 57,
+              "eligible": 243,
+              "attempts": 247
+            },
+            "forecast": {
+              "met_opened": 76,
+              "met_closed": 52,
+              "eligible": 243,
+              "attempts": 246
+            }
+          }
+        },
+        "28": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 71,
+              "met_closed": 33,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "age3": {
+              "met_opened": 73,
+              "met_closed": 37,
+              "eligible": 193,
+              "attempts": 198
+            },
+            "guard0": {
+              "met_opened": 29,
+              "met_closed": 15,
+              "eligible": 193,
+              "attempts": 59
+            },
+            "guard30": {
+              "met_opened": 74,
+              "met_closed": 37,
+              "eligible": 193,
+              "attempts": 178
+            },
+            "guard45": {
+              "met_opened": 73,
+              "met_closed": 36,
+              "eligible": 193,
+              "attempts": 191
+            },
+            "guard60": {
+              "met_opened": 84,
+              "met_closed": 41,
+              "eligible": 193,
+              "attempts": 203
+            },
+            "guard90": {
+              "met_opened": 83,
+              "met_closed": 37,
+              "eligible": 193,
+              "attempts": 206
+            },
+            "guard120": {
+              "met_opened": 71,
+              "met_closed": 33,
+              "eligible": 193,
+              "attempts": 210
+            },
+            "on_time": {
+              "met_opened": 87,
+              "met_closed": 45,
+              "eligible": 193,
+              "attempts": 204
+            },
+            "fault_progress": {
+              "met_opened": 78,
+              "met_closed": 34,
+              "eligible": 193,
+              "attempts": 206
+            },
+            "forecast": {
+              "met_opened": 65,
+              "met_closed": 36,
+              "eligible": 193,
+              "attempts": 207
+            }
+          }
+        },
+        "29": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 82,
+              "met_closed": 35,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "age3": {
+              "met_opened": 108,
+              "met_closed": 64,
+              "eligible": 255,
+              "attempts": 241
+            },
+            "guard0": {
+              "met_opened": 36,
+              "met_closed": 20,
+              "eligible": 255,
+              "attempts": 79
+            },
+            "guard30": {
+              "met_opened": 96,
+              "met_closed": 49,
+              "eligible": 255,
+              "attempts": 213
+            },
+            "guard45": {
+              "met_opened": 109,
+              "met_closed": 59,
+              "eligible": 255,
+              "attempts": 225
+            },
+            "guard60": {
+              "met_opened": 106,
+              "met_closed": 55,
+              "eligible": 255,
+              "attempts": 234
+            },
+            "guard90": {
+              "met_opened": 100,
+              "met_closed": 52,
+              "eligible": 255,
+              "attempts": 238
+            },
+            "guard120": {
+              "met_opened": 82,
+              "met_closed": 35,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "on_time": {
+              "met_opened": 107,
+              "met_closed": 63,
+              "eligible": 255,
+              "attempts": 242
+            },
+            "fault_progress": {
+              "met_opened": 85,
+              "met_closed": 47,
+              "eligible": 255,
+              "attempts": 248
+            },
+            "forecast": {
+              "met_opened": 77,
+              "met_closed": 45,
+              "eligible": 255,
+              "attempts": 244
+            }
+          }
+        },
+        "30": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 67,
+              "met_closed": 26,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "age3": {
+              "met_opened": 77,
+              "met_closed": 40,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "guard0": {
+              "met_opened": 31,
+              "met_closed": 13,
+              "eligible": 182,
+              "attempts": 66
+            },
+            "guard30": {
+              "met_opened": 70,
+              "met_closed": 30,
+              "eligible": 182,
+              "attempts": 170
+            },
+            "guard45": {
+              "met_opened": 72,
+              "met_closed": 37,
+              "eligible": 182,
+              "attempts": 181
+            },
+            "guard60": {
+              "met_opened": 73,
+              "met_closed": 36,
+              "eligible": 182,
+              "attempts": 194
+            },
+            "guard90": {
+              "met_opened": 75,
+              "met_closed": 36,
+              "eligible": 182,
+              "attempts": 200
+            },
+            "guard120": {
+              "met_opened": 67,
+              "met_closed": 26,
+              "eligible": 182,
+              "attempts": 202
+            },
+            "on_time": {
+              "met_opened": 82,
+              "met_closed": 39,
+              "eligible": 182,
+              "attempts": 198
+            },
+            "fault_progress": {
+              "met_opened": 69,
+              "met_closed": 32,
+              "eligible": 182,
+              "attempts": 201
+            },
+            "forecast": {
+              "met_opened": 61,
+              "met_closed": 32,
+              "eligible": 182,
+              "attempts": 202
+            }
+          }
+        },
+        "31": {
+          "2": {
+            "prefix_greedy": {
+              "met_opened": 91,
+              "met_closed": 52,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "age3": {
+              "met_opened": 108,
+              "met_closed": 66,
+              "eligible": 255,
+              "attempts": 237
+            },
+            "guard0": {
+              "met_opened": 41,
+              "met_closed": 21,
+              "eligible": 255,
+              "attempts": 79
+            },
+            "guard30": {
+              "met_opened": 104,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 209
+            },
+            "guard45": {
+              "met_opened": 106,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 224
+            },
+            "guard60": {
+              "met_opened": 106,
+              "met_closed": 60,
+              "eligible": 255,
+              "attempts": 242
+            },
+            "guard90": {
+              "met_opened": 104,
+              "met_closed": 60,
+              "eligible": 255,
+              "attempts": 246
+            },
+            "guard120": {
+              "met_opened": 91,
+              "met_closed": 52,
+              "eligible": 255,
+              "attempts": 254
+            },
+            "on_time": {
+              "met_opened": 106,
+              "met_closed": 62,
+              "eligible": 255,
+              "attempts": 247
+            },
+            "fault_progress": {
+              "met_opened": 94,
+              "met_closed": 52,
+              "eligible": 255,
+              "attempts": 252
+            },
+            "forecast": {
+              "met_opened": 84,
+              "met_closed": 55,
+              "eligible": 255,
+              "attempts": 248
+            }
+          }
+        }
+      }
+    }
+  ]
+}
